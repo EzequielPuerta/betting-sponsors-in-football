@@ -13,7 +13,6 @@
 		title: string;
 		deck: string;
 		byline?: string;
-		/** Video de fondo (ruta dentro de static/), sin audio y en bucle */
 		video?: string;
 	} = $props();
 
@@ -49,10 +48,12 @@
 			disablepictureinpicture
 			aria-hidden="true"
 		></video>
-		<!-- oscurece el video y funde el borde de abajo con la seccion que sigue -->
-		<div class="absolute inset-0 -z-10 bg-black/60"></div>
+		<div class="absolute inset-0 -z-10 bg-black/80"></div>
 		<div
-			class="absolute inset-x-0 bottom-0 -z-10 h-1/3 bg-linear-to-t from-black to-transparent"
+			class="absolute inset-x-0 top-0 -z-10 h-1/3 bg-linear-to-b from-black to-transparent"
+		></div>
+		<div
+			class="absolute inset-x-0 bottom-0 -z-10 h-1/2 bg-linear-to-t from-black to-transparent"
 		></div>
 	{/if}
 
