@@ -110,5 +110,5 @@
 			domain: colorBy === 'impact' ? IMPACT_ORDER : ['Resto', 'Elegido']
 		}
 	}}
-	styles={{ dotOpacity: 0.78 } as any}
+	styles={{ dot: { dotStroke: 'black', dotFillOpacity: 0.8 } }}
 />
