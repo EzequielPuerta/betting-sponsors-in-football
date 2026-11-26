@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import { fade } from 'svelte/transition';
 	import { base } from '$app/paths';
+	import { t } from '$lib/i18n';
 	import { dataStore, isDataLoaded, loadAll, loadingProgress } from '$lib/stores/dataStore';
 	import Hero from '$lib/components/Hero.svelte';
 	import TextBlock from '$lib/components/TextBlock.svelte';
@@ -23,30 +24,24 @@
 		class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-3 bg-base-100"
 		out:fade={{ duration: 300 }}
 	>
-		<span class="kicker">Cargando partidos</span>
+		<span class="kicker">{$t('loading')}</span>
 		<progress class="progress h-1 w-48 progress-primary" value={$loadingProgress} max="100"
 		></progress>
 	</div>
 {:else}
 	<Hero
-		kicker="Fútbol argentino y apuestas online"
-		title="La camiseta no se mancha"
-		deck="Casas de apuestas en el fútbol y ludopatía."
-		byline="Liga Profesional de Fútbol de AFA, Football Kit Archive"
+		kicker={$t('hero.kicker')}
+		title={$t('hero.title')}
+		deck={$t('hero.deck')}
+		byline={$t('hero.byline')}
 		video="video/hero-collage.mp4"
 	/>
 
 	<Intro />
 
 	<TextBlock>
-		<p>
-			Cuando mirás un partido de la Liga Profesional, ¿cuántas veces ves el logo de una casa de
-			apuestas en las camisetas?
-		</p>
-		<p>
-			Antes de contestar, probemos con partidos de verdad: los {total} que se jugaron en la primera fase
-			del último torneo.
-		</p>
+		<p>{$t('page.p1')}</p>
+		<p>{$t('page.p2', { total })}</p>
 	</TextBlock>
 
 	<div id="pick">

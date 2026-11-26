@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { base } from '$app/paths';
+	import { t, td } from '$lib/i18n';
 	import ChartTooltip from '$lib/components/charts/ChartTooltip.svelte';
 	import type { IndustryClub, IndustryGroup } from '$lib/types/industry';
 
@@ -91,7 +92,7 @@
 		width={side}
 		height={side}
 		role="img"
-		aria-label="Rubro del sponsor principal de cada club"
+		aria-label={$t('wheel.aria')}
 	>
 		{#each slots as { group, from, to, members } (group.label)}
 			<!-- anillo de industrias -->
@@ -113,7 +114,7 @@
 				font-weight="800"
 				style:fill={group.isBet ? 'var(--color-primary-content)' : 'var(--color-base-content)'}
 			>
-				{group.label}
+				{$td('industry', group.label)}
 			</text>
 
 			<!-- anillo de clubes -->
@@ -145,7 +146,7 @@
 						style:fill={club.isBet ? 'var(--color-primary)' : 'var(--color-base-content)'}
 						style:opacity={club.sponsor ? 1 : 0.5}
 					>
-						{club.sponsor ? short(club.sponsor) : 'Sin sponsor'}
+						{club.sponsor ? short(club.sponsor) : $t('wheel.noSponsor')}
 					</text>
 				</g>
 			{/each}
@@ -160,7 +161,7 @@
 			font-weight="800"
 			style:fill="var(--color-base-content)"
 		>
-			Sponsor principal
+			{$t('wheel.center')}
 		</text>
 		<text
 			x={C}
@@ -170,7 +171,7 @@
 			style:fill="var(--color-base-content)"
 			opacity="0.65"
 		>
-			{clubCount} clubes
+			{$t('wheel.clubs', { n: clubCount })}
 		</text>
 	</svg>
 
@@ -183,10 +184,10 @@
 			<ChartTooltip
 				title={hovered.club.team.name}
 				entries={[
-					{ label: 'Sponsor principal', value: hovered.club.sponsor ?? 'Sin sponsor' },
-					{ label: 'Rubro', value: hovered.club.industry }
+					{ label: $t('wheel.center'), value: hovered.club.sponsor ?? $t('wheel.noSponsor') },
+					{ label: $t('wheel.industry'), value: $td('industry', hovered.club.industry) }
 				]}
-				footer={hovered.club.isBet ? 'Casa de apuestas' : undefined}
+				footer={hovered.club.isBet ? $t('wheel.bet') : undefined}
 			/>
 		</div>
 	{/if}

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { t } from '$lib/i18n';
 	import AverageIndex from './components/AverageIndex.svelte';
 	import ImpactIndex from './components/ImpactIndex.svelte';
 	import IncompleteNotice from './components/IncompleteNotice.svelte';
@@ -7,7 +8,7 @@
 	import { MAX_PICKS } from '$lib/constants/picks';
 	import { dataStore } from '$lib/stores/dataStore';
 	import { pickedMatches } from '$lib/stores/picks';
-	import { formatNumber } from '$lib/utils/format';
+	import { fmt } from '$lib/utils/format';
 	import { meanImpact } from '$lib/utils/impact';
 	import type { Match, Team } from '$lib/types/match';
 
@@ -29,7 +30,7 @@
 	const sightings = $derived(picked.reduce((sum, m) => sum + m.betBrands, 0));
 	const average = $derived(meanImpact(picked));
 	/** La cuenta a la vista: (1 + 0 + 1 + 0,5 + 0) / 6 */
-	const sum = $derived(picked.map((m) => formatNumber(m.betImpact)).join(' + '));
+	const sum = $derived(picked.map((m) => $fmt.number(m.betImpact)).join(' + '));
 </script>
 
 <section id="resultado" class="border-y border-base-300 bg-base-200 px-4 py-16">
@@ -41,7 +42,7 @@
 
 			<div class="grid gap-8 md:grid-cols-2">
 				<div class="flex flex-col gap-2">
-					<h3 class="text-lg">Cómo se calcula el índice de cada partido</h3>
+					<h3 class="text-lg">{$t('results.method')}</h3>
 					<ImpactIndex />
 				</div>
 				<AverageIndex {average} {sum} />
@@ -54,8 +55,7 @@
 			</div>
 
 			<p class="prose-story max-w-2xl text-base-content/80">
-				¿Tuviste suerte o mala suerte? Para saberlo hay que mirar los {$dataStore.matches?.length}
-				partidos, no solo {MAX_PICKS}.
+				{$t('results.closing', { total: $dataStore.matches?.length, max: MAX_PICKS })}
 			</p>
 		{/if}
 	</div>

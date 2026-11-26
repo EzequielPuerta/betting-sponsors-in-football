@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { fade } from 'svelte/transition';
+	import { t } from '$lib/i18n';
 	import { MAX_PICKS } from '$lib/constants/picks';
 	import { pickedIds } from '$lib/stores/picks';
 
@@ -53,8 +54,7 @@
 		<p
 			class="border border-primary bg-base-100 px-4 py-2 font-sans text-sm font-semibold shadow-lg"
 		>
-			{missing === 1 ? 'Falta 1 partido' : `Faltan ${missing} partidos`} para seguir. Elegilos con un
-			clic, o usá «Elegir al azar».
+			{$t('gate.message', { missing })}
 		</p>
 	</div>
 {/if}

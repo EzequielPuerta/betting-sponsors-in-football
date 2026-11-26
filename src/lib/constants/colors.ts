@@ -1,14 +1,14 @@
-import type { ImpactLabel, PickLabel } from '$lib/types/match';
+import type { ImpactId, PickId } from '$lib/types/match';
 
-export const IMPACT_COLORS: Record<ImpactLabel, string> = {
-	Ninguno: 'var(--impact-0)',
-	'Uno de los dos': 'var(--impact-05)',
-	'Los dos': 'var(--impact-1)'
+export const IMPACT_COLORS: Record<ImpactId, string> = {
+	none: 'var(--impact-0)',
+	one: 'var(--impact-05)',
+	both: 'var(--impact-1)'
 };
 
-export const PICK_COLORS: Record<PickLabel, string> = {
-	Resto: 'var(--match-plain)',
-	Elegido: 'var(--match-picked)'
+export const PICK_COLORS: Record<PickId, string> = {
+	rest: 'var(--match-plain)',
+	picked: 'var(--match-picked)'
 };
 
 export const ACCENT_COLOR = 'var(--color-primary)';

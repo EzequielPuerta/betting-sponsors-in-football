@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { t } from '$lib/i18n';
 	import { MAX_PICKS } from '$lib/constants/picks';
 	import { fillRandomPicks } from '$lib/stores/picks';
 
@@ -6,12 +7,12 @@
 </script>
 
 <div class="mx-auto flex max-w-xl flex-col items-center gap-4 text-center">
-	<span class="kicker">Tu resultado</span>
-	<h2 class="text-3xl md:text-4xl">Todavía te faltan partidos</h2>
+	<span class="kicker">{$t('results.kicker')}</span>
+	<h2 class="text-3xl md:text-4xl">{$t('results.incomplete.title')}</h2>
 	<p class="prose-story text-base-content/80">
-		Elegiste {picked} de {MAX_PICKS}. Volvé al gráfico o dejá que el azar complete el resto.
+		{$t('results.incomplete.text', { picked, max: MAX_PICKS })}
 	</p>
 	<button type="button" class="btn btn-primary" onclick={fillRandomPicks}>
-		Completar al azar
+		{$t('results.incomplete.button')}
 	</button>
 </div>

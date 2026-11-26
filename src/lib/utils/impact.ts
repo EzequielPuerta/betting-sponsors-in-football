@@ -1,4 +1,4 @@
-import { IMPACT_LABELS, IMPACT_ORDER } from '$lib/constants/impact';
+import { IMPACT_IDS, IMPACT_ORDER } from '$lib/constants/impact';
 import { rounds } from '$lib/utils/matches';
 import type { Match, RoundAverageRow, RoundImpactRow } from '$lib/types/match';
 
@@ -14,8 +14,7 @@ export function impactByRound(matches: Match[]): RoundImpactRow[] {
 		IMPACT_ORDER.map((impact) => ({
 			round,
 			impact,
-			matches: matches.filter((m) => m.round === round && IMPACT_LABELS[m.betImpact] === impact)
-				.length
+			matches: matches.filter((m) => m.round === round && IMPACT_IDS[m.betImpact] === impact).length
 		}))
 	);
 }

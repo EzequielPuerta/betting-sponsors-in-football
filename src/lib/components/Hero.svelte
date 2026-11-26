@@ -57,7 +57,7 @@
 		></div>
 	{/if}
 
-	<div class="mx-auto flex min-h-dvh max-w-3xl flex-col justify-center gap-4 px-4 py-16">
+	<div class="mx-auto flex min-h-dvh max-w-4xl flex-col justify-center gap-4 px-4 py-16">
 		<span class="kicker">{kicker}</span>
 		<h1 class="text-5xl leading-[1.02] text-white md:text-7xl">{title}</h1>
 		<p class="prose-story max-w-2xl text-white/85 md:text-2xl">{deck}</p>

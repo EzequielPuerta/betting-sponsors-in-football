@@ -1,4 +1,7 @@
 <script lang="ts">
+	import Rich from '$lib/components/Rich.svelte';
+	import { t } from '$lib/i18n';
+	import { fmt } from '$lib/utils/format';
 	import { MAX_PICKS } from '$lib/constants/picks';
 
 	let {
@@ -16,25 +19,21 @@
 </script>
 
 <div class="flex max-w-3xl flex-col gap-4">
-	<span class="kicker">Tu resultado</span>
+	<span class="kicker">{$t('results.kicker')}</span>
 	<h2 class="text-3xl leading-tight md:text-5xl">
-		En <span class="text-primary">{withBet} de tus {MAX_PICKS} partidos</span> hubo casas de apuestas
-		en las camisetas
+		<Rich html={$t('results.headline', { withBet, max: MAX_PICKS })} />
 	</h2>
 	{#if sightings > 0}
 		<p class="prose-story text-base-content/80">
-			Entre los dos equipos de cada partido se vieron
-			<strong class="font-sans">{sightings} {sightings === 1 ? 'marca' : 'marcas'}</strong>
-			en total, de
-			<strong class="font-sans">
-				{distinctBrands.length}
-				{distinctBrands.length === 1 ? 'casa distinta' : 'casas distintas'}
-			</strong>
-			({distinctBrands.join(', ')}).
+			<Rich
+				html={$t('results.sightings', {
+					sightings,
+					brands: distinctBrands.length,
+					names: $fmt.list(distinctBrands)
+				})}
+			/>
 		</p>
 	{:else}
-		<p class="prose-story text-base-content/80">
-			Ninguna camiseta de los equipos de tus partidos llevaba una casa de apuestas.
-		</p>
+		<p class="prose-story text-base-content/80">{$t('results.noBet')}</p>
 	{/if}
 </div>

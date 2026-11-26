@@ -1,6 +1,7 @@
 <script lang="ts">
+	import { t } from '$lib/i18n';
 	import { MAX_PICKS } from '$lib/constants/picks';
-	import { formatNumber } from '$lib/utils/format';
+	import { fmt } from '$lib/utils/format';
 
 	let {
 		average,
@@ -13,7 +14,7 @@
 </script>
 
 <div class="flex flex-col justify-end gap-1 border-l-4 border-primary pl-4">
-	<span class="kicker">Índice promedio de tus partidos</span>
-	<span class="text-5xl font-extrabold text-primary tabular-nums">{formatNumber(average)}</span>
+	<span class="kicker">{$t('results.average.kicker')}</span>
+	<span class="text-5xl font-extrabold text-primary tabular-nums">{$fmt.number(average)}</span>
 	<span class="font-sans text-sm text-base-content/70">({sum}) ÷ {MAX_PICKS}</span>
 </div>

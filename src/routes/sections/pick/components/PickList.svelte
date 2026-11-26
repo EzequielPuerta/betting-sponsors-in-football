@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { base } from '$app/paths';
+	import { t } from '$lib/i18n';
 	import { MAX_PICKS } from '$lib/constants/picks';
 	import { clearPicks, fillRandomPicks, pickedMatches, removePick } from '$lib/stores/picks';
 </script>
@@ -18,13 +19,13 @@
 				<button
 					type="button"
 					class="px-1.5 text-lg leading-none text-base-content/50 hover:text-primary"
-					aria-label="Sacar este partido"
+					aria-label={$t('pick.list.remove')}
 					onclick={() => removePick(match.id)}>×</button
 				>
 			</div>
 		{:else}
 			<div class="border border-dashed border-base-300 px-2 py-1.5 text-xs text-base-content/40">
-				{i + 1} · sin elegir
+				{$t('pick.list.empty', { n: i + 1 })}
 			</div>
 		{/if}
 	{/each}
@@ -36,7 +37,7 @@
 			onclick={fillRandomPicks}
 			disabled={$pickedMatches.length >= MAX_PICKS}
 		>
-			Elegir al azar
+			{$t('pick.list.random')}
 		</button>
 		<button
 			type="button"
@@ -44,7 +45,7 @@
 			onclick={clearPicks}
 			disabled={$pickedMatches.length === 0}
 		>
-			Borrar
+			{$t('pick.list.clear')}
 		</button>
 	</div>
 </div>

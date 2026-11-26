@@ -2,6 +2,7 @@
 	import { ScatterPlot, type AxisBasedMarkersConfig } from '@fundar/data-chart-telling';
 	import { DOT_RADIUS_RANGE, GOALS_DOMAIN, HOUR_DOMAIN, HOUR_TICKS } from '$lib/constants/chart';
 	import { IMPACT_ORDER } from '$lib/constants/impact';
+	import { t } from '$lib/i18n';
 	import { isMobile } from '$lib/stores/device';
 	import { formatHour } from '$lib/utils/format';
 	import { IMPACT_COLORS, INK_COLOR, PICK_COLORS } from '$lib/constants/colors';
@@ -32,14 +33,22 @@
 		highlightPicked?: boolean;
 	} = $props();
 
-	const points = $derived(givenPoints ?? toPoints($dataStore.matches ?? [], new Set($pickedIds)));
+	// La libreria de graficos usa el texto de la columna de color como rotulo de la leyenda y del tooltip:
+	// se arma en el idioma activo, y los ids internos (`impact`, `pick`) quedan para la logica.
+	const points = $derived(
+		(givenPoints ?? toPoints($dataStore.matches ?? [], new Set($pickedIds))).map((point) => ({
+			...point,
+			impactLabel: $t(`impactLabel.${point.impact}`),
+			pickLabel: $t(`pickLabel.${point.pick}`)
+		}))
+	);
 
 	const rounds = Array.from({ length: 16 }, (_, i) => i + 1);
 
 	const hint = (match: MatchPoint) => {
 		if (!interactive) return undefined;
-		if (match.pick === 'Elegido') return 'Elegido · tocá para sacarlo';
-		return maxReached ? 'Ya elegiste todos los que podías' : 'Tocá para elegirlo';
+		if (match.pick === 'picked') return $t('pick.hint.picked');
+		return maxReached ? $t('pick.hint.max') : $t('pick.hint.pick');
 	};
 
 	const markers = $derived<AxisBasedMarkersConfig[]>([
@@ -56,8 +65,7 @@
 							dotFillOpacity: 0,
 							dotStroke: INK_COLOR,
 							dotStrokeWidth: 2.5,
-							dotStrokeOpacity: (d: MatchPoint) =>
-								highlightPicked && d.pick === 'Elegido' ? 1 : 0,
+							dotStrokeOpacity: (d: MatchPoint) => (highlightPicked && d.pick === 'picked' ? 1 : 0),
 							cursor: interactive ? 'pointer' : undefined
 						} as any,
 						onclick: interactive ? (_event: Event, row: MatchPoint) => onpick?.(row) : undefined
@@ -66,7 +74,14 @@
 			: [])
 	]);
 
-	const scheme = $derived(colorBy === 'impact' ? IMPACT_COLORS : PICK_COLORS);
+	// Esquema y dominio con los mismos rotulos que llevan los puntos
+	const impactDomain = $derived(IMPACT_ORDER.map((id) => $t(`impactLabel.${id}`)));
+	const pickDomain = $derived([$t('pickLabel.rest'), $t('pickLabel.picked')]);
+	const scheme = $derived(
+		colorBy === 'impact'
+			? Object.fromEntries(IMPACT_ORDER.map((id, i) => [impactDomain[i], IMPACT_COLORS[id]]))
+			: { [pickDomain[0]]: PICK_COLORS.rest, [pickDomain[1]]: PICK_COLORS.picked }
+	);
 </script>
 
 {#snippet content({ rows }: { rows: MatchPoint[] })}
@@ -80,34 +95,34 @@
 	x="x"
 	y="hour"
 	r="goals"
-	color={colorBy === 'impact' ? 'impact' : 'pick'}
+	color={colorBy === 'impact' ? 'impactLabel' : 'pickLabel'}
 	tooltip={{ strategy: 'punctual', content }}
 	legend={colorBy === 'impact'
 		? {
-				series: { title: 'Impacto de sponsors de apuestas', columns: $isMobile ? 1 : 3 },
-				r: { title: 'Goles' }
+				series: { title: $t('chart.legend.impact'), columns: $isMobile ? 1 : 3 },
+				r: { title: $t('chart.goals') }
 			}
-		: { series: { enabled: false }, r: { title: 'Goles' } }}
+		: { series: { enabled: false }, r: { title: $t('chart.goals') } }}
 	{markers}
 	scales={{
 		x: {
 			domain: [0.4, 16.6],
 			ticks: rounds,
-			tickFormat: (d: unknown) => (Number.isInteger(d) ? `F${d}` : ''),
-			label: 'Fecha del torneo',
+			tickFormat: (d: unknown) => (Number.isInteger(d) ? `${$t('chart.round.short')}${d}` : ''),
+			label: $t('chart.matchday'),
 			grid: false
 		},
 		y: {
 			domain: HOUR_DOMAIN,
 			ticks: HOUR_TICKS,
 			tickFormat: (d: unknown) => formatHour(Number(d)),
-			label: 'Horario de inicio',
+			label: $t('chart.kickoff'),
 			grid: true
 		},
 		r: { domain: GOALS_DOMAIN, range: DOT_RADIUS_RANGE },
 		color: {
 			scheme,
-			domain: colorBy === 'impact' ? IMPACT_ORDER : ['Resto', 'Elegido']
+			domain: colorBy === 'impact' ? impactDomain : pickDomain
 		}
 	}}
 	styles={{ dot: { dotStroke: 'black', dotFillOpacity: 0.8 } }}

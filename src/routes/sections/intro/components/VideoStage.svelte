@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte';
 	import { base } from '$app/paths';
+	import { t } from '$lib/i18n';
 
 	export type VideoMode = 'idle' | 'intro' | 'frozen' | 'resume';
 
@@ -121,7 +122,7 @@
 	{#if failed}
 		<div class="absolute inset-0 flex items-center justify-center">
 			<a href={YOUTUBE_URL} class="btn btn-primary" target="_blank" rel="noopener">
-				Ver el video en YouTube
+				{$t('intro.youtube')}
 			</a>
 		</div>
 	{/if}

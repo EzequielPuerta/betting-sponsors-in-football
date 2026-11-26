@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { base } from '$app/paths';
+	import { t, td } from '$lib/i18n';
 	import type { SponsorRow, Team } from '$lib/types/match';
 
 	let {
@@ -24,7 +25,7 @@
 					name: b.name,
 					regions: sponsors
 						.filter((s) => s.teamId === team.id && s.sponsor === b.name)
-						.map((s) => s.region.replace('_', ' '))
+						.map((s) => s.region)
 				}))
 			}))
 	);
@@ -44,7 +45,7 @@
 		>
 			<img
 				src="{base}/{team.kit}"
-				alt="Camiseta de {team.name}"
+				alt={$t('kit.alt', { name: team.name })}
 				class="aspect-square w-full object-contain"
 			/>
 			<div class="flex items-center gap-1.5">
@@ -55,7 +56,10 @@
 				<span class="bg-primary px-2 py-0.5 text-xs font-bold text-primary-content"
 					>{brand.name}</span
 				>
-				<span class="text-[11px] text-base-content/60">{brand.regions.join(', ') || 'pecho'}</span>
+				<span class="text-[11px] text-base-content/60"
+					>{brand.regions.map((region) => $td('region', region)).join(', ') ||
+						$td('region', 'pecho')}</span
+				>
 			{/each}
 		</article>
 	{/each}

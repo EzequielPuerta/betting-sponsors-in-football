@@ -1,6 +1,6 @@
 import { DODGE_STEP, JITTER_AMOUNT } from '$lib/constants/chart';
-import { IMPACT_LABELS } from '$lib/constants/impact';
-import type { Match, MatchPoint, PickLabel } from '$lib/types/match';
+import { IMPACT_IDS } from '$lib/constants/impact';
+import type { Match, MatchPoint, PickId } from '$lib/types/match';
 
 /** Generador pseudoaleatorio con semilla: el grafico se ve igual en cada visita. */
 function _mulberry32(seed: number) {
@@ -38,11 +38,11 @@ export function toPoints(matches: Match[], picked: ReadonlySet<string> = new Set
 	return matches.map((match) => {
 		const random = _mulberry32(_hash(match.id))();
 		const jitter = (random - 0.5) * 2 * JITTER_AMOUNT;
-		const pick: PickLabel = picked.has(match.id) ? 'Elegido' : 'Resto';
+		const pick: PickId = picked.has(match.id) ? 'picked' : 'rest';
 		return {
 			...match,
 			x: match.round + (offsets.get(match.id) ?? 0) + jitter,
-			impact: IMPACT_LABELS[match.betImpact],
+			impact: IMPACT_IDS[match.betImpact],
 			pick
 		};
 	});

@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { base } from '$app/paths';
+	import { t } from '$lib/i18n';
 	import type { Team } from '$lib/types/match';
 
 	let { team }: { team: Team } = $props();
@@ -8,7 +9,7 @@
 <div class="flex flex-col items-center gap-2">
 	<img
 		src="{base}/{team.kit}"
-		alt="Camiseta de {team.name}"
+		alt={$t('kit.alt', { name: team.name })}
 		class="aspect-square w-full object-contain"
 		loading="lazy"
 	/>
@@ -25,7 +26,7 @@
 				{sponsor.name}
 			</li>
 		{:else}
-			<li class="text-base-content/50">Sin sponsors detectados</li>
+			<li class="text-base-content/50">{$t('kit.none')}</li>
 		{/each}
 	</ul>
 </div>

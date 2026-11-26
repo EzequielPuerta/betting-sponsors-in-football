@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { formatMatchDate, formatNumber } from '$lib/utils/format';
+	import { t } from '$lib/i18n';
+	import { fmt } from '$lib/utils/format';
 	import type { Match } from '$lib/types/match';
 
 	let { match }: { match: Match } = $props();
@@ -7,7 +8,7 @@
 
 <div class="flex items-baseline justify-between gap-2">
 	<span class="text-[11px] font-bold tracking-wide text-primary uppercase">
-		Fecha {match.round} · {formatMatchDate(match)}
+		{$t('match.meta', { round: match.round, date: $fmt.matchDate(match) })}
 	</span>
 	<span
 		class="shrink-0 border px-1.5 py-0.5 text-xs font-bold tabular-nums"
@@ -15,6 +16,6 @@
 		class:text-primary={match.betImpact > 0}
 		class:border-base-300={match.betImpact === 0}
 	>
-		índice {formatNumber(match.betImpact)}
+		{$t('match.index', { value: $fmt.number(match.betImpact) })}
 	</span>
 </div>

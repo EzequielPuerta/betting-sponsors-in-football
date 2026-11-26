@@ -32,12 +32,7 @@ export function chartConfiguration(mobile: boolean): PlotStylesConfigInput {
 			swatchSize: mobile ? '0.7rem' : '0.9rem',
 			icon: { rounded: true }
 		},
-		palette: [
-			PICK_COLORS.Resto,
-			IMPACT_COLORS['Uno de los dos'],
-			IMPACT_COLORS['Los dos'],
-			IMPACT_COLORS.Ninguno
-		],
+		palette: [PICK_COLORS.rest, IMPACT_COLORS.one, IMPACT_COLORS.both, IMPACT_COLORS.none],
 		axis: { color: muted },
 		tooltip: { background, color: ink },
 		hover: { rule: { stroke: muted } }

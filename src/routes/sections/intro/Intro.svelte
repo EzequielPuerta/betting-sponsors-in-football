@@ -1,10 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { t, type MessageKey } from '$lib/i18n';
 	import VideoStage, { type VideoMode } from './components/VideoStage.svelte';
 
 	type Step = {
-		kicker?: string;
-		text: string;
+		kicker?: MessageKey;
+		text?: MessageKey;
 		/** Donde se pone el texto: abajo (el video se sigue viendo) o al centro (sobre el video quieto) */
 		place: 'bottom' | 'center';
 		/** Cuanto se oscurece el video detras del texto (0 a 1) */
@@ -15,43 +16,43 @@
 	const TIMED: (Step & { at: number })[] = [
 		{
 			at: 0,
-			kicker: 'Publicidad de BetWarrior',
-			text: 'En pleno Mundial 2026, una casa de apuestas lanzó esta publicidad en Argentina...',
+			kicker: 'intro.t0.kicker',
+			text: 'intro.t0.text',
 			place: 'bottom',
 			dim: 0
 		},
 		{
 			at: 2.5,
-			text: '...en medio del debate por la creciente ludopatía.',
+			text: 'intro.t1.text',
 			place: 'bottom',
 			dim: 0
 		},
-		{ at: 5.5, text: 'La voz suena como la de Diego Maradona', place: 'bottom', dim: 0 },
-		{ at: 8, text: 'quién murió en noviembre de 2020.', place: 'bottom', dim: 0 }
+		{ at: 5.5, text: 'intro.t2.text', place: 'bottom', dim: 0 },
+		{ at: 8, text: 'intro.t3.text', place: 'bottom', dim: 0 }
 	];
 
 	// Despues del corte, el scroll avanza el relato: cada paso arranca en un punto del recorrido (0 a 1).
 	const SCROLLED: (Step & { at: number })[] = [
 		{
 			at: 0,
-			kicker: 'Paremos la pelota',
-			text: 'Su imagen y su voz fueron recreadas con inteligencia artificial con fines publicitarios.',
+			kicker: 'intro.s0.kicker',
+			text: 'intro.s0.text',
 			place: 'center',
 			dim: 0.45
 		},
 		{
 			at: 0.2,
-			text: 'En medio de fuertes críticas, se reveló que la familia lo había autorizado.',
+			text: 'intro.s1.text',
 			place: 'center',
 			dim: 0.45
 		},
 		// el video sigue hasta que Maradona termina de hablar
-		{ at: 0.45, text: '', place: 'center', dim: 0 }
+		{ at: 0.45, place: 'center', dim: 0 }
 	];
 	// Aparece sola cuando el video termina, sin scroll.
 	const FINAL: Step = {
-		kicker: 'Hasta dónde llegan las casas de apuestas',
-		text: '¿Qué ocurre en el fútbol de todos los días?',
+		kicker: 'intro.final.kicker',
+		text: 'intro.final.text',
 		place: 'center',
 		dim: 0.8
 	};
@@ -128,7 +129,7 @@
 	});
 </script>
 
-<section bind:this={section} class="relative h-[300dvh]" aria-label="La publicidad con Maradona">
+<section bind:this={section} class="relative h-[300dvh]" aria-label={$t('intro.aria')}>
 	<div class="sticky top-0 h-dvh overflow-hidden bg-black text-white">
 		<VideoStage
 			{mode}
@@ -158,7 +159,7 @@
 				aria-hidden={active !== i}
 			>
 				{#if s.kicker}
-					<span class="kicker text-primary">{s.kicker}</span>
+					<span class="kicker text-primary">{$t(s.kicker)}</span>
 				{/if}
 				{#if s.text}
 					<p
@@ -166,7 +167,7 @@
 							? 'text-2xl md:text-4xl'
 							: 'text-3xl md:text-5xl'}"
 					>
-						{s.text}
+						{$t(s.text)}
 					</p>
 				{/if}
 			</div>
@@ -174,19 +175,19 @@
 
 		{#if cutReached && (active === TIMED.length || finalShown)}
 			<div
-				class="pointer-events-none absolute inset-x-0 bottom-6 flex animate-bounce justify-center font-sans text-sm text-white/70"
+				class="pointer-events-none absolute inset-x-0 bottom-16 flex animate-bounce justify-center font-sans text-sm text-white/70 md:bottom-6"
 			>
-				Seguí bajando ↓
+				{$t('intro.scrollHint')}
 			</div>
 		{/if}
 
 		<button
 			type="button"
-			class="btn absolute top-4 right-4 z-20 min-w-40 touch-manipulation border-white/30 bg-black/50 text-white btn-sm hover:bg-black/70"
+			class="btn absolute right-4 bottom-4 z-20 min-w-40 touch-manipulation border-white/30 bg-black/50 text-white btn-sm hover:bg-black/70"
 			class:animate-pulse={muted && !cutReached}
 			onclick={() => (muted = !muted)}
 		>
-			{muted ? '🔇 Activar sonido' : '🔊 Silenciar'}
+			{muted ? $t('intro.soundOn') : $t('intro.soundOff')}
 		</button>
 	</div>
 </section>

@@ -38,12 +38,13 @@ export type Match = {
 /** Un partido listo para dibujar: con la posicion horizontal ya separada (jitter / dodge). */
 export type MatchPoint = Match & {
 	x: number;
-	impact: ImpactLabel;
-	pick: PickLabel;
+	impact: ImpactId;
+	pick: PickId;
 };
 
-export type ImpactLabel = 'Ninguno' | 'Uno de los dos' | 'Los dos';
-export type PickLabel = 'Elegido' | 'Resto';
+/** Identificadores internos (el texto que se muestra sale de i18n) */
+export type ImpactId = 'none' | 'one' | 'both';
+export type PickId = 'rest' | 'picked';
 
 export type Sponsor = {
 	name: string;
@@ -74,7 +75,7 @@ export type Team = {
 
 export type RoundImpactRow = {
 	round: number;
-	impact: ImpactLabel;
+	impact: ImpactId;
 	matches: number;
 };
 
