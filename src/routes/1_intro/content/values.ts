@@ -17,4 +17,11 @@ export type IntroValues = {
 	/** Ligas con apuestas el primer y el ultimo año */
 	leaguesFirst: number;
 	leaguesLast: number;
+	/** Brasil antes de su prohibicion: clubes de Primera con apuestas, total y temporada */
+	brazilBet: number;
+	brazilKits: number;
+	brazilSeason: string;
+	/** El año de Primera con mas camisetas con apuestas */
+	brazilPeak: number;
+	brazilPeakYear: number;
 };

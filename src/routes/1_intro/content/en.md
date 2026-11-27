@@ -6,14 +6,13 @@ common:
   team: '{n} team'
   teams: '{n} teams'
 regulations:
-  brazil: 'Brazil [banned betting and its advertising](https://es-us.noticias.yahoo.com/lula-silva-prohibe-apuestas-deportivas-124520953.html)'
   spain: 'Spain [banned them from shirts](https://www.lamoncloa.gob.es/consejodeministros/Paginas/enlaces/031120-enlace-juego.aspx)'
   netherlands: 'The Netherlands [banned sports sponsorship](https://igamingbusiness.com/gaming/gaming-regulation/game-over-for-gambling-sponsorship-in-dutch-sport-as-ban-comes-into-effect/)'
-  england: 'The Premier League [agreed to drop them from shirt fronts](https://uk.sports.yahoo.com/news/premier-league-clubs-ban-gambling-112115133.html)'
+  england: 'The Premier League [agreed to drop them from shirt fronts](https://www.premierleague.com/en/news/3147426)'
   shirtsIn: 'shirts in'
-  next: 'next'
-  pending: 'Our 2026 shirts predate the measure.'
   sleeve: 'The {n} left carry them on the sleeve.'
+  with: 'shirts with betting'
+  brazilShirts: 'shirts with betting in Brazil’s top flight, {season}'
 analysis:
   title: 'How a shirt is read'
   text: 'The two Premier League shirts that still carry betting in 2026-27. We detect each brand, locate it on the garment and flag the betting companies.'
@@ -111,7 +110,8 @@ country:
 	import Figure from '../components/Figure.svelte';
 	import IndustryTrend from '../components/IndustryTrend.svelte';
 	import KitAnalysis from '../components/KitAnalysis.svelte';
-	import Regulations from '../components/Regulations.svelte';
+	import BrazilShirts from '../components/regulations/BrazilShirts.svelte';
+	import Regulations from '../components/regulations/Regulations.svelte';
 	import Scenarios from '../components/Scenarios.svelte';
 	import StatTiles from '../components/StatTiles.svelte';
 
@@ -136,7 +136,11 @@ But in September Brazil's government [banned online betting and its advertising]
 
 ### Not a local phenomenon
 
-Betting companies have spread across almost every league and division we looked at: they have shown up in {v.betCountries} of the {v.countries} countries. The clearest brake they have met is regulation, and you can see it on the shirts.
+Betting companies have spread across almost every league and division we looked at: they have shown up in {v.betCountries} of the {v.countries} countries. In Brazil, before the government [banned betting and its advertising](https://www.lanacion.com.ar/el-mundo/lula-prohibio-las-apuestas-online-a-dias-de-las-elecciones-y-genero-el-rechazo-de-los-clubes-nid26092026/), {v.brazilBet} of the {v.brazilKits} top-flight clubs carried them in {v.brazilSeason}; the peak we found in our analysis was {v.brazilPeak}, in {v.brazilPeakYear}.
+
+<BrazilShirts />
+
+In other countries, regulation already shows on the shirts.
 
 <Regulations />
 
@@ -206,7 +210,7 @@ And perhaps one of the most talked-about cases of recent times wasn't a shirt, b
 <!-- Sources. For the hover preview of a link, add its URL to ../previews.ts -->
 
 [final]: https://en.wikipedia.org/wiki/2026_Copa_Sudamericana
-[brasil]: https://es-us.noticias.yahoo.com/lula-silva-prohibe-apuestas-deportivas-124520953.html
+[brasil]: https://www.lanacion.com.ar/el-mundo/lula-prohibio-las-apuestas-online-a-dias-de-las-elecciones-y-genero-el-rechazo-de-los-clubes-nid26092026/
 [h2bet]: https://www.otempo.com.br/sports/atletico/2026/10/3/atletico-confirma-fim-de-contrato-com-patrocinador-master-apos-mp-que-proibe-bets
 [nuevo]: https://www.otempo.com.br/sports/atletico/2026/11/18/atletico-tera-patrocinador-master-para-final-da-sul-americana-com-direito-a-promocao-para-a-massa
 [sportsbet]: https://www.instagram.com/p/DMBVCpvvcTk/

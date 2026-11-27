@@ -6,13 +6,14 @@ import type { LinkPreviewData } from '$lib/components/LinkPreview.svelte';
  * en el markdown.
  */
 export const PREVIEWS: Record<string, LinkPreviewData> = {
-	'https://es-us.noticias.yahoo.com/lula-silva-prohibe-apuestas-deportivas-124520953.html': {
-		site: 'Yahoo Noticias',
-		title:
-			'Lula da Silva prohibe las apuestas deportivas en Brasil y pone en riesgo millonarios patrocinios del Brasileirao',
-		description:
-			'El gobierno de Luiz Inácio Lula da Silva decidió ponerle freno a uno de los negocios que más rápidamente se había extendido en Brasil, el de las apuestas deportivas y los casinos…'
-	},
+	'https://www.lanacion.com.ar/el-mundo/lula-prohibio-las-apuestas-online-a-dias-de-las-elecciones-y-genero-el-rechazo-de-los-clubes-nid26092026/':
+		{
+			site: 'La Nación',
+			title:
+				'Lula prohibió las apuestas online a días de las elecciones y generó el rechazo de los clubes brasileños',
+			description:
+				'Las principales instituciones deportivas consideran que la medida amenaza a su financiamiento; la debe ratificar el Congreso'
+		},
 	'https://www.otempo.com.br/sports/atletico/2026/10/3/atletico-confirma-fim-de-contrato-com-patrocinador-master-apos-mp-que-proibe-bets':
 		{
 			site: 'O Tempo',
@@ -42,11 +43,11 @@ export const PREVIEWS: Record<string, LinkPreviewData> = {
 			description:
 				"The Netherlands' ban on gambling sponsorship and promotions for sports clubs and competitions went live on 1 July."
 		},
-	'https://uk.sports.yahoo.com/news/premier-league-clubs-ban-gambling-112115133.html': {
-		site: 'Yahoo Sports',
-		title: 'Premier League clubs ban gambling sponsors on front of shirts from 2026-27',
+	'https://www.premierleague.com/en/news/3147426': {
+		site: 'Premier League',
+		title: 'Premier League statement on gambling sponsorship',
 		description:
-			'Premier League clubs have agreed to ban gambling sponsors on the front of their shirts from the start of the 2026-27 season'
+			'Clubs agree to withdraw gambling sponsorship from the front of their matchday shirts, the first UK sports league to do so'
 	},
 	'https://www.instagram.com/p/DMBVCpvvcTk/': {
 		site: 'Instagram',

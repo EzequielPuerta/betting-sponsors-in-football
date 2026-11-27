@@ -6,14 +6,13 @@ common:
   team: '{n} equipo'
   teams: '{n} equipos'
 regulations:
-  brazil: 'Brasil [prohibió las apuestas y su publicidad](https://es-us.noticias.yahoo.com/lula-silva-prohibe-apuestas-deportivas-124520953.html)'
   spain: 'España [las prohibió en las camisetas](https://www.lamoncloa.gob.es/consejodeministros/Paginas/enlaces/031120-enlace-juego.aspx)'
   netherlands: 'Países Bajos [prohibió el patrocinio deportivo](https://igamingbusiness.com/gaming/gaming-regulation/game-over-for-gambling-sponsorship-in-dutch-sport-as-ban-comes-into-effect/)'
-  england: 'La Premier League [acordó sacarlas del frente](https://uk.sports.yahoo.com/news/premier-league-clubs-ban-gambling-112115133.html)'
+  england: 'La Premier League [acordó sacarlas del frente](https://www.premierleague.com/en/news/3147426)'
   shirtsIn: 'camisetas en'
-  next: 'próxima'
-  pending: 'Nuestras camisetas de 2026 son anteriores a la medida.'
   sleeve: 'Las {n} que quedan las llevan en la manga.'
+  with: 'camisetas con apuestas'
+  brazilShirts: 'camisetas con apuestas en la Primera de Brasil, {season}'
 analysis:
   title: 'Cómo se lee una camiseta'
   text: 'Las dos de la Premier que todavía llevan apuestas en 2026-27. Detectamos cada marca, la ubicamos en la prenda y marcamos las que son casas de apuestas.'
@@ -111,7 +110,8 @@ country:
 	import Figure from '../components/Figure.svelte';
 	import IndustryTrend from '../components/IndustryTrend.svelte';
 	import KitAnalysis from '../components/KitAnalysis.svelte';
-	import Regulations from '../components/Regulations.svelte';
+	import BrazilShirts from '../components/regulations/BrazilShirts.svelte';
+	import Regulations from '../components/regulations/Regulations.svelte';
 	import Scenarios from '../components/Scenarios.svelte';
 	import StatTiles from '../components/StatTiles.svelte';
 
@@ -136,7 +136,11 @@ Pero en septiembre el gobierno de Brasil [prohibió las apuestas online y su pub
 
 ### No es un fenómeno local
 
-Las casas de apuestas avanzaron sobre casi todas las ligas y divisiones que miramos: aparecieron alguna vez en {v.betCountries} de los {v.countries} países. El freno más claro que encontraron son las regulaciones, y se ven en las camisetas.
+Las casas de apuestas avanzaron sobre casi todas las ligas y divisiones que miramos: aparecieron alguna vez en {v.betCountries} de los {v.countries} países. En Brasil, antes de que el gobierno [prohibiera las apuestas y su publicidad](https://www.lanacion.com.ar/el-mundo/lula-prohibio-las-apuestas-online-a-dias-de-las-elecciones-y-genero-el-rechazo-de-los-clubes-nid26092026/), las llevaban {v.brazilBet} de los {v.brazilKits} clubes de Primera en {v.brazilSeason}; el pico que encontramos en nuestro análisis fue en {v.brazilPeakYear}, con {v.brazilPeak}.
+
+<BrazilShirts />
+
+En otros países la regulación ya se ve en las camisetas.
 
 <Regulations />
 
@@ -206,7 +210,7 @@ Y tal vez uno de los casos más resonantes de los últimos tiempos no fue una ca
 <!-- Fuentes. Para la vista previa de cada link, sumar su URL en ../previews.ts -->
 
 [final]: https://en.wikipedia.org/wiki/2026_Copa_Sudamericana
-[brasil]: https://es-us.noticias.yahoo.com/lula-silva-prohibe-apuestas-deportivas-124520953.html
+[brasil]: https://www.lanacion.com.ar/el-mundo/lula-prohibio-las-apuestas-online-a-dias-de-las-elecciones-y-genero-el-rechazo-de-los-clubes-nid26092026/
 [h2bet]: https://www.otempo.com.br/sports/atletico/2026/10/3/atletico-confirma-fim-de-contrato-com-patrocinador-master-apos-mp-que-proibe-bets
 [nuevo]: https://www.otempo.com.br/sports/atletico/2026/11/18/atletico-tera-patrocinador-master-para-final-da-sul-americana-com-direito-a-promocao-para-a-massa
 [sportsbet]: https://www.instagram.com/p/DMBVCpvvcTk/

@@ -28,10 +28,17 @@
 	}
 
 	const stats = $derived($dataStore.global);
+	const brazil = $derived(stats?.regulations.find((r) => r.id === 'brazil')?.before);
+	const brazilPeak = $derived(
+		stats?.bans.series
+			.find((s) => s.country === 'Brasil' && s.division === 1)
+			?.years.map(({ year, front, sleeve }) => ({ year, bet: front + sleeve }))
+			.reduce((top, item) => (item.bet >= top.bet ? item : top))
+	);
 	const betSeries = $derived(stats?.industries.series.find((s) => s.name === 'Apuestas Online'));
 
 	const values = $derived<IntroValues | undefined>(
-		stats && betSeries
+		stats && betSeries && brazil && brazilPeak
 			? {
 					kits: $fmt.number(stats.totals.kits),
 					countries: stats.totals.countries,
@@ -43,7 +50,12 @@
 					start: $fmt.percent(betSeries.values[0], 1),
 					end: $fmt.percent(betSeries.values.at(-1)!),
 					leaguesFirst: stats.betting.leaguesFirst,
-					leaguesLast: stats.betting.leaguesLast
+					leaguesLast: stats.betting.leaguesLast,
+					brazilBet: brazil.bet,
+					brazilKits: brazil.kits,
+					brazilSeason: brazil.season,
+					brazilPeak: brazilPeak.bet,
+					brazilPeakYear: brazilPeak.year
 				}
 			: undefined
 	);
