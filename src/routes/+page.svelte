@@ -3,7 +3,8 @@
 	import { fade } from 'svelte/transition';
 	import { base } from '$app/paths';
 	import { t } from '$lib/i18n';
-	import { isDataLoaded, loadAll, loadingProgress } from '$lib/stores/dataStore';
+	import { isDataLoaded, loadAll, loadFailed, loadingProgress } from '$lib/stores/dataStore';
+	import ErrorScreen from '$lib/components/ErrorScreen.svelte';
 	import Hero from '$lib/components/Hero.svelte';
 	import ScrollProgress from '$lib/components/ScrollProgress.svelte';
 	import SectionDivider from '$lib/components/SectionDivider.svelte';
@@ -12,8 +13,10 @@
 	import Ley from './3_ley/Ley.svelte';
 	import Bans from './4_prohibiciones/Bans.svelte';
 
+	const load = () => loadAll([`${base}/crests/boca-juniors.png`]);
+
 	onMount(() => {
-		loadAll([`${base}/crests/boca-juniors.png`]);
+		load();
 	});
 
 	const markers = $derived([
@@ -24,7 +27,13 @@
 	]);
 </script>
 
-{#if !$isDataLoaded}
+{#if $loadFailed}
+	<ErrorScreen title={$t('error.data.title')} body={$t('error.data.body')}>
+		{#snippet actions()}
+			<button type="button" class="btn btn-primary" onclick={load}>{$t('error.retry')}</button>
+		{/snippet}
+	</ErrorScreen>
+{:else if !$isDataLoaded}
 	<div
 		class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-3 bg-base-100"
 		out:fade={{ duration: 300 }}

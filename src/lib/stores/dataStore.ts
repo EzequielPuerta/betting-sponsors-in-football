@@ -14,6 +14,10 @@ export const dataStore = { subscribe: _data.subscribe };
 
 const _progress = writable({ loaded: 0, total: 0 });
 const _allLoaded = writable(false);
+const _failed = writable(false);
+
+/** Algun dato no se pudo traer: la pagina ofrece reintentar */
+export const loadFailed = derived(_failed, ($v) => $v);
 
 export const loadingProgress = derived(_progress, ($p) =>
 	$p.total === 0 ? 0 : Math.round(($p.loaded / $p.total) * 100)
@@ -46,12 +50,15 @@ export async function loadAll(criticalImages: string[] = []) {
 	// +1 por las fuentes, +n por las imagenes criticas
 	_progress.set({ loaded: 0, total: keys.length + 1 + criticalImages.length });
 	_allLoaded.set(false);
+	_failed.set(false);
 
 	const results: Record<string, unknown> = {};
 
 	const dataPromises = keys.map(async (key) => {
 		const entry: RegistryEntry = dataRegistry[key];
 		const response = await fetch(`${base}/${entry.path}`);
+		// un 404 no rechaza el fetch: sin esto se intentaria leer la pagina de error como datos
+		if (!response.ok) throw new Error(`${response.status} ${entry.path}`);
 		if (entry.type === 'csv') {
 			results[key] = csvParse(
 				await response.text(),
@@ -64,11 +71,18 @@ export async function loadAll(criticalImages: string[] = []) {
 		_progress.update((p) => ({ ...p, loaded: p.loaded + 1 }));
 	});
 
-	const fontPromise = Promise.all(FONTS_TO_LOAD.map((f) => document.fonts.load(f))).then(() =>
-		_progress.update((p) => ({ ...p, loaded: p.loaded + 1 }))
-	);
+	// sin las fuentes la nota se lee igual, con las del sistema
+	const fontPromise = Promise.all(FONTS_TO_LOAD.map((f) => document.fonts.load(f)))
+		.catch(() => {})
+		.then(() => _progress.update((p) => ({ ...p, loaded: p.loaded + 1 })));
 
-	await Promise.all([...dataPromises, fontPromise, ...criticalImages.map(preloadImage)]);
+	try {
+		await Promise.all([...dataPromises, fontPromise, ...criticalImages.map(preloadImage)]);
+	} catch (error) {
+		console.error(error);
+		_failed.set(true);
+		return;
+	}
 	await tick();
 	_data.set(results as StoreData);
 	_allLoaded.set(true);

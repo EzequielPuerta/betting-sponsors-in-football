@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import { base } from '$app/paths';
 	import Combobox from '$lib/components/Combobox.svelte';
+	import { t } from '$lib/i18n';
 	import type { BetLogos, World } from '$lib/types/brands';
 	import { fmt } from '$lib/utils/format';
 	import { useData, useText } from '../../text';
@@ -16,6 +17,7 @@
 	let logos = $state<BetLogos>();
 	let world = $state<World>();
 	let visible = $state(false);
+	let failed = $state(false);
 
 	let country = $state('');
 	let division = $state('');
@@ -149,19 +151,31 @@
 		brand = '';
 	}
 
+	async function fetchData() {
+		failed = false;
+		try {
+			const [a, b] = await Promise.all(
+				['bet_logos', 'world'].map(async (name) => {
+					const response = await fetch(`${base}/data/${name}.json`);
+					if (!response.ok) throw new Error(`${response.status} ${name}.json`);
+					return response.json();
+				})
+			);
+			logos = a;
+			world = b;
+		} catch (error) {
+			console.error(error);
+			failed = true;
+		}
+	}
+
 	onMount(() => {
 		// los datos se piden recien cuando la seccion esta cerca
 		const load = new IntersectionObserver(
-			async ([entry]) => {
+			([entry]) => {
 				if (!entry.isIntersecting) return;
 				load.disconnect();
-				const [a, b] = await Promise.all(
-					['bet_logos', 'world'].map((name) =>
-						fetch(`${base}/data/${name}.json`).then((response) => response.json())
-					)
-				);
-				logos = a;
-				world = b;
+				fetchData();
 			},
 			{ rootMargin: '150% 0px' }
 		);
@@ -237,7 +251,14 @@
 			</div>
 		</div>
 
-		{#if open && logos}
+		{#if failed}
+			<div class="m-auto flex flex-col items-center gap-3 text-center" role="alert">
+				<p>{$t('error.data.title')}</p>
+				<button type="button" class="btn btn-primary btn-sm" onclick={fetchData}>
+					{$t('error.retry')}
+				</button>
+			</div>
+		{:else if open && logos}
 			<div
 				class="mx-auto min-h-0 w-full flex-1 {wide ? '' : 'mt-[22dvh]'}"
 				style:max-width="{panel}px"

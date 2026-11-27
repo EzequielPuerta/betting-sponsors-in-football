@@ -1,6 +1,7 @@
 <script lang="ts">
 	import '../app.css';
 	import { onMount, untrack } from 'svelte';
+	import { page } from '$app/state';
 	import { setConfiguration } from '@fundar/data-chart-telling';
 	import { isMobile } from '$lib/stores/device';
 	import { chartConfiguration } from '$lib/utils/chartTheme';
@@ -35,5 +36,8 @@
 
 <div class="bg-base-100">
 	{@render children()}
-	<Footer />
+	<!-- las fuentes no van en las paginas de error -->
+	{#if !page.error}
+		<Footer />
+	{/if}
 </div>
