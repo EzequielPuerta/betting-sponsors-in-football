@@ -60,6 +60,25 @@ region:
   'cuello': 'collar'
   'manga': 'sleeve'
   'parte_baja': 'lower part'
+explorer:
+  title: 'Explore the brands'
+  unit: 'Every shirt with an online betting company, by country, division and brand.'
+  country: 'Country'
+  division: 'Division'
+  division1: 'Top flight'
+  division2: 'Second tier'
+  brand: 'Brand'
+  all: 'All'
+  clear: 'Clear selection'
+  empty: 'No results'
+  hint: 'Pick a country or a brand'
+  kits: 'Shirts'
+  teams: 'Teams'
+  brands: 'Brands'
+  seasons: 'Seasons'
+  countries: 'Countries'
+  close: 'Close'
+  nothing: 'No shirts match that combination.'
 country:
   'Alemania': 'Germany'
   'Argentina': 'Argentina'
@@ -85,6 +104,7 @@ country:
 
 <script>
 	import BrandRanking from '../components/BrandRanking.svelte';
+	import BrandExplorer from '../components/brands/BrandExplorer.svelte';
 	import Card from '$lib/components/Card.svelte';
 	import Cards from '$lib/components/Cards.svelte';
 	import CountriesWithout from '../components/CountriesWithout.svelte';
@@ -133,6 +153,8 @@ That lets us compare thousands of shirts by the same standard, but it has limits
 <StatTiles />
 
 <BrandRanking />
+
+<BrandExplorer />
 
 ### The fastest-growing industry
 

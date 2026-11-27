@@ -10,10 +10,10 @@
   "homeShare": 0.9895592372616443
  },
  "betting": {
-  "brands": 186,
-  "kits": 1040,
-  "teams": 315,
-  "countries": 17,
+  "brands": 185,
+  "kits": 1039,
+  "teams": 314,
+  "countries": 16,
   "leaguesFirst": 1,
   "leaguesLast": 24
  },
@@ -234,7 +234,7 @@
      0.0787,
      0.0861,
      0.077,
-     0.1417,
+     0.1403,
      0.1916,
      0.1959,
      0.1749,
@@ -501,6 +501,13 @@
    "country": "Bolivia",
    "kits": 295,
    "teams": 45,
+   "from": "2000",
+   "to": "2026"
+  },
+  {
+   "country": "Estados Unidos",
+   "kits": 875,
+   "teams": 96,
    "from": "2000",
    "to": "2026"
   },
@@ -3812,7 +3819,7 @@
      {
       "year": 2022,
       "kits": 26,
-      "front": 1,
+      "front": 0,
       "sleeve": 0
      },
      {

@@ -60,6 +60,25 @@ region:
   'cuello': 'cuello'
   'manga': 'manga'
   'parte_baja': 'parte baja'
+explorer:
+  title: 'Explorá las marcas'
+  unit: 'Cada camiseta con una casa de apuestas online, por país, división y marca.'
+  country: 'País'
+  division: 'División'
+  division1: 'Primera'
+  division2: 'Segunda'
+  brand: 'Marca'
+  all: 'Todas'
+  clear: 'Quitar la selección'
+  empty: 'Sin resultados'
+  hint: 'Elegí un país o una marca'
+  kits: 'Camisetas'
+  teams: 'Equipos'
+  brands: 'Marcas'
+  seasons: 'Temporadas'
+  countries: 'Países'
+  close: 'Cerrar'
+  nothing: 'No hay camisetas con esa combinación.'
 country:
   'Alemania': 'Alemania'
   'Argentina': 'Argentina'
@@ -85,6 +104,7 @@ country:
 
 <script>
 	import BrandRanking from '../components/BrandRanking.svelte';
+	import BrandExplorer from '../components/brands/BrandExplorer.svelte';
 	import Card from '$lib/components/Card.svelte';
 	import Cards from '$lib/components/Cards.svelte';
 	import CountriesWithout from '../components/CountriesWithout.svelte';
@@ -133,6 +153,8 @@ Eso permite comparar miles de camisetas con el mismo criterio, pero tiene límit
 <StatTiles />
 
 <BrandRanking />
+
+<BrandExplorer />
 
 ### El rubro que más creció
 
