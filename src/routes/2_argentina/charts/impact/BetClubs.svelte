@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { base } from '$app/paths';
+	import KitLink from '$lib/components/KitLink.svelte';
 	import { t, td } from '../../text';
 	import type { SponsorRow, Team } from '$lib/types/match';
 
@@ -43,11 +44,14 @@
 		<article
 			class="flex flex-col items-center gap-1.5 border border-base-300 bg-base-100 p-2 font-sans"
 		>
-			<img
-				src="{base}/{team.kit}"
-				alt={$t('kit.alt', { name: team.name })}
-				class="aspect-square w-full object-contain"
-			/>
+			<div class="relative w-full">
+				<img
+					src="{base}/{team.kit}"
+					alt={$t('kit.alt', { name: team.name })}
+					class="aspect-square w-full object-contain"
+				/>
+				<KitLink url={team.kitUrl} archive={team.kitArchive} />
+			</div>
 			<div class="flex items-center gap-1.5">
 				<img src="{base}/{team.crest}" alt="" class="size-5 object-contain" />
 				<span class="text-xs leading-tight font-semibold">{team.name}</span>

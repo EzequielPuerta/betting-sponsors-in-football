@@ -123,6 +123,7 @@ wheel:
   bet: 'Casa de apuestas'
 # Como se muestran los nombres que vienen de los datos (la clave es el valor tal como esta en el json)
 industry:
+  'Consumo masivo': 'Consumo masivo'
   'Finanzas': 'Finanzas'
   'Apuestas': 'Apuestas'
   'Alimentos y bebidas': 'Alimentos y bebidas'
@@ -135,15 +136,68 @@ industry:
   'Servicios': 'Servicios'
   'Sin sponsor': 'Sin sponsor'
   'Otros': 'Otros'
+  'Apuestas Online': 'Apuestas online'
+  'Aseguradoras': 'Aseguradoras'
+  'Automotriz': 'Automotriz'
+  'Educación': 'Educación'
+  'Electrodomésticos': 'Electrodomésticos'
+  'Energía': 'Energía'
+  'Indumentaria y textil': 'Indumentaria y textil'
+  'Maquinaria y equipos': 'Maquinaria y equipos'
+  'Minería y metales': 'Minería y metales'
+  'Prensa': 'Prensa'
+  'Tecnología': 'Tecnología'
+  'Telecomunicaciones': 'Telecomunicaciones'
+  'Transporte y logística': 'Transporte y logística'
+  'Turismo': 'Turismo'
 region:
   'pecho': 'pecho'
   'pecho_superior': 'pecho superior'
   'cuello': 'cuello'
   'manga': 'manga'
   'parte_baja': 'parte baja'
+evolution:
+  unitFiltered: 'Cada miniatura es una camiseta. Arriba de cada año, cuántas llevan lo que elegiste sobre el total. Tocá una para verla.'
+  stats:
+    ofAll: 'de todas las camisetas'
+    ofTeam: 'de las camisetas de {team}'
+    ofCategory: 'de las que llevan algo de {category}'
+    count: '{n} de {total}'
+  search:
+    clear: 'Quitar la selección'
+    empty: 'Sin resultados'
+  team:
+    label: 'Equipo'
+    all: 'Todos'
+    unit: 'Las camisetas de {team}, año por año, con las marcas que detectamos. Tocá una para verla.'
+    noBrands: 'sin marcas'
+    noKit: 'sin camiseta'
+  filter:
+    label: 'Rubro o marca'
+    all: 'Casas de apuestas (vista original)'
+    categories: 'Rubros'
+    brands: 'Marcas'
+    rest: 'El resto'
+  title: 'Las camisetas de Primera, año por año'
+  unit: 'Cada miniatura es una camiseta. Arriba de cada año, cuántas llevan casa de apuestas sobre el total. Tocá una para verla.'
+  legend:
+    online: 'Apuestas online'
+    traditional: 'Apuestas tradicionales (bingos, casinos, loterías)'
+    none: 'Sin casa de apuestas'
+  badge:
+    online: 'online'
+    traditional: 'tradicional'
+  open: '{team}, {year}: ver la camiseta'
+  prev: 'Camiseta anterior'
+  next: 'Camiseta siguiente'
+  close: 'Cerrar'
+  position: '{n} de {total}'
+  noBrands: 'No detectamos marcas en esta camiseta.'
+  maker: 'fabricante'
 ---
 
 <script>
+	import KitEvolution from '../charts/evolution/KitEvolution.svelte';
 	import Impact from '../components/impact/Impact.svelte';
 	import Maradona from '../components/maradona/Maradona.svelte';
 	import Mark from '../components/story/Mark.svelte';
@@ -312,3 +366,23 @@ Como ninguna casa de apuestas aparece fuera del pecho, este gráfico no deja nin
 </Step>
 
 </Impact>
+
+<TextBlock>
+
+### Cómo llegaron a la camiseta
+
+Lo de {v.historyTo} no apareció de un día para otro. Miramos {v.historyKits} camisetas de la Primera División, de {v.historyFrom} a {v.historyTo}.
+
+Antes de las casas online, algunas ya llevaban **apuestas tradicionales**: bingos, casinos y loterías. Aparecen entre {v.traditionalFirst} y {v.traditionalLast}, nunca en más de {v.maxTraditional} camisetas por año, y después no vimos ninguna.
+
+Las **apuestas online** asomaron entre {v.pioneerFirst} y {v.pioneerLast}, con {v.pioneers}. Volvieron en {v.comeback}, en {v.comebackCount} camisetas, y como ya vimos, en {v.historyTo} llegaron a ser **{v.lastCount} de {v.lastTotal}**.
+
+</TextBlock>
+
+<KitEvolution />
+
+<TextBlock>
+
+Cada camiseta de color es publicidad que se ve en la cancha, en la tele y en la calle, también por chicos. Del otro lado está la ludopatía: qué dicen los números sobre adolescentes y qué hizo el Congreso es lo que viene.
+
+</TextBlock>

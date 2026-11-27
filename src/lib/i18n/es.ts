@@ -21,6 +21,8 @@ export const es = {
 	'hero.title': 'La camiseta no se mancha',
 	'hero.deck': 'Casas de apuestas en el fútbol y ludopatía.',
 	'hero.byline': 'Football Kit Archive',
+	'kit.link': 'Ver en Football Kit Archive',
+	'kit.plainLink': 'Ver en origen',
 	'kit.alt': (p) => `Camiseta de ${p.name}`,
 	'footer.intro':
 		'Panorama internacional: camisetas de Football Kit Archive de las dos primeras divisiones de 20 países, 2000-2026; sponsors detectados con OCR y reconocimiento de logos.',

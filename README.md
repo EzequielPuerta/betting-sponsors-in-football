@@ -45,14 +45,16 @@ The page loads static files from `static/data`, `static/crests` and `static/kits
 `football-kits` project, by `notebooks/outputs.ipynb` (code in `src/football_kits/outputs/`). The notebook writes
 to `outputs/` at the root of that project, with the same layout as `static/`; copy what changed by hand.
 
-| File                          | Content                                                                   |
-| ----------------------------- | ------------------------------------------------------------------------- |
-| `static/data/matches.json`    | Matches with round, date, kick-off time, venue, score and betting impact  |
-| `static/data/teams.json`      | Teams with crest, kit and detected sponsors (and which ones are betting)  |
-| `static/data/sponsors.csv`    | One row per team and sponsor: industry, shirt zone, main sponsor, betting |
-| `static/data/industries.json` | Main sponsor of each club grouped by industry, ready for the wheel chart  |
-| `static/data/global.json`     | International overview of the first section                               |
-| `static/examples/`            | Sample shirts of the first section                                        |
+| File                              | Content                                                                   |
+| --------------------------------- | ------------------------------------------------------------------------- |
+| `static/data/matches.json`        | Matches with round, date, kick-off time, venue, score and betting impact  |
+| `static/data/teams.json`          | Teams with crest, kit and detected sponsors (and which ones are betting)  |
+| `static/data/sponsors.csv`        | One row per team and sponsor: industry, shirt zone, main sponsor, betting |
+| `static/data/industries.json`     | Main sponsor of each club grouped by industry, ready for the wheel chart  |
+| `static/data/global.json`         | International overview of the first section                               |
+| `static/data/argentina_kits.json` | Top-flight shirts of every year, with the brands detected on each         |
+| `static/evolution/`               | Their thumbnails and photos                                               |
+| `static/examples/`                | Sample shirts of the first section                                        |
 
 Link previews (the card shown when hovering a source) are kept by hand in `src/routes/1_intro/previews.ts`.
 
@@ -80,7 +82,7 @@ src/
     2_argentina/  second block: the Argentine league
       content/    its text (es.md, en.md)
       components/ everything that is not a chart: maradona/ pick/ result/ impact/ story/ (steps)
-      charts/     the charts and their states: pick/ impact/
+      charts/     the charts and their states: pick/ impact/ evolution/
     3_ley/        third block: timeline of the gambling addiction law
 scripts/          hero video
 static/           generated data, crests and kits

@@ -22,6 +22,8 @@ export type KitExample = {
 	season: string;
 	/** Ruta relativa a la carpeta estatica */
 	image: string;
+	url: string | null;
+	archive: boolean;
 	brands: {
 		name: string;
 		type: 'sponsor' | 'fabricante';

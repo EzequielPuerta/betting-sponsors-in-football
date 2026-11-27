@@ -21,6 +21,8 @@ export const en = {
 	'hero.title': '"La camiseta no se mancha"',
 	'hero.deck': 'Betting companies in football, and gambling addiction.',
 	'hero.byline': 'Football Kit Archive',
+	'kit.link': 'View on Football Kit Archive',
+	'kit.plainLink': 'View source',
 	'kit.alt': (p) => `${p.name} shirt`,
 	'footer.intro':
 		'International overview: Football Kit Archive shirts from the top two divisions of 20 countries, 2000-2026; sponsors detected with OCR and logo recognition.',

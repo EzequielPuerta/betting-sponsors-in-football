@@ -123,6 +123,7 @@ wheel:
   bet: 'Betting company'
 # How names coming from the data are shown (the key is the value as it is in the json)
 industry:
+  'Consumo masivo': 'Consumer goods'
   'Finanzas': 'Finance'
   'Apuestas': 'Betting'
   'Alimentos y bebidas': 'Food and beverages'
@@ -135,15 +136,68 @@ industry:
   'Servicios': 'Services'
   'Sin sponsor': 'No sponsor'
   'Otros': 'Others'
+  'Apuestas Online': 'Online betting'
+  'Aseguradoras': 'Insurance'
+  'Automotriz': 'Automotive'
+  'Educación': 'Education'
+  'Electrodomésticos': 'Home appliances'
+  'Energía': 'Energy'
+  'Indumentaria y textil': 'Apparel and textiles'
+  'Maquinaria y equipos': 'Machinery and equipment'
+  'Minería y metales': 'Mining and metals'
+  'Prensa': 'Media'
+  'Tecnología': 'Technology'
+  'Telecomunicaciones': 'Telecommunications'
+  'Transporte y logística': 'Transport and logistics'
+  'Turismo': 'Tourism'
 region:
   'pecho': 'chest'
   'pecho_superior': 'upper chest'
   'cuello': 'collar'
   'manga': 'sleeve'
   'parte_baja': 'lower part'
+evolution:
+  unitFiltered: 'Each thumbnail is a shirt. Above each year, how many carry what you picked out of the total. Tap one to see it.'
+  stats:
+    ofAll: 'of all shirts'
+    ofTeam: 'of {team} shirts'
+    ofCategory: 'of those carrying something from {category}'
+    count: '{n} of {total}'
+  search:
+    clear: 'Clear selection'
+    empty: 'No results'
+  team:
+    label: 'Team'
+    all: 'All'
+    unit: '{team} shirts, year by year, with the brands we detected. Tap one to see it.'
+    noBrands: 'no brands'
+    noKit: 'no shirt'
+  filter:
+    label: 'Industry or brand'
+    all: 'Betting companies (original view)'
+    categories: 'Industries'
+    brands: 'Brands'
+    rest: 'Everything else'
+  title: 'Top-flight shirts, year by year'
+  unit: 'Each thumbnail is a shirt. Above each year, how many carry a betting company out of the total. Tap one to see it.'
+  legend:
+    online: 'Online betting'
+    traditional: 'Traditional gambling (bingo halls, casinos, lotteries)'
+    none: 'No betting company'
+  badge:
+    online: 'online'
+    traditional: 'traditional'
+  open: '{team}, {year}: see the shirt'
+  prev: 'Previous shirt'
+  next: 'Next shirt'
+  close: 'Close'
+  position: '{n} of {total}'
+  noBrands: 'We detected no brands on this shirt.'
+  maker: 'kit maker'
 ---
 
 <script>
+	import KitEvolution from '../charts/evolution/KitEvolution.svelte';
 	import Impact from '../components/impact/Impact.svelte';
 	import Maradona from '../components/maradona/Maradona.svelte';
 	import Mark from '../components/story/Mark.svelte';
@@ -312,3 +366,23 @@ Since no betting company appears outside the chest, this chart leaves none out.
 </Step>
 
 </Impact>
+
+<TextBlock>
+
+### How they got onto the shirt
+
+What we see in {v.historyTo} did not appear overnight. We looked at {v.historyKits} top-flight shirts, from {v.historyFrom} to {v.historyTo}.
+
+Before online betting arrived, some already carried **traditional gambling**: bingo halls, casinos and lotteries. They show up between {v.traditionalFirst} and {v.traditionalLast}, never on more than {v.maxTraditional} shirts a year, and we saw none afterwards.
+
+**Online betting** first peeked out between {v.pioneerFirst} and {v.pioneerLast}, with {v.pioneers}. It came back in {v.comeback}, on {v.comebackCount} shirts, and as we already saw, by {v.historyTo} it had reached **{v.lastCount} of {v.lastTotal}**.
+
+</TextBlock>
+
+<KitEvolution />
+
+<TextBlock>
+
+Every coloured shirt is advertising seen in the stadium, on television and on the street, by children too. On the other side is gambling addiction: what the numbers say about teenagers, and what Congress did, comes next.
+
+</TextBlock>

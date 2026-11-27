@@ -63,6 +63,10 @@ export type Team = {
 	officialName: string;
 	crest: string;
 	kit: string;
+	/** Pagina de donde sale la foto (null si no hay) */
+	kitUrl: string | null;
+	/** La foto salio de Football Kit Archive */
+	kitArchive: boolean;
 	manufacturer: string | null;
 	sponsor: string | null;
 	/** Todos los sponsors matcheados en la camiseta */

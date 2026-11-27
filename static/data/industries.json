@@ -17,6 +17,10 @@
    "clubs": 1
   },
   {
+   "industry": "Consumo masivo",
+   "clubs": 1
+  },
+  {
    "industry": "Gubernamental",
    "clubs": 1
   },
@@ -30,10 +34,6 @@
   },
   {
    "industry": "Retail y e-commerce",
-   "clubs": 1
-  },
-  {
-   "industry": "Salud",
    "clubs": 1
   },
   {
@@ -359,7 +359,7 @@
       "crest": "crests/velez-sarsfield.png"
      },
      "sponsor": "Saphirus",
-     "industry": "Salud",
+     "industry": "Consumo masivo",
      "isBet": false
     }
    ]

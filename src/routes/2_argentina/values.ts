@@ -39,7 +39,41 @@ export function argentinaValues(
 	const rank = counts.findIndex((c) => c.industry === BET_INDUSTRY) + 1;
 	const top = counts[0];
 
+	// la historia de las camisetas de Primera, año por año
+	const history = data.argentinaKits?.kits ?? [];
+	const kindsOf = (kit: (typeof history)[number]) => new Set(kit.brands.map((b) => b.bet));
+	const years = [...new Set(history.map((k) => k.year))].sort((a, z) => a - z);
+	const countOf = (year: number, kind: 'online' | 'traditional') =>
+		history.filter((k) => k.year === year && kindsOf(k).has(kind)).length;
+	const traditionalYears = years.filter((y) => countOf(y, 'traditional'));
+	const onlineYears = years.filter((y) => countOf(y, 'online'));
+	// desde cuando las casas online volvieron para quedarse, y quienes las habian llevado antes
+	const comeback = onlineYears.find((y, i) => onlineYears.slice(i).every((x, j) => x === y + j));
+	const early = onlineYears.filter((y) => y < (comeback ?? 0));
+	const pioneers = new Map<string, Set<string>>();
+	for (const kit of history.filter((k) => early.includes(k.year))) {
+		for (const brand of kit.brands.filter((b) => b.bet === 'online')) {
+			pioneers.set(kit.team, (pioneers.get(kit.team) ?? new Set()).add(brand.name));
+		}
+	}
+	const lastYear = years.at(-1) ?? 0;
+
 	return {
+		historyFrom: years[0],
+		historyTo: lastYear,
+		historyKits: history.length,
+		maxTraditional: Math.max(0, ...years.map((y) => countOf(y, 'traditional'))),
+		traditionalFirst: traditionalYears[0],
+		traditionalLast: traditionalYears.at(-1),
+		pioneerFirst: early[0],
+		pioneerLast: early.at(-1),
+		pioneers: format.list(
+			[...pioneers].map(([team, brands]) => `${team} (${format.list([...brands])})`)
+		),
+		comeback,
+		comebackCount: countOf(comeback ?? 0, 'online'),
+		lastCount: countOf(lastYear, 'online'),
+		lastTotal: history.filter((k) => k.year === lastYear).length,
 		total,
 		rounds: rounds(matches).length,
 		maxPicks: MAX_PICKS,
