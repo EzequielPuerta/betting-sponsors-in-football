@@ -12,7 +12,7 @@ regulations:
   england: 'La Premier League [acordó sacarlas del frente](https://uk.sports.yahoo.com/news/premier-league-clubs-ban-gambling-112115133.html)'
   shirtsIn: 'camisetas en'
   next: 'próxima'
-  pending: 'Nuestras camisetas de 2026 son anteriores a la medida: el efecto todavía no se ve.'
+  pending: 'Nuestras camisetas de 2026 son anteriores a la medida.'
   sleeve: 'Las {n} que quedan las llevan en la manga.'
 analysis:
   title: 'Cómo se lee una camiseta'

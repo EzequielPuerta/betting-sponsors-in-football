@@ -12,7 +12,7 @@ regulations:
   england: 'The Premier League [agreed to drop them from shirt fronts](https://uk.sports.yahoo.com/news/premier-league-clubs-ban-gambling-112115133.html)'
   shirtsIn: 'shirts in'
   next: 'next'
-  pending: 'Our 2026 shirts predate the measure: its effect does not show yet.'
+  pending: 'Our 2026 shirts predate the measure.'
   sleeve: 'The {n} left carry them on the sleeve.'
 analysis:
   title: 'How a shirt is read'
