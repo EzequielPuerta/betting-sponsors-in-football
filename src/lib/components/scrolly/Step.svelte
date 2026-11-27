@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import ScrollyStep from '$lib/components/scrolly/ScrollyStep.svelte';
+	import ScrollyStep from './ScrollyStep.svelte';
 	import { useShow } from './story';
 
 	let {

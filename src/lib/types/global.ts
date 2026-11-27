@@ -34,7 +34,41 @@ export type KitExample = {
 	}[];
 };
 
+export type BanYear = {
+	year: number;
+	kits: number;
+	/** Camisetas con una casa de apuestas online en el cuerpo (cualquier zona que no sea la manga) */
+	front: number;
+	/** Las que la llevan solo en la manga */
+	sleeve: number;
+};
+
+export type Bans = {
+	/** Casas de apuestas en las camisetas del ultimo año */
+	survivors: {
+		country: string;
+		division: number;
+		team: string;
+		brand: string;
+		/** Va solo en la manga */
+		sleeve: boolean;
+	}[];
+	series: { country: string; division: number; years: BanYear[] }[];
+	/** Logos recortados de las camisetas donde la casa de apuestas sigue */
+	crops: {
+		country: string;
+		team: string;
+		season: string;
+		brand: string;
+		/** Ruta relativa a la carpeta estatica */
+		image: string;
+		url: string | null;
+		archive: boolean;
+	}[];
+};
+
 export type GlobalStats = {
+	bans: Bans;
 	totals: {
 		kits: number;
 		teams: number;

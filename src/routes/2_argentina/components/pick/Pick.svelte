@@ -4,7 +4,7 @@
 	import MatchScatter from '../../charts/pick/MatchScatter.svelte';
 	import { configurations, type PickState } from '../../charts/pick/configurations';
 	import ScrollGate from './ScrollGate.svelte';
-	import { provideShow } from '../story/story';
+	import { provideShow } from '$lib/components/scrolly/story';
 
 	/** Los `<Step>` del markdown */
 	let { children }: { children: Snippet } = $props();

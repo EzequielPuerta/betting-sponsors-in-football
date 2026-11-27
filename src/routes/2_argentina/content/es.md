@@ -207,7 +207,7 @@ evolution:
 	import PickList from '../components/pick/PickList.svelte';
 	import Results from '../components/result/Results.svelte';
 	import SeasonStats from '../components/impact/SeasonStats.svelte';
-	import Step from '../components/story/Step.svelte';
+	import Step from '$lib/components/scrolly/Step.svelte';
 	import TextBlock from '$lib/components/TextBlock.svelte';
 
 	let { v } = $props();

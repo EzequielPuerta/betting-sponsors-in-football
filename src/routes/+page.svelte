@@ -10,6 +10,7 @@
 	import Intro from './1_intro/Intro.svelte';
 	import Argentina from './2_argentina/Argentina.svelte';
 	import Ley from './3_ley/Ley.svelte';
+	import Bans from './4_prohibiciones/Bans.svelte';
 
 	onMount(() => {
 		loadAll([`${base}/crests/boca-juniors.png`]);
@@ -18,7 +19,8 @@
 	const markers = $derived([
 		{ id: '#seccion-intro', label: $t('section.intro.title') },
 		{ id: '#seccion-argentina', label: $t('section.argentina.title') },
-		{ id: '#seccion-ley', label: $t('section.law.title') }
+		{ id: '#seccion-ley', label: $t('section.law.title') },
+		{ id: '#seccion-prohibiciones', label: $t('section.bans.title') }
 	]);
 </script>
 
@@ -64,5 +66,13 @@
 			deck={$t('section.law.deck')}
 		/>
 		<Ley />
+
+		<SectionDivider
+			id="seccion-prohibiciones"
+			n={4}
+			title={$t('section.bans.title')}
+			deck={$t('section.bans.deck')}
+		/>
+		<Bans />
 	</ScrollProgress>
 {/if}

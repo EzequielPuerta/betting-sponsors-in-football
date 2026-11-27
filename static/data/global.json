@@ -610,5 +610,7253 @@
     }
    ]
   }
- ]
+ ],
+ "bans": {
+  "series": [
+   {
+    "country": "Alemania",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Alemania",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 18,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 18,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 18,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Argentina",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 1
+     },
+     {
+      "year": 2008,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 1
+     },
+     {
+      "year": 2009,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 1
+     },
+     {
+      "year": 2010,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 30,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 31,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 28,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 26,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 26,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 28,
+      "front": 3,
+      "sleeve": 1
+     },
+     {
+      "year": 2023,
+      "kits": 28,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 28,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 30,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 30,
+      "front": 10,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Argentina",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 30,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 26,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 21,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 21,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 25,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 25,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 25,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 32,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 32,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 35,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 37,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 37,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 38,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 36,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 36,
+      "front": 3,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Belgica",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 17,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 16,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 16,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 15,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 16,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 16,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 16,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 16,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 18,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 18,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 18,
+      "front": 8,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 16,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 16,
+      "front": 9,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 16,
+      "front": 8,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 18,
+      "front": 7,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Belgica",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 6,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 8,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 8,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 12,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 15,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 15,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 16,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 10,
+      "front": 6,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Bolivia",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 9,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 17,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Bolivia",
+    "division": 2,
+    "years": [
+     {
+      "year": 2001,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 29,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 28,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 26,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 20,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 20,
+      "front": 7,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 20,
+      "front": 12,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 20,
+      "front": 14,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 20,
+      "front": 13,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 20,
+      "front": 10,
+      "sleeve": 1
+     }
+    ]
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "years": [
+     {
+      "year": 2001,
+      "kits": 25,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 20,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 20,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 20,
+      "front": 13,
+      "sleeve": 1
+     },
+     {
+      "year": 2024,
+      "kits": 20,
+      "front": 16,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 20,
+      "front": 11,
+      "sleeve": 1
+     },
+     {
+      "year": 2026,
+      "kits": 20,
+      "front": 11,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 19,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 21,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 19,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 17,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 16,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 16,
+      "front": 7,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 16,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 16,
+      "front": 8,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 16,
+      "front": 13,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Chile",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 9,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 11,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 9,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 13,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 13,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 17,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 16,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 16,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 16,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 16,
+      "front": 1,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Colombia",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 11,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 13,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 13,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 17,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 20,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 20,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 20,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 21,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 20,
+      "front": 7,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 20,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 20,
+      "front": 9,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 20,
+      "front": 9,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 20,
+      "front": 8,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Colombia",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 11,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 13,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 14,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 15,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 16,
+      "front": 9,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 16,
+      "front": 11,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 16,
+      "front": 7,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 15,
+      "front": 1,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Ecuador",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 9,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 9,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 9,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 11,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 11,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 16,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 16,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 16,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 16,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 16,
+      "front": 1,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Ecuador",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 11,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 10,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 10,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 9,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 12,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 12,
+      "front": 1,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "España",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 20,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 20,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 20,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 20,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 20,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 20,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 20,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 20,
+      "front": 9,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 20,
+      "front": 7,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "España",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 22,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 22,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 1
+     },
+     {
+      "year": 2018,
+      "kits": 22,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 22,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 22,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Estados Unidos",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 13,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 19,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 19,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 19,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 23,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 26,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 27,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 28,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 29,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 29,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 30,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 30,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Estados Unidos",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 26,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 25,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 29,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 31,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 30,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 26,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 25,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Francia",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 20,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 20,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 20,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Francia",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Holanda",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 18,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 18,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 18,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Holanda",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 11,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 13,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 11,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 11,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 17,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 17,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 17,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 19,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 20,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 20,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Inglaterra",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 20,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 20,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 20,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 20,
+      "front": 7,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 20,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 20,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 20,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 20,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 20,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 20,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 20,
+      "front": 9,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 20,
+      "front": 9,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 20,
+      "front": 8,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 20,
+      "front": 11,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 20,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 20,
+      "front": 8,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 20,
+      "front": 8,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 20,
+      "front": 8,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 20,
+      "front": 9,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 20,
+      "front": 8,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 2
+     }
+    ]
+   },
+   {
+    "country": "Inglaterra",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 24,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 24,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 24,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 24,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 24,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 24,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 24,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 24,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 24,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 24,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 24,
+      "front": 8,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 24,
+      "front": 11,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 24,
+      "front": 16,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 24,
+      "front": 12,
+      "sleeve": 1
+     },
+     {
+      "year": 2020,
+      "kits": 24,
+      "front": 12,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 24,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 24,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 24,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 24,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 24,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 24,
+      "front": 5,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Italia",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 20,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 20,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 20,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 20,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 20,
+      "front": 3,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Italia",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 24,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 22,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 22,
+      "front": 2,
+      "sleeve": 1
+     },
+     {
+      "year": 2011,
+      "kits": 22,
+      "front": 3,
+      "sleeve": 2
+     },
+     {
+      "year": 2012,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 2
+     },
+     {
+      "year": 2013,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 22,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 19,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 20,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Mexico",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 21,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 18,
+      "front": 2,
+      "sleeve": 1
+     },
+     {
+      "year": 2017,
+      "kits": 18,
+      "front": 2,
+      "sleeve": 1
+     },
+     {
+      "year": 2018,
+      "kits": 18,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 19,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 18,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 18,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 18,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 18,
+      "front": 8,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 18,
+      "front": 7,
+      "sleeve": 1
+     },
+     {
+      "year": 2025,
+      "kits": 18,
+      "front": 12,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 18,
+      "front": 9,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Mexico",
+    "division": 2,
+    "years": [
+     {
+      "year": 2015,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 16,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 17,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 18,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 15,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 14,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 14,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 15,
+      "front": 2,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Paraguay",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 9,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 9,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Paraguay",
+    "division": 2,
+    "years": [
+     {
+      "year": 2001,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Peru",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 11,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 13,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 13,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 17,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 16,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 20,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 18,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 19,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 19,
+      "front": 11,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 18,
+      "front": 8,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 19,
+      "front": 7,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 18,
+      "front": 4,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Peru",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 11,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 13,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 18,
+      "front": 2,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 18,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 18,
+      "front": 10,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 18,
+      "front": 11,
+      "sleeve": 1
+     },
+     {
+      "year": 2023,
+      "kits": 18,
+      "front": 9,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 18,
+      "front": 9,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 18,
+      "front": 8,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 18,
+      "front": 12,
+      "sleeve": 2
+     }
+    ]
+   },
+   {
+    "country": "Portugal",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 9,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 22,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 19,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 24,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 18,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 18,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 18,
+      "front": 6,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 18,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 18,
+      "front": 5,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 18,
+      "front": 3,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Uruguay",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 9,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 10,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 9,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 11,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 9,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 8,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 13,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Uruguay",
+    "division": 2,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 2,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 13,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Venezuela",
+    "division": 1,
+    "years": [
+     {
+      "year": 2000,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2001,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2002,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2003,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2004,
+      "kits": 5,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2005,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 6,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2008,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 12,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 17,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 19,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 19,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 20,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 19,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 21,
+      "front": 1,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 16,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 15,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 14,
+      "front": 4,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 14,
+      "front": 3,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 14,
+      "front": 5,
+      "sleeve": 0
+     }
+    ]
+   },
+   {
+    "country": "Venezuela",
+    "division": 2,
+    "years": [
+     {
+      "year": 2001,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2006,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2007,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2009,
+      "kits": 1,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2010,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2011,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2012,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2013,
+      "kits": 3,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2014,
+      "kits": 4,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2015,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2016,
+      "kits": 7,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2017,
+      "kits": 13,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2018,
+      "kits": 13,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2019,
+      "kits": 15,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2020,
+      "kits": 14,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2021,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2022,
+      "kits": 18,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2023,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2024,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 16,
+      "front": 0,
+      "sleeve": 0
+     },
+     {
+      "year": 2026,
+      "kits": 17,
+      "front": 1,
+      "sleeve": 0
+     }
+    ]
+   }
+  ],
+  "crops": [
+   {
+    "country": "Italia",
+    "team": "Inter Milan",
+    "season": "2026-27",
+    "brand": "Betsson",
+    "image": "bans/inter-milan.webp",
+    "url": "https://www.footballkitarchive.com/inter-milan-2026-27-home-kit-441194/",
+    "archive": true
+   },
+   {
+    "country": "Italia",
+    "team": "AS Roma",
+    "season": "2026-27",
+    "brand": "Eurobet",
+    "image": "bans/as-roma.webp",
+    "url": "https://www.footballkitarchive.com/as-roma-2026-27-home-kit-429595/",
+    "archive": true
+   },
+   {
+    "country": "Belgica",
+    "team": "Cercle Brugge",
+    "season": "2026-27",
+    "brand": "Goldenpalace",
+    "image": "bans/cercle-brugge.webp",
+    "url": "https://www.footballkitarchive.com/cercle-brugge-2026-27-home-kit-494786/",
+    "archive": true
+   },
+   {
+    "country": "Belgica",
+    "team": "Standard Liège",
+    "season": "2026-27",
+    "brand": "Circus",
+    "image": "bans/standard-liege.webp",
+    "url": "https://www.footballkitarchive.com/standard-liege-2026-27-home-kit-490280/",
+    "archive": true
+   },
+   {
+    "country": "Inglaterra",
+    "team": "AFC Bournemouth",
+    "season": "2026-27",
+    "brand": "MrQ",
+    "image": "bans/afc-bournemouth.webp",
+    "url": "https://www.footballkitarchive.com/afc-bournemouth-2026-27-home-kit-494718/",
+    "archive": true
+   },
+   {
+    "country": "Inglaterra",
+    "team": "Aston Villa",
+    "season": "2026-27",
+    "brand": "Betano",
+    "image": "bans/aston-villa.webp",
+    "url": "https://www.footballkitarchive.com/aston-villa-2026-27-home-kit-441200/",
+    "archive": true
+   }
+  ],
+  "survivors": [
+   {
+    "country": "Alemania",
+    "division": 2,
+    "team": "1. FC Kaiserslautern",
+    "brand": "Novoline",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 1,
+    "team": "River Plate",
+    "brand": "Betano",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 1,
+    "team": "Boca Juniors",
+    "brand": "Betsson",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 1,
+    "team": "Racing Club de Avellaneda",
+    "brand": "Betsson",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 1,
+    "team": "CA San Lorenzo",
+    "brand": "Casino Buenos Aires",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 1,
+    "team": "Newell's Old Boys",
+    "brand": "City Center",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 1,
+    "team": "Rosario Central",
+    "brand": "City Center",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 1,
+    "team": "Argentinos Juniors",
+    "brand": "Mr. Bet",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 1,
+    "team": "CA Huracán",
+    "brand": "Mr. Bet",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 1,
+    "team": "Independiente Rivadavia",
+    "brand": "Sports Bet AR",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 1,
+    "team": "CA Independiente",
+    "brand": "Sportsbet.io",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 2,
+    "team": "Colón de Santa Fe",
+    "brand": "bplay",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 2,
+    "team": "Chacarita Juniors",
+    "brand": "Mr. Bet",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 2,
+    "team": "Temperley",
+    "brand": "Mr. Bet",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 1,
+    "team": "Club Brugge",
+    "brand": "Betsson",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 1,
+    "team": "Royal Antwerp",
+    "brand": "Circus",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 1,
+    "team": "Standard Liège",
+    "brand": "Circus",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 1,
+    "team": "Cercle Brugge",
+    "brand": "Goldenpalace",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 1,
+    "team": "RAAL La Louvière",
+    "brand": "Goldenpalace",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 1,
+    "team": "Royal Charleroi",
+    "brand": "Napoleon Sports & Casino",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 1,
+    "team": "OH Leuven",
+    "brand": "Starcasino",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 2,
+    "team": "Club NXT",
+    "brand": "Betsson",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 2,
+    "team": "KAS Eupen",
+    "brand": "Bwin",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 2,
+    "team": "Royal Francs Borains",
+    "brand": "Napoleon Sports & Casino",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 2,
+    "team": "FCV Dender EH",
+    "brand": "Starcasino",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 2,
+    "team": "K Beerschot VA",
+    "brand": "Starcasino",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 2,
+    "team": "KSC Lokeren",
+    "brand": "Starcasino",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "Flamengo",
+    "brand": "Betano",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "Cruzeiro EC",
+    "brand": "Betnacional",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "SC Corinthians Paulista",
+    "brand": "Esportes da Sorte",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "EC Bahia",
+    "brand": "Esportiva Bet",
+    "sleeve": true
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "Santos FC",
+    "brand": "Novibet",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "CR Vasco da Gama",
+    "brand": "Sportingbet",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "Palmeiras",
+    "brand": "Sportingbet",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "Fluminense",
+    "brand": "Superbet",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "São Paulo FC",
+    "brand": "Superbet",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "Clube do Remo",
+    "brand": "Vaidebet",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "Botafogo",
+    "brand": "Vbet",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "team": "América Mineiro",
+    "brand": "Bet Bra",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "team": "Vila Nova FC",
+    "brand": "Bet dá Sorte",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "team": "Athletic Club (MG)",
+    "brand": "Betnacional",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "team": "Sport Recife",
+    "brand": "Betnacional",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "team": "Atlético Goianiense",
+    "brand": "Blaze",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "team": "Clube de Regatas Brasil",
+    "brand": "Bolsa De Aposta",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "team": "Criciúma EC",
+    "brand": "Bolsa De Aposta",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "team": "Ceará SC",
+    "brand": "Esportes da Sorte",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "team": "Clube Náutico Capibaribe",
+    "brand": "Esportes da Sorte",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "team": "Grêmio Novorizontino",
+    "brand": "Pagol Bet",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "team": "Goiás EC",
+    "brand": "Viva Sorte",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "team": "Audax Italiano",
+    "brand": "Apuestas Royal",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "team": "CD Cobresal",
+    "brand": "Apuestas Royal",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "team": "CD Limache",
+    "brand": "Apuestas Royal",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "team": "Deportes Concepción",
+    "brand": "Apuestas Royal",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "team": "Everton de Viña del Mar",
+    "brand": "Apuestas Royal",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "team": "La Serena",
+    "brand": "Apuestas Royal",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "team": "Universidad de Concepción",
+    "brand": "Apuestas Royal",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "team": "Unión La Calera",
+    "brand": "Apuestas Royal",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "team": "Ñublense",
+    "brand": "Apuestas Royal",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "team": "O'Higgins",
+    "brand": "BC.GAME",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "team": "Colo Colo",
+    "brand": "JugaBet",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "team": "Universidad de Chile",
+    "brand": "JugaBet",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
+    "team": "Coquimbo Unido",
+    "brand": "Pin-Up Casino",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 2,
+    "team": "Santiago Wanderers",
+    "brand": "Latamwin",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 1,
+    "team": "CD Once Caldas",
+    "brand": "BetPlay",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 1,
+    "team": "Club Junior FC",
+    "brand": "BetPlay",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 1,
+    "team": "Cúcuta Deportivo",
+    "brand": "BetPlay",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 1,
+    "team": "Independiente Santa Fe",
+    "brand": "BetPlay",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 1,
+    "team": "Internacional de Bogotá",
+    "brand": "BetPlay",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 1,
+    "team": "Atlético Nacional",
+    "brand": "Betsson",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 1,
+    "team": "Fortaleza CEIF",
+    "brand": "Stake",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 1,
+    "team": "Independiente Medellín",
+    "brand": "Wplay",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 2,
+    "team": "Atlético FC",
+    "brand": "BetPlay",
+    "sleeve": false
+   },
+   {
+    "country": "Ecuador",
+    "division": 1,
+    "team": "Guayaquil City",
+    "brand": "Ecuabet",
+    "sleeve": false
+   },
+   {
+    "country": "Ecuador",
+    "division": 2,
+    "team": "22 de Julio FC",
+    "brand": "Legal Sports",
+    "sleeve": false
+   },
+   {
+    "country": "Francia",
+    "division": 1,
+    "team": "RC Strasbourg Alsace",
+    "brand": "Winamax",
+    "sleeve": false
+   },
+   {
+    "country": "Inglaterra",
+    "division": 1,
+    "team": "Aston Villa",
+    "brand": "Betano",
+    "sleeve": true
+   },
+   {
+    "country": "Inglaterra",
+    "division": 1,
+    "team": "AFC Bournemouth",
+    "brand": "MrQ",
+    "sleeve": true
+   },
+   {
+    "country": "Inglaterra",
+    "division": 2,
+    "team": "Stoke City",
+    "brand": "bet365",
+    "sleeve": false
+   },
+   {
+    "country": "Inglaterra",
+    "division": 2,
+    "team": "West Ham United",
+    "brand": "BoyleSports",
+    "sleeve": false
+   },
+   {
+    "country": "Inglaterra",
+    "division": 2,
+    "team": "Middlesbrough FC",
+    "brand": "Midnite",
+    "sleeve": false
+   },
+   {
+    "country": "Inglaterra",
+    "division": 2,
+    "team": "Wolverhampton Wanderers",
+    "brand": "Midnite",
+    "sleeve": false
+   },
+   {
+    "country": "Inglaterra",
+    "division": 2,
+    "team": "Queens Park Rangers",
+    "brand": "MrQ",
+    "sleeve": false
+   },
+   {
+    "country": "Italia",
+    "division": 1,
+    "team": "Inter Milan",
+    "brand": "Betsson",
+    "sleeve": false
+   },
+   {
+    "country": "Italia",
+    "division": 1,
+    "team": "AC Monza",
+    "brand": "DAZN Bet",
+    "sleeve": false
+   },
+   {
+    "country": "Italia",
+    "division": 1,
+    "team": "AS Roma",
+    "brand": "Eurobet",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
+    "division": 1,
+    "team": "Atlas FC",
+    "brand": "Caliente",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
+    "division": 1,
+    "team": "Chivas de Guadalajara",
+    "brand": "Caliente",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
+    "division": 1,
+    "team": "Club América",
+    "brand": "Caliente",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
+    "division": 1,
+    "team": "Club Puebla",
+    "brand": "Caliente",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
+    "division": 1,
+    "team": "Club Tijuana",
+    "brand": "Caliente",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
+    "division": 1,
+    "team": "FC Juárez",
+    "brand": "Caliente",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
+    "division": 1,
+    "team": "Rayados Monterrey",
+    "brand": "Codere",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
+    "division": 1,
+    "team": "Cruz Azul",
+    "brand": "Novibet",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
+    "division": 1,
+    "team": "CF Pachuca",
+    "brand": "Play do it",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
+    "division": 2,
+    "team": "CD Tapatio",
+    "brand": "Caliente",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
+    "division": 2,
+    "team": "Piratas FC",
+    "brand": "Caliente",
+    "sleeve": false
+   },
+   {
+    "country": "Peru",
+    "division": 1,
+    "team": "Alianza Lima",
+    "brand": "Apuesta Total",
+    "sleeve": false
+   },
+   {
+    "country": "Peru",
+    "division": 1,
+    "team": "Sport Boys Association",
+    "brand": "Apuesta Total",
+    "sleeve": false
+   },
+   {
+    "country": "Peru",
+    "division": 1,
+    "team": "Universitario de Deportes",
+    "brand": "Apuesta Total",
+    "sleeve": false
+   },
+   {
+    "country": "Peru",
+    "division": 1,
+    "team": "FBC Melgar",
+    "brand": "Stake",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "FC Porto",
+    "brand": "Betano",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "Sporting CP",
+    "brand": "Betano",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "Académico de Viseu FC",
+    "brand": "Betclic",
+    "sleeve": true
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "Casa Pia AC",
+    "brand": "Betclic",
+    "sleeve": true
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "CS Maritimo",
+    "brand": "Bwin",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "Casa Pia AC",
+    "brand": "Bwin",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "FC Arouca",
+    "brand": "Bwin",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "FC Famalicão",
+    "brand": "Bwin",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "FC Alverca",
+    "brand": "DAZN Bet",
+    "sleeve": true
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "CD Santa Clara",
+    "brand": "Lebull",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "CF Estrela da Amadora",
+    "brand": "Lebull",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "Rio Ave FC",
+    "brand": "Lebull",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "Moreirense FC",
+    "brand": "Placard",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "GD Estoril Praia",
+    "brand": "Solverde",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "SC Braga",
+    "brand": "Solverde",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 2,
+    "team": "FC Porto B",
+    "brand": "Betano",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 2,
+    "team": "Sporting CP B",
+    "brand": "Betano",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 2,
+    "team": "CD Feirense",
+    "brand": "ESC Online",
+    "sleeve": false
+   },
+   {
+    "country": "Venezuela",
+    "division": 1,
+    "team": "Caracas FC",
+    "brand": "1xBet",
+    "sleeve": false
+   },
+   {
+    "country": "Venezuela",
+    "division": 1,
+    "team": "Academia Anzoátegui FC",
+    "brand": "Apuestas Royal",
+    "sleeve": false
+   },
+   {
+    "country": "Venezuela",
+    "division": 1,
+    "team": "Carabobo FC",
+    "brand": "Apuestas Royal",
+    "sleeve": false
+   },
+   {
+    "country": "Venezuela",
+    "division": 1,
+    "team": "Deportivo Táchira",
+    "brand": "TriunfoBet",
+    "sleeve": false
+   },
+   {
+    "country": "Venezuela",
+    "division": 1,
+    "team": "Trujillanos FC",
+    "brand": "TriunfoBet",
+    "sleeve": false
+   },
+   {
+    "country": "Venezuela",
+    "division": 2,
+    "team": "Ureña SC",
+    "brand": "Apuestas Royal",
+    "sleeve": false
+   }
+  ]
+ }
 }

@@ -3,7 +3,7 @@
 	import AdaptiveScrolly from '$lib/components/scrolly/AdaptiveScrolly.svelte';
 	import ImpactChart from '../../charts/impact/ImpactChart.svelte';
 	import { configurations, type ImpactState } from '../../charts/impact/configurations';
-	import { provideShow } from '../story/story';
+	import { provideShow } from '$lib/components/scrolly/story';
 
 	/** Los `<Step>` del markdown */
 	let { children }: { children: Snippet } = $props();
