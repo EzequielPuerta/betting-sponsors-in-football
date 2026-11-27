@@ -22,9 +22,10 @@ maradona:
     kicker: 'Hasta dónde llegan las casas de apuestas'
     text: '¿Qué ocurre en el fútbol de todos los días?'
   scrollHint: 'Seguí bajando ↓'
-  soundOn: '🔇 Activar sonido'
-  soundOff: '🔊 Silenciar'
+  soundOn: 'Activar sonido'
+  soundOff: 'Silenciar'
   youtube: 'Ver el video en YouTube'
+  skip: 'Saltar video'
 pick:
   feedback:
     none: 'Todavía no elegiste ninguno. Hacé clic en cualquier punto.'

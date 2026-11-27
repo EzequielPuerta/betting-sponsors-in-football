@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
+	import { onMount, tick } from 'svelte';
 	import { t } from '../../text';
 	import { navigating } from '$lib/stores/navigation';
 	import VideoStage, { type VideoMode } from './VideoStage.svelte';
@@ -61,6 +61,7 @@
 	const STEPS: Step[] = [...TIMED, ...SCROLLED, FINAL];
 
 	let section = $state<HTMLElement>();
+	let stage = $state<ReturnType<typeof VideoStage>>();
 	let progress = $state(0);
 	let muted = $state(true);
 	let time = $state(0);
@@ -88,6 +89,15 @@
 	);
 
 	const _top = () => (section?.getBoundingClientRect().top ?? 0) + window.scrollY;
+
+	/** Salta al ultimo cuadro y al mensaje final, desde donde ya se puede seguir bajando */
+	async function skip() {
+		stage?.skip();
+		entered = cutReached = ended = true;
+		// primero se suelta el freno de scroll; si no, devolveria al lector adonde estaba
+		await tick();
+		if (section) window.scrollTo({ top: _top() + section.offsetHeight - window.innerHeight });
+	}
 
 	onMount(() => {
 		const update = () => {
@@ -138,6 +148,7 @@
 <section bind:this={section} class="relative h-[300dvh]" aria-label={$t('maradona.aria')}>
 	<div class="sticky top-0 h-dvh overflow-hidden bg-black text-white">
 		<VideoStage
+			bind:this={stage}
 			{mode}
 			{muted}
 			bind:time
@@ -181,15 +192,25 @@
 
 		{#if cutReached && (active === TIMED.length || finalShown)}
 			<div
-				class="pointer-events-none absolute inset-x-0 bottom-16 flex animate-bounce justify-center font-sans text-sm text-white/70 md:bottom-6"
+				class="pointer-events-none absolute inset-x-0 bottom-24 flex animate-bounce justify-center font-sans text-sm text-white/70 md:bottom-11"
 			>
 				{$t('maradona.scrollHint')}
 			</div>
 		{/if}
 
+		{#if !ended}
+			<button
+				type="button"
+				class="btn absolute bottom-10 left-4 z-20 touch-manipulation border-white/30 bg-black/50 text-white btn-sm hover:bg-black/70"
+				onclick={skip}
+			>
+				{$t('maradona.skip')}
+			</button>
+		{/if}
+
 		<button
 			type="button"
-			class="btn absolute right-4 bottom-4 z-20 min-w-40 touch-manipulation border-white/30 bg-black/50 text-white btn-sm hover:bg-black/70"
+			class="btn absolute right-4 bottom-10 z-20 min-w-40 touch-manipulation border-white/30 bg-black/50 text-white btn-sm hover:bg-black/70"
 			class:animate-pulse={muted && !cutReached}
 			onclick={() => (muted = !muted)}
 		>

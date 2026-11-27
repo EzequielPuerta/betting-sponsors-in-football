@@ -47,6 +47,12 @@
 		if (Math.abs(video.currentTime - at) > 0.3) video.currentTime = at;
 	}
 
+	/** Lo deja en el final, como si se hubiera visto entero: no se vuelve a reproducir */
+	export function skip() {
+		started = firstPartDone = resumed = finished = true;
+		_hold(END_AT);
+	}
+
 	function _play() {
 		void video?.play().catch(() => {});
 	}

@@ -22,9 +22,10 @@ maradona:
     kicker: 'How far betting companies reach'
     text: 'What happens in everyday football?'
   scrollHint: 'Keep scrolling ↓'
-  soundOn: '🔇 Turn sound on'
-  soundOff: '🔊 Mute'
+  soundOn: 'Turn sound on'
+  soundOff: 'Mute'
   youtube: 'Watch the video on YouTube'
+  skip: 'Skip video'
 pick:
   feedback:
     none: "You haven't picked any yet. Click on any dot."
