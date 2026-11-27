@@ -1,5 +1,6 @@
 <script>
 	import Card from '$lib/components/Card.svelte';
+	import Capture from '../components/Capture.svelte';
 	import Cards from '$lib/components/Cards.svelte';
 	import Stat from '$lib/components/Stat.svelte';
 	import Stats from '$lib/components/Stats.svelte';
@@ -9,7 +10,7 @@
 	let { v } = $props();
 </script>
 
-### Before the law, the problem
+### The current picture
 
 The door opens early. According to UNICEF, children start betting [at around 13, boys above all, through digital wallets][unicef], and most bets are on sports, football in particular.
 
@@ -50,11 +51,36 @@ It is not only money. Garrahan Hospital warns that gambling addiction in childre
 
 > If you or someone close needs help in Argentina, [Sedronar's helpline 141][iprofesional] is free, anonymous and open all year.
 
+### When betting gets into the game
+
+The harm does not stop with the person betting. When money rides on what happens during a match, athletes are caught in the middle: some receive threats, others are suspected of playing against their own team.
+
+In November 2026, 22-year-old Argentine tennis player Juan Manuel La Serna posted [the messages a bettor sent him][serna] during the Florianópolis Challenger. In mid-match he was asked to take it to a tie break; La Serna won without playing one, and then came the threats against him and his family.
+
+> “Now you are going to pay in blood,” one of the messages read. “Tennis players, all my colleagues, [get these messages constantly][serna2],” La Serna said afterwards.
+
+<Capture src="news/la-serna-mensajes.png" href="https://tn.com.ar/resizer/v2/en-una-de-las-capturas-el-usuario-le-escribio-vas-a-pagar-de-alguna-forma-el-dinero-que-nos-hiciste-perder-pero-la-intimidacion-fue-mucho-mas-alla-en-otro-mensaje-el-agresor-le-advirtio-los-proximos-seran-tu-familiamanulaserna-ig-C3NUHKID3BGALJOMLUAZQCQZZU.jpg?auth=083d28ec006bd7b5296938b9165c34ea7b52c37f6117cdd23375f2fca0091c28&width=1440" alt="Screenshot of the messages a bettor sent to La Serna" caption="Screenshots of the messages, shared by La Serna on Instagram. Via TN. He also shared others with explicit, extremely violent photos, which I chose not to show." />
+
+In football, suspicion sometimes falls on the squad itself.
+
+<Cards>
+<Card title="El Porvenir, 2022">
+
+The fourth-tier club [reported to the police and the AFA][porvenir] that players had taken money to throw matches. The case ended with [a single conviction][porvenirFallo]: a players’ agent, who received a six-month suspended prison sentence.
+
+</Card>
+<Card title="Godoy Cruz, 2024">
+
+A [complaint by the Buenos Aires City Lottery][godoy] over alleged match-fixing put the squad under suspicion. The players [denied it][godoyDescargo].
+
+</Card>
+</Cards>
+
 ### The law
 
 On 26 November 2026, the Senate unanimously passed into law the bill on gambling addiction prevention and online betting regulation. It made it at the wire: had it not been taken up before 30 November, [it would have lapsed][caducidad] and the process would have started over.
 
-### Two years of waiting, in order
+### Two years of waiting
 
 <Timeline>
 
@@ -88,25 +114,25 @@ The Pope travels to [Buenos Aires, Córdoba and Luján][visita]. We found no sig
 
 </Event>
 
-<Event date="23 November" title="“Do not let this bill die”" highlight>
+<Event date="23 November 2026" title="“Do not let this bill die”" highlight>
 
 The bishops publish an open letter to the senators that [takes up that line of the Pope's][carta2026], roughly “life is a breath… but good endures”, to ask for a vote before the bill lapses.
 
 </Event>
 
-<Event date="24 November" title="The Government holds its course">
+<Event date="24 November 2026" title="The Government holds its course">
 
 The presidential office lets it be known that [the Church's appeal will not change its timetable][postura]. It wants amendments, which would send the bill back to the lower house.
 
 </Event>
 
-<Event date="25 November" title="A last-minute deal">
+<Event date="25 November 2026" title="A last-minute deal">
 
 The joint committees, with [14 bills on the table][chequeado], [fail to agree on a report][plenario]. With the Church present and over 20,000 signatures in support, the ruling party and Peronists [agree to vote the lower-house text unchanged][acuerdo] and to handle the Government's amendments separately.
 
 </Event>
 
-<Event date="26 November" title="It's law: 72 votes to 0" highlight>
+<Event date="26 November 2026" title="It's law: 72 votes to 0" highlight>
 
 The Senate [passes the lower-house text after the Church's strong appeal][sancion]. Senator Patricia Bullrich suggests calling it the “Leo XIV law”.
 
@@ -179,3 +205,9 @@ In the top flight we went through, **{v.betTeams} of {v.teams} clubs** wear a be
 [iprofesional]: https://www.iprofesional.com/actualidad/470070-contundentes-datos-que-muestran-por-que-ludopatia-ya-es-un-flagelo-en-argentina
 [unicef]: https://www.unicef.org/argentina/apuestas-online-salud-mental
 [garrahan]: https://www.portalgarrahan.org.ar/material/ludopatia-infanto-juvenil-una-adiccion-compleja/
+[serna]: https://www.lanacion.com.ar/deportes/tenis/un-tenista-argentino-compartio-las-amenazas-de-muerte-que-recibio-por-parte-de-apostadores-vas-a-nid25112026/
+[serna2]: https://www.elancasti.com.ar/politica-y-economia/la-serna-los-tenistas-convivimos-amenazas-apostadores-n626850
+[porvenir]: https://www.c5n.com/deportes/escandalo-el-futbol-argentino-equipo-echo-8-jugadores-apuestas-ilegales-n11785
+[porvenirFallo]: https://www.infobae.com/deportes/2025/05/29/un-arbitro-penales-insolitos-y-goles-en-contra-los-supuestos-arreglos-de-partidos-vinculados-a-las-apuestas-que-investiga-la-justicia/
+[godoy]: https://el-periodico.com.ar/deportes/jugadores-de-godoy-cruz-involucrados-en-acusaciones-por-apuestas-deportivas_a6744f985775d679e17be9844
+[godoyDescargo]: https://www.todojujuy.com/deportes/futbolistas-godoy-cruz-se-expresaron-denuncias-su-contra-apuestas-deportivas-n261314

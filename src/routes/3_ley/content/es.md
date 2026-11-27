@@ -1,5 +1,6 @@
 <script>
 	import Card from '$lib/components/Card.svelte';
+	import Capture from '../components/Capture.svelte';
 	import Cards from '$lib/components/Cards.svelte';
 	import Stat from '$lib/components/Stat.svelte';
 	import Stats from '$lib/components/Stats.svelte';
@@ -9,7 +10,7 @@
 	let { v } = $props();
 </script>
 
-### Antes de la ley, el problema
+### El contexto actual
 
 La puerta de entrada se abre temprano. Según UNICEF, los chicos empiezan a apostar [alrededor de los 13 años, sobre todo los varones, a través de las billeteras virtuales][unicef], y la mayor parte de las apuestas son deportivas, especialmente en el fútbol.
 
@@ -50,11 +51,36 @@ No es solo plata. El Hospital Garrahan advierte que la adicción al juego en chi
 
 > Si vos o alguien cercano necesita ayuda, la [Línea 141 de Sedronar][iprofesional] es gratuita, anónima y atiende todo el año.
 
+### Las apuestas dentro de la cancha
+
+El daño no termina en quien apuesta. Cuando hay plata puesta en lo que pasa durante un partido, los deportistas quedan en el medio: algunos reciben amenazas y otros, sospechas de jugar en contra de su propio equipo.
+
+En noviembre de 2026, el tenista argentino Juan Manuel La Serna, de 22 años, mostró [los mensajes que le mandó un apostador][serna] en el Challenger de Florianópolis. Durante el partido le pedía que llegara a un tie break; La Serna ganó sin jugarlo, y entonces llegaron las amenazas contra él y su familia.
+
+> “Ahora vas a pagar con sangre”, decía uno de los mensajes. “Los tenistas, todos mis colegas, [recibimos estos mensajes constantemente][serna2]”, contó después La Serna.
+
+<Capture src="news/la-serna-mensajes.png" href="https://tn.com.ar/resizer/v2/en-una-de-las-capturas-el-usuario-le-escribio-vas-a-pagar-de-alguna-forma-el-dinero-que-nos-hiciste-perder-pero-la-intimidacion-fue-mucho-mas-alla-en-otro-mensaje-el-agresor-le-advirtio-los-proximos-seran-tu-familiamanulaserna-ig-C3NUHKID3BGALJOMLUAZQCQZZU.jpg?auth=083d28ec006bd7b5296938b9165c34ea7b52c37f6117cdd23375f2fca0091c28&width=1440" alt="Captura de los mensajes que un apostador le envió a La Serna" caption="Capturas de los mensajes, compartidas por La Serna en Instagram. Vía TN. También compartió otras con fotos de violencia extrema explícita, que decidí no mostrar." />
+
+En el fútbol, la sospecha apunta a veces al propio plantel.
+
+<Cards>
+<Card title="El Porvenir, 2022">
+
+El club de Primera C [denunció ante la policía y la AFA][porvenir] que jugadores habían recibido dinero para “ir para atrás”. La causa terminó con [un solo condenado][porvenirFallo]: un representante, a seis meses de prisión en suspenso.
+
+</Card>
+<Card title="Godoy Cruz, 2024">
+
+Una [denuncia de la Lotería de la Ciudad de Buenos Aires][godoy] por presuntos arreglos puso al plantel bajo sospecha. Los futbolistas [lo negaron][godoyDescargo].
+
+</Card>
+</Cards>
+
 ### La ley
 
 El 26 de noviembre de 2026, el Senado convirtió en ley, por unanimidad, el proyecto de prevención de la ludopatía y regulación de las apuestas online. Llegó sobre el límite: si no se trataba antes del 30 de noviembre, [perdía estado parlamentario][caducidad] y había que empezar de nuevo.
 
-### Dos años de espera, en orden
+### Dos años de espera
 
 <Timeline>
 
@@ -88,25 +114,25 @@ El Papa recorre [Buenos Aires, Córdoba y Luján][visita]. No encontramos que ha
 
 </Event>
 
-<Event date="23 de noviembre" title="“No dejen morir este proyecto”" highlight>
+<Event date="23 de noviembre de 2026" title="“No dejen morir este proyecto”" highlight>
 
 Los obispos publican una carta abierta a los senadores que [retoma aquella frase del Papa][carta2026], “es un soplo la vida… pero perdura el bien”, para pedir la sanción antes de que el proyecto caduque.
 
 </Event>
 
-<Event date="24 de noviembre" title="El Gobierno no cambia de estrategia">
+<Event date="24 de noviembre de 2026" title="El Gobierno no cambia de estrategia">
 
 La Casa Rosada deja trascender que [el reclamo de la Iglesia no va a alterar sus tiempos][postura]. Quiere introducir cambios, lo que obligaría a devolver el proyecto a Diputados.
 
 </Event>
 
-<Event date="25 de noviembre" title="Acuerdo de último momento">
+<Event date="25 de noviembre de 2026" title="Acuerdo de último momento">
 
 El plenario de comisiones, con [14 proyectos sobre la mesa][chequeado], [no logra un dictamen][plenario]. Con la Iglesia presente y más de 20.000 firmas de apoyo, oficialismo y peronismo [acuerdan votar el texto de Diputados sin cambios][acuerdo] y tratar aparte las modificaciones que pide el Gobierno.
 
 </Event>
 
-<Event date="26 de noviembre" title="Es ley: 72 votos a 0" highlight>
+<Event date="26 de noviembre de 2026" title="Es ley: 72 votos a 0" highlight>
 
 El Senado [aprueba el texto de Diputados tras el fuerte reclamo de la Iglesia][sancion]. Patricia Bullrich propone llamarla “ley León XIV”.
 
@@ -179,3 +205,9 @@ En la Primera División que recorrimos, **{v.betTeams} de {v.teams} clubes** lle
 [iprofesional]: https://www.iprofesional.com/actualidad/470070-contundentes-datos-que-muestran-por-que-ludopatia-ya-es-un-flagelo-en-argentina
 [unicef]: https://www.unicef.org/argentina/apuestas-online-salud-mental
 [garrahan]: https://www.portalgarrahan.org.ar/material/ludopatia-infanto-juvenil-una-adiccion-compleja/
+[serna]: https://www.lanacion.com.ar/deportes/tenis/un-tenista-argentino-compartio-las-amenazas-de-muerte-que-recibio-por-parte-de-apostadores-vas-a-nid25112026/
+[serna2]: https://www.elancasti.com.ar/politica-y-economia/la-serna-los-tenistas-convivimos-amenazas-apostadores-n626850
+[porvenir]: https://www.c5n.com/deportes/escandalo-el-futbol-argentino-equipo-echo-8-jugadores-apuestas-ilegales-n11785
+[porvenirFallo]: https://www.infobae.com/deportes/2025/05/29/un-arbitro-penales-insolitos-y-goles-en-contra-los-supuestos-arreglos-de-partidos-vinculados-a-las-apuestas-que-investiga-la-justicia/
+[godoy]: https://el-periodico.com.ar/deportes/jugadores-de-godoy-cruz-involucrados-en-acusaciones-por-apuestas-deportivas_a6744f985775d679e17be9844
+[godoyDescargo]: https://www.todojujuy.com/deportes/futbolistas-godoy-cruz-se-expresaron-denuncias-su-contra-apuestas-deportivas-n261314

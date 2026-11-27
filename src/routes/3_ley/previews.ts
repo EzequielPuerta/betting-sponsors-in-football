@@ -5,6 +5,51 @@ import type { LinkPreviewData } from '$lib/components/LinkPreview.svelte';
  * La clave es la URL tal como figura en el markdown.
  */
 export const PREVIEWS: Record<string, LinkPreviewData> = {
+	'https://www.lanacion.com.ar/deportes/tenis/un-tenista-argentino-compartio-las-amenazas-de-muerte-que-recibio-por-parte-de-apostadores-vas-a-nid25112026/':
+		{
+			site: 'La Nación',
+			title:
+				'Un tenista argentino compartió las amenazas de muerte que recibió por parte de apostadores: “Vas a pagar con sangre”',
+			description:
+				'Juan Manuel La Serna recibió mensajes de un usuario que su rival llegara al tie break para no perder su dinero durante el Challenger de Florianópolis, en Brasil'
+		},
+	'https://www.elancasti.com.ar/politica-y-economia/la-serna-los-tenistas-convivimos-amenazas-apostadores-n626850':
+		{
+			site: 'El Ancasti',
+			title: 'La Serna: “Los tenistas convivimos con amenazas de apostadores”',
+			description:
+				'El tenista catamarqueño Juan Manuel La Serna contó a El Ancasti cómo recibió amenazas de apostadores y cuestionó la falta de protección en el circuito.'
+		},
+	'https://www.c5n.com/deportes/escandalo-el-futbol-argentino-equipo-echo-8-jugadores-apuestas-ilegales-n11785':
+		{
+			site: 'C5N',
+			title: 'Escándalo en el fútbol argentino: equipo echó a 8 jugadores por apuestas ilegales',
+			description:
+				'Los futbolistas decidieron “ir para atrás” para recibir una importante suma de dinero. El arquero involucrado se quebró, confesó y desató una polémica que incluyó piñas en el…'
+		},
+	'https://www.infobae.com/deportes/2025/05/29/un-arbitro-penales-insolitos-y-goles-en-contra-los-supuestos-arreglos-de-partidos-vinculados-a-las-apuestas-que-investiga-la-justicia/':
+		{
+			site: 'Infobae',
+			title:
+				'Un árbitro, penales insólitos y goles en contra: los supuestos arreglos de partidos vinculados a las apuestas que investiga la Justicia',
+			description:
+				'Un repaso por las causas judiciales en curso relacionados con posibles amaños en el fútbol argentino'
+		},
+	'https://el-periodico.com.ar/deportes/jugadores-de-godoy-cruz-involucrados-en-acusaciones-por-apuestas-deportivas_a6744f985775d679e17be9844':
+		{
+			site: 'El Periódico',
+			title: 'Jugadores de Godoy Cruz involucrados en acusaciones por apuestas deportivas',
+			description:
+				'Las sospechas se dieron luego de la denuncia de la Lotería de la Ciudad de Buenos Aires contra el Tomba por presuntos arreglos de partidos.'
+		},
+	'https://www.todojujuy.com/deportes/futbolistas-godoy-cruz-se-expresaron-denuncias-su-contra-apuestas-deportivas-n261314':
+		{
+			site: 'Todo Jujuy',
+			title:
+				'Futbolistas de Godoy Cruz se expresaron tras denuncias en su contra por apuestas deportivas',
+			description:
+				'Federico Rasmussen fue uno de los futbolistas que se expresó y rechazó las imputaciones. El entrenador Ernesto Pedernera también apoyó a los jugadores.'
+		},
 	'https://www.infobae.com/politica/2024/11/27/camara-de-diputados-en-vivo-comenzo-la-sesion-por-las-modificaciones-a-la-ley-de-ludopatia-y-juego-online/':
 		{
 			site: 'Infobae',
