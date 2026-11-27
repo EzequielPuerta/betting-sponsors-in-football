@@ -17,11 +17,13 @@
 
 			<!-- antes → despues: cantidades arriba y temporadas abajo, alineadas en las mismas columnas -->
 			<div class="grid grid-cols-[1fr_auto_1fr] items-center gap-x-3 text-center">
-				<span class="text-2xl font-extrabold whitespace-nowrap tabular-nums">
+				<span class="text-3xl font-extrabold whitespace-nowrap tabular-nums md:text-4xl">
 					{text('common.count', before)}
 				</span>
 				<span class="text-xl text-base-content/50">→</span>
-				<span class="text-2xl font-extrabold whitespace-nowrap text-primary tabular-nums">
+				<span
+					class="text-3xl font-extrabold whitespace-nowrap text-primary tabular-nums md:text-4xl"
+				>
 					{after ? text('common.count', after) : '?'}
 				</span>
 

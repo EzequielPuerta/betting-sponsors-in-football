@@ -11,7 +11,8 @@
 	const missing = $derived(MAX_PICKS - $pickedIds.length);
 
 	let blocked = $state(false);
-	let lastY = 0;
+	/** El lector ya esta mas abajo con permiso (salto con la barra de avance, o paso habiendo elegido) */
+	let past = false;
 	let timer: ReturnType<typeof setTimeout> | undefined;
 
 	/**
@@ -24,17 +25,29 @@
 		return el.getBoundingClientRect().bottom + window.scrollY - window.innerHeight;
 	}
 
-	function clamp() {
-		const previous = lastY;
-		lastY = window.scrollY;
-		// solo frena a quien intenta pasar desde arriba: no a quien salto mas abajo con la barra de avance
-		if (missing <= 0 || $navigating) return;
-		const max = limit();
-		if (max === null || window.scrollY <= max || previous > max + 1) return;
+	function stop(max: number) {
 		window.scrollTo({ top: max, behavior: 'instant' });
 		blocked = true;
 		clearTimeout(timer);
 		timer = setTimeout(() => (blocked = false), 3000);
+	}
+
+	function clamp() {
+		const max = limit();
+		if (max === null) return;
+		const beyond = window.scrollY > max + 1;
+		// no depende de donde estaba antes: un scroll fuerte llega en varios eventos ya pasado el limite
+		if (!beyond || missing <= 0 || $navigating) past = beyond;
+		else if (!past) stop(max);
+	}
+
+	/** La rueda se frena antes de moverse, para que no se vea el rebote */
+	function wheel(event: WheelEvent) {
+		if (event.ctrlKey || event.deltaY <= 0 || missing <= 0 || past || $navigating) return;
+		const max = limit();
+		if (max === null || window.scrollY + event.deltaY <= max) return;
+		event.preventDefault();
+		stop(max);
 	}
 
 	$effect(() => {
@@ -42,10 +55,14 @@
 	});
 
 	onMount(() => {
-		lastY = window.scrollY;
+		// si la pagina se recarga mas abajo, no se lo trae de vuelta
+		const max = limit();
+		past = max !== null && window.scrollY > max + 1;
 		window.addEventListener('scroll', clamp, { passive: true });
+		window.addEventListener('wheel', wheel, { passive: false });
 		return () => {
 			window.removeEventListener('scroll', clamp);
+			window.removeEventListener('wheel', wheel);
 			clearTimeout(timer);
 		};
 	});

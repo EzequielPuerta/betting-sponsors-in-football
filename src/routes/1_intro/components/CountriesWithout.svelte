@@ -19,7 +19,7 @@
 		{#each countries as item (item.country)}
 			<li class="flex flex-col gap-2 border-t-4 border-primary bg-base-200 p-4 text-center">
 				<p class="text-left font-semibold">{dataName('country', item.country)}</p>
-				<span class="text-2xl font-extrabold whitespace-nowrap tabular-nums">
+				<span class="text-3xl font-extrabold whitespace-nowrap tabular-nums md:text-4xl">
 					{text('common.count', { bet: 0, kits: $fmt.number(item.kits) })}
 				</span>
 				<div class="divider my-1 text-xs text-base-content/60">

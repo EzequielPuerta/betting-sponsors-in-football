@@ -201,7 +201,7 @@
 		{#if !ended}
 			<button
 				type="button"
-				class="btn absolute bottom-10 left-4 z-20 touch-manipulation border-white/30 bg-black/50 text-white btn-sm hover:bg-black/70"
+				class="btn absolute bottom-10 left-4 z-20 touch-manipulation border-white/30 bg-black/50 text-white btn-sm hover:bg-black/70 md:w-40"
 				onclick={skip}
 			>
 				{$t('maradona.skip')}
@@ -210,7 +210,7 @@
 
 		<button
 			type="button"
-			class="btn absolute right-4 bottom-10 z-20 min-w-40 touch-manipulation border-white/30 bg-black/50 text-white btn-sm hover:bg-black/70"
+			class="btn absolute right-4 bottom-10 z-20 touch-manipulation border-white/30 bg-black/50 text-white btn-sm hover:bg-black/70 md:w-40"
 			class:animate-pulse={muted && !cutReached}
 			onclick={() => (muted = !muted)}
 		>
