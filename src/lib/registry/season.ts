@@ -1,3 +1,4 @@
+import type { GlobalStats } from '$lib/types/global';
 import type { Industries } from '$lib/types/industry';
 import type { Match, SponsorRow, Team } from '$lib/types/match';
 import type { CsvEntry, JsonEntry } from '$lib/types/registry';
@@ -7,6 +8,10 @@ export const seasonRegistry = {
 		type: 'json',
 		path: 'data/matches.json'
 	} satisfies JsonEntry<Match[]>,
+	global: {
+		type: 'json',
+		path: 'data/global.json'
+	} satisfies JsonEntry<GlobalStats>,
 	teams: {
 		type: 'json',
 		path: 'data/teams.json'

@@ -3,6 +3,12 @@
  * Los textos salen de nuestros propios diccionarios y datos, no de entrada del usuario.
  */
 
-/** Igual que Highlight.svelte: un punto de color y el texto en negrita */
-export const hl = (color: string, text: string) =>
-	`<strong class="font-sans font-bold"><span class="mr-1 inline-block size-3 translate-y-px rounded-full align-baseline" style="background-color:${color}"></span>${text}</strong>`;
+/** El `[texto](url)` y la `**negrita**` de un rotulo escrito en markdown, como HTML */
+export const inline = (label: string) =>
+	label
+		.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, text, url) => link(url, text))
+		.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+
+/** Link a una fuente: se abre en otra pestaña */
+export const link = (url: string, text: string) =>
+	`<a class="link underline decoration-primary underline-offset-2 hover:text-primary" href="${url}" target="_blank" rel="noopener noreferrer">${text}</a>`;

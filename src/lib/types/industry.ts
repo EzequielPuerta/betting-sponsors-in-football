@@ -15,7 +15,7 @@ export type IndustryGroup = {
 	clubs: IndustryClub[];
 };
 
-/** Sponsor principal de cada club agrupado por industria (se arma en scripts/build_data.py) */
+/** Sponsor principal de cada club agrupado por industria (lo genera el proyecto football-kits) */
 export type Industries = {
 	/** Clubes por industria, de mayor a menor */
 	counts: { industry: string; clubs: number }[];

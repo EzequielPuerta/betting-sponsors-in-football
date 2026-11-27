@@ -119,6 +119,18 @@
 	--viewport-h: 100dvh;
 }
 
+/*
+ * La unica columna de la pagina: prosa, graficos y fotos comparten ancho y margenes. Los componentes de adentro
+ * no ponen los suyos. El hero y las
+ * portadillas usan el mismo ancho para su texto; el video y los scrollys van a todo el ancho.
+ */
+@utility column {
+	width: 100%;
+	max-width: 56rem;
+	margin-inline: auto;
+	padding-inline: 1rem;
+}
+
 /* Cuerpo de texto en serif, rotulos y graficos en sans */
 .prose-story {
 	font-family: var(--font-serif);
@@ -133,6 +145,74 @@
 	letter-spacing: 0.08em;
 	text-transform: uppercase;
 	color: var(--color-primary);
+}
+
+/*
+ * Texto largo: el contenedor de un .md (o de cualquier nota). Da formato a lo que sale del markdown y aire a los
+ * componentes intercalados. El ancho lo pone `column`: `<div class="story column flex flex-col gap-5">`.
+ * Esta en la capa `components`, asi cualquier clase de utilidad puede pisarlo.
+ */
+@layer components {
+	.story {
+		& > :is(p, ul:not([class]), ol, blockquote) {
+			font-family: var(--font-serif);
+			font-size: 1.25rem;
+			line-height: 1.55;
+		}
+		/* listas del markdown: las de los componentes llevan clases propias y quedan como estan */
+		& > ul:not([class]) {
+			list-style: disc;
+			padding-left: 1.5rem;
+		}
+		& > ol {
+			list-style: decimal;
+			padding-left: 1.5rem;
+		}
+		& > blockquote {
+			border-left: 4px solid var(--color-primary);
+			padding-left: 1rem;
+		}
+		& > h3 {
+			margin-top: 3rem;
+			font-size: 1.875rem;
+			line-height: 1.2;
+		}
+		/* aire arriba y abajo de graficos, fotos y tarjetas */
+		& > :is(figure, div, ul[class]) {
+			margin-block: 1.25rem;
+		}
+		& a {
+			text-decoration: underline;
+			text-decoration-color: var(--color-primary);
+			text-underline-offset: 2px;
+		}
+		& a:hover {
+			color: var(--color-primary);
+		}
+	}
+}
+
+/* Texto de un paso de scrolly escrito en markdown */
+@layer components {
+	.step-text {
+		& > * + * {
+			margin-top: 0.75rem;
+		}
+		& h4 {
+			font-family: var(--font-sans);
+			font-size: 1.25rem;
+			font-weight: 700;
+		}
+		& ol {
+			list-style: decimal;
+			padding-left: 1.25rem;
+			font-family: var(--font-sans);
+			font-size: 1rem;
+		}
+		& ol li + li {
+			margin-top: 0.5rem;
+		}
+	}
 }
 
 /* Mientras el segundo scrolly esta en pantalla, la pagina "engancha" en su comienzo */

@@ -1,6 +1,12 @@
 import { derived, writable } from 'svelte/store';
 import { en } from './en';
-import { es, type Message } from './es';
+import { es } from './es';
+import type { Message } from './types';
+
+/*
+ * Idioma activo y textos compartidos (marco de la pagina y valores que vienen de los datos). El texto de cada
+ * bloque de la nota esta en los .md de su carpeta `content/`.
+ */
 
 export type Locale = 'es' | 'en';
 export const LOCALES: Locale[] = ['es', 'en'];
@@ -8,10 +14,9 @@ export const LOCALES: Locale[] = ['es', 'en'];
 /** Etiqueta BCP 47 que se usa para formatear numeros y fechas en cada idioma */
 export const FORMAT_TAGS: Record<Locale, string> = { es: 'es-AR', en: 'en-GB' };
 
-export type MessageKey = keyof typeof es;
 type Params = Record<string, unknown>;
 
-const dictionaries: Record<Locale, Record<string, Message>> = { es, en };
+const common = { es, en };
 const STORAGE_KEY = 'locale';
 
 const _locale = writable<Locale>('es');
@@ -49,8 +54,8 @@ export function setLocale(next: Locale) {
 	}
 }
 
-function translate(lang: Locale, key: string, params: Params = {}): string {
-	const message = dictionaries[lang][key] ?? dictionaries.es[key];
+function translate(dictionary: Record<string, Message>, key: string, params: Params = {}): string {
+	const message = dictionary[key];
 	if (message === undefined) return key;
 	if (typeof message === 'function') return message(params);
 	return message.replace(/\{(\w+)\}/g, (whole, name) =>
@@ -58,14 +63,17 @@ function translate(lang: Locale, key: string, params: Params = {}): string {
 	);
 }
 
-/** `$t('clave', { param })`: el texto en el idioma activo. Los que llevan HTML se muestran con `{@html}`. */
+/** `$t('clave', { param })`: un texto compartido en el idioma activo */
 export const t = derived(
 	locale,
-	($locale) => (key: MessageKey, params?: Params) => translate($locale, key, params)
+	($locale) => (key: keyof typeof es, params?: Params) => translate(common[$locale], key, params)
 );
 
 /** Traduce valores que vienen de los datos (rubros, zonas de la camiseta); si no hay traduccion, devuelve el valor. */
-export const td = derived(locale, ($locale) => (group: 'industry' | 'region', value: string) => {
-	const message = dictionaries[$locale][`${group}.${value}`];
-	return typeof message === 'string' ? message : value.replaceAll('_', ' ');
-});
+export const td = derived(
+	locale,
+	($locale) => (group: 'industry' | 'region' | 'country', value: string) => {
+		const message = (common[$locale] as Record<string, Message>)[`${group}.${value}`];
+		return typeof message === 'string' ? message : value.replaceAll('_', ' ');
+	}
+);

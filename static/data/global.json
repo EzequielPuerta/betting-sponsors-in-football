@@ -1,0 +1,610 @@
+{
+ "totals": {
+  "kits": 15995,
+  "teams": 1389,
+  "brands": 3809,
+  "countries": 20,
+  "leagues": 40,
+  "from": "2000",
+  "to": "2026",
+  "homeShare": 0.9895592372616443
+ },
+ "betting": {
+  "brands": 185,
+  "kits": 1035,
+  "teams": 315,
+  "countries": 17,
+  "leaguesFirst": 1,
+  "leaguesLast": 24
+ },
+ "topBrands": [
+  {
+   "name": "Caliente",
+   "kits": 64,
+   "teams": 15,
+   "countries": [
+    "Mexico"
+   ]
+  },
+  {
+   "name": "BetPlay",
+   "kits": 55,
+   "teams": 19,
+   "countries": [
+    "Colombia"
+   ]
+  },
+  {
+   "name": "Betano",
+   "kits": 41,
+   "teams": 14,
+   "countries": [
+    "Argentina",
+    "Brasil",
+    "Chile",
+    "Inglaterra",
+    "Peru",
+    "Portugal"
+   ]
+  },
+  {
+   "name": "Bwin",
+   "kits": 32,
+   "teams": 21,
+   "countries": [
+    "Alemania",
+    "Belgica",
+    "España",
+    "Italia",
+    "Portugal"
+   ]
+  },
+  {
+   "name": "betway",
+   "kits": 28,
+   "teams": 9,
+   "countries": [
+    "Chile",
+    "España",
+    "Inglaterra",
+    "Portugal"
+   ]
+  },
+  {
+   "name": "Starcasino",
+   "kits": 26,
+   "teams": 10,
+   "countries": [
+    "Belgica"
+   ]
+  },
+  {
+   "name": "Solverde",
+   "kits": 24,
+   "teams": 7,
+   "countries": [
+    "Portugal"
+   ]
+  },
+  {
+   "name": "32Red",
+   "kits": 22,
+   "teams": 6,
+   "countries": [
+    "Inglaterra"
+   ]
+  },
+  {
+   "name": "Wplay",
+   "kits": 21,
+   "teams": 5,
+   "countries": [
+    "Colombia"
+   ]
+  },
+  {
+   "name": "Dafabet",
+   "kits": 17,
+   "teams": 10,
+   "countries": [
+    "Brasil",
+    "España",
+    "Inglaterra",
+    "Peru"
+   ]
+  }
+ ],
+ "industries": {
+  "years": [
+   "2000",
+   "2001",
+   "2002",
+   "2003",
+   "2004",
+   "2005",
+   "2006",
+   "2007",
+   "2008",
+   "2009",
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "2026"
+  ],
+  "series": [
+   {
+    "name": "Finanzas",
+    "values": [
+     0.0752,
+     0.0717,
+     0.0802,
+     0.0922,
+     0.0879,
+     0.0934,
+     0.0898,
+     0.0913,
+     0.1036,
+     0.0985,
+     0.1211,
+     0.1101,
+     0.1085,
+     0.1222,
+     0.122,
+     0.1338,
+     0.1268,
+     0.1395,
+     0.1284,
+     0.1019,
+     0.1128,
+     0.1084,
+     0.1076,
+     0.1063,
+     0.1082,
+     0.1157,
+     0.1132
+    ]
+   },
+   {
+    "name": "Alimentos y bebidas",
+    "values": [
+     0.1712,
+     0.1355,
+     0.1173,
+     0.1455,
+     0.1431,
+     0.1372,
+     0.1317,
+     0.1243,
+     0.119,
+     0.1227,
+     0.1064,
+     0.0989,
+     0.0961,
+     0.0883,
+     0.0859,
+     0.0832,
+     0.0883,
+     0.0872,
+     0.0777,
+     0.0802,
+     0.092,
+     0.0842,
+     0.0899,
+     0.0951,
+     0.0959,
+     0.0895,
+     0.0914
+    ]
+   },
+   {
+    "name": "Apuestas Online",
+    "values": [
+     0.0021,
+     0.004,
+     0.0041,
+     0.0041,
+     0.0061,
+     0.004,
+     0.022,
+     0.0175,
+     0.0134,
+     0.0279,
+     0.0404,
+     0.0429,
+     0.0231,
+     0.0119,
+     0.0189,
+     0.0196,
+     0.0401,
+     0.0523,
+     0.0618,
+     0.0787,
+     0.0861,
+     0.077,
+     0.1403,
+     0.1916,
+     0.1959,
+     0.1749,
+     0.1678
+    ]
+   },
+   {
+    "name": "Retail y e-commerce",
+    "values": [
+     0.0397,
+     0.0359,
+     0.0432,
+     0.0307,
+     0.0409,
+     0.0278,
+     0.024,
+     0.0408,
+     0.048,
+     0.0502,
+     0.044,
+     0.0392,
+     0.0409,
+     0.0424,
+     0.0395,
+     0.0343,
+     0.0321,
+     0.0507,
+     0.0507,
+     0.0556,
+     0.0653,
+     0.0571,
+     0.0559,
+     0.0434,
+     0.0452,
+     0.0413,
+     0.0423
+    ]
+   },
+   {
+    "name": "Construcción",
+    "values": [
+     0.0355,
+     0.0378,
+     0.0473,
+     0.041,
+     0.0368,
+     0.0338,
+     0.0439,
+     0.035,
+     0.0422,
+     0.0409,
+     0.044,
+     0.0541,
+     0.0338,
+     0.0475,
+     0.0412,
+     0.0408,
+     0.0353,
+     0.0444,
+     0.0444,
+     0.0417,
+     0.0475,
+     0.0571,
+     0.0422,
+     0.0406,
+     0.0425,
+     0.0427,
+     0.045
+    ]
+   },
+   {
+    "name": "Telecomunicaciones",
+    "values": [
+     0.0522,
+     0.0538,
+     0.035,
+     0.0307,
+     0.0307,
+     0.0417,
+     0.0259,
+     0.035,
+     0.0537,
+     0.0483,
+     0.0385,
+     0.0448,
+     0.0658,
+     0.0577,
+     0.0498,
+     0.0538,
+     0.0674,
+     0.0444,
+     0.0444,
+     0.0355,
+     0.0356,
+     0.0285,
+     0.0381,
+     0.0308,
+     0.0288,
+     0.0303,
+     0.0327
+    ]
+   }
+  ]
+ },
+ "scenarios": {
+  "total": 684,
+  "allTotal": 814,
+  "minKits": 10,
+  "top": [
+   {
+    "country": "Chile",
+    "division": 1,
+    "season": "2026",
+    "bet": 13,
+    "kits": 16
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "season": "2024",
+    "bet": 16,
+    "kits": 20
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "season": "2026-27",
+    "bet": 14,
+    "kits": 18
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "season": "2024",
+    "bet": 14,
+    "kits": 20
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "season": "2023",
+    "bet": 14,
+    "kits": 20
+   },
+   {
+    "country": "Colombia",
+    "division": 2,
+    "season": "2024",
+    "bet": 11,
+    "kits": 16
+   },
+   {
+    "country": "Inglaterra",
+    "division": 2,
+    "season": "2018-19",
+    "bet": 16,
+    "kits": 24
+   },
+   {
+    "country": "Mexico",
+    "division": 1,
+    "season": "2025-26",
+    "bet": 12,
+    "kits": 18
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "season": "2022-23",
+    "bet": 12,
+    "kits": 18
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "season": "2025",
+    "bet": 13,
+    "kits": 20
+   }
+  ]
+ },
+ "argentina": {
+  "country": "Argentina",
+  "division": 1,
+  "season": "2026",
+  "bet": 10,
+  "kits": 30,
+  "rank": 54,
+  "isRecord": true
+ },
+ "regulations": [
+  {
+   "id": "brazil",
+   "country": "Brasil",
+   "before": {
+    "country": "Brasil",
+    "division": 1,
+    "season": "2026",
+    "bet": 11,
+    "kits": 20
+   },
+   "after": null
+  },
+  {
+   "id": "spain",
+   "country": "España",
+   "before": {
+    "country": "España",
+    "division": 1,
+    "season": "2019-20",
+    "bet": 9,
+    "kits": 20
+   },
+   "after": {
+    "country": "España",
+    "division": 1,
+    "season": "2021-22",
+    "bet": 0,
+    "kits": 20,
+    "sleeveOnly": 0
+   }
+  },
+  {
+   "id": "netherlands",
+   "country": "Holanda",
+   "before": {
+    "country": "Holanda",
+    "division": 1,
+    "season": "2024-25",
+    "bet": 4,
+    "kits": 18
+   },
+   "after": {
+    "country": "Holanda",
+    "division": 1,
+    "season": "2025-26",
+    "bet": 0,
+    "kits": 18,
+    "sleeveOnly": 0
+   }
+  },
+  {
+   "id": "england",
+   "country": "Inglaterra",
+   "before": {
+    "country": "Inglaterra",
+    "division": 1,
+    "season": "2025-26",
+    "bet": 8,
+    "kits": 20
+   },
+   "after": {
+    "country": "Inglaterra",
+    "division": 1,
+    "season": "2026-27",
+    "bet": 2,
+    "kits": 20,
+    "sleeveOnly": 2
+   }
+  }
+ ],
+ "countriesWithout": [
+  {
+   "country": "Bolivia",
+   "kits": 295,
+   "teams": 45,
+   "from": "2000",
+   "to": "2026"
+  },
+  {
+   "country": "Paraguay",
+   "kits": 266,
+   "teams": 41,
+   "from": "2000",
+   "to": "2026"
+  },
+  {
+   "country": "Uruguay",
+   "kits": 369,
+   "teams": 41,
+   "from": "2000",
+   "to": "2026"
+  }
+ ],
+ "examples": [
+  {
+   "team": "AFC Bournemouth",
+   "season": "2026-27",
+   "image": "examples/afc-bournemouth.jpg",
+   "brands": [
+    {
+     "name": "Vitality Insurance",
+     "type": "sponsor",
+     "region": "pecho",
+     "isBet": false,
+     "box": [
+      0.374,
+      0.3848,
+      0.6296,
+      0.6104
+     ]
+    },
+    {
+     "name": "MrQ",
+     "type": "sponsor",
+     "region": "manga",
+     "isBet": true,
+     "box": [
+      0.8269,
+      0.2558,
+      0.9014,
+      0.3259
+     ]
+    },
+    {
+     "name": "Hummel",
+     "type": "fabricante",
+     "region": "pecho_superior",
+     "isBet": false,
+     "box": [
+      0.3047,
+      0.2498,
+      0.3712,
+      0.3011
+     ]
+    }
+   ]
+  },
+  {
+   "team": "Aston Villa",
+   "season": "2026-27",
+   "image": "examples/aston-villa.jpg",
+   "brands": [
+    {
+     "name": "Visit Rwanda",
+     "type": "sponsor",
+     "region": "pecho",
+     "isBet": false,
+     "box": [
+      0.3269,
+      0.3532,
+      0.6867,
+      0.4661
+     ]
+    },
+    {
+     "name": "Betano",
+     "type": "sponsor",
+     "region": "manga",
+     "isBet": true,
+     "box": [
+      0.0828,
+      0.3126,
+      0.223,
+      0.3824
+     ]
+    },
+    {
+     "name": "adidas",
+     "type": "fabricante",
+     "region": "pecho_superior",
+     "isBet": false,
+     "box": [
+      0.3053,
+      0.2379,
+      0.4095,
+      0.3019
+     ]
+    }
+   ]
+  }
+ ]
+}

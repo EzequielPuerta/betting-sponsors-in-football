@@ -3,20 +3,21 @@
 	import { fade } from 'svelte/transition';
 	import { base } from '$app/paths';
 	import { t } from '$lib/i18n';
-	import { dataStore, isDataLoaded, loadAll, loadingProgress } from '$lib/stores/dataStore';
+	import { isDataLoaded, loadAll, loadingProgress } from '$lib/stores/dataStore';
 	import Hero from '$lib/components/Hero.svelte';
-	import TextBlock from '$lib/components/TextBlock.svelte';
-	import ScrollGate from './ScrollGate.svelte';
-	import Intro from './sections/intro/Intro.svelte';
-	import Pick from './sections/pick/Pick.svelte';
-	import Results from './sections/result/Results.svelte';
-	import Impact from './sections/impact/Impact.svelte';
+	import ScrollProgress from '$lib/components/ScrollProgress.svelte';
+	import SectionDivider from '$lib/components/SectionDivider.svelte';
+	import Intro from './1_intro/Intro.svelte';
+	import Argentina from './2_argentina/Argentina.svelte';
 
 	onMount(() => {
 		loadAll([`${base}/crests/boca-juniors.png`]);
 	});
 
-	const total = $derived($dataStore.matches?.length ?? 0);
+	const markers = $derived([
+		{ id: '#seccion-intro', label: $t('section.intro.title') },
+		{ id: '#seccion-argentina', label: $t('section.argentina.title') }
+	]);
 </script>
 
 {#if !$isDataLoaded}
@@ -37,17 +38,21 @@
 		video="video/hero-collage.mp4"
 	/>
 
-	<Intro />
+	<ScrollProgress {markers}>
+		<SectionDivider
+			id="seccion-intro"
+			n={1}
+			title={$t('section.intro.title')}
+			deck={$t('section.intro.deck')}
+		/>
+		<Intro />
 
-	<TextBlock>
-		<p>{$t('page.p1')}</p>
-		<p>{$t('page.p2', { total })}</p>
-	</TextBlock>
-
-	<div id="pick">
-		<Pick />
-	</div>
-	<ScrollGate targetId="pick" />
-	<Results />
-	<Impact />
+		<SectionDivider
+			id="seccion-argentina"
+			n={2}
+			title={$t('section.argentina.title')}
+			deck={$t('section.argentina.deck')}
+		/>
+		<Argentina />
+	</ScrollProgress>
 {/if}
