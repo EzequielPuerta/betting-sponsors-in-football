@@ -3,7 +3,15 @@
 	import { fade } from 'svelte/transition';
 	import { base } from '$app/paths';
 	import { t } from '$lib/i18n';
-	import { isDataLoaded, loadAll, loadFailed, loadingProgress } from '$lib/stores/dataStore';
+	import { prefetchList } from '$lib/registry/prefetch';
+	import { HERO_POSTER, HERO_VIDEO, prefetch } from '$lib/stores/preload';
+	import {
+		dataStore,
+		isDataLoaded,
+		loadAll,
+		loadFailed,
+		loadingProgress
+	} from '$lib/stores/dataStore';
 	import ErrorScreen from '$lib/components/ErrorScreen.svelte';
 	import Hero from '$lib/components/Hero.svelte';
 	import ScrollProgress from '$lib/components/ScrollProgress.svelte';
@@ -13,10 +21,15 @@
 	import Ley from './3_ley/Ley.svelte';
 	import Bans from './4_prohibiciones/Bans.svelte';
 
-	const load = () => loadAll([`${base}/crests/boca-juniors.png`]);
+	const load = () => loadAll([`${base}/crests/boca-juniors.png`, `${base}/${HERO_POSTER}`]);
 
 	onMount(() => {
 		load();
+	});
+
+	// con la pagina ya a la vista, se adelanta lo que viene
+	$effect(() => {
+		if ($isDataLoaded) prefetch(prefetchList($dataStore));
 	});
 
 	const markers = $derived([
@@ -48,7 +61,8 @@
 		title={$t('hero.title')}
 		deck={$t('hero.deck')}
 		byline={$t('hero.byline')}
-		video="video/hero-collage.mp4"
+		video={HERO_VIDEO}
+		poster={HERO_POSTER}
 	/>
 
 	<ScrollProgress {markers}>

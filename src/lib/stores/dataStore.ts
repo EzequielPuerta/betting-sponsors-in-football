@@ -3,6 +3,7 @@ import { tick } from 'svelte';
 import { csvParse } from 'd3-dsv';
 import { base } from '$app/paths';
 import { dataRegistry } from '$lib/registry';
+import { preloadHero } from '$lib/stores/preload';
 import type { DataKey, DataResult } from '$lib/registry';
 import type { RegistryEntry } from '$lib/types/registry';
 
@@ -11,6 +12,9 @@ type StoreData = Partial<{ [K in DataKey]: DataResult<K> }>;
 // Los graficos se suscriben solo a este store: se escribe UNA vez, cuando terminaron todos los fetch.
 const _data = writable<StoreData>({});
 export const dataStore = { subscribe: _data.subscribe };
+
+/** Cuanto pesa el video del hero en la barra de carga, contra 1 de cada dato */
+const HERO_WEIGHT = 8;
 
 const _progress = writable({ loaded: 0, total: 0 });
 const _allLoaded = writable(false);
@@ -47,8 +51,8 @@ function preloadImage(src: string): Promise<void> {
 
 export async function loadAll(criticalImages: string[] = []) {
 	const keys = Object.keys(dataRegistry) as DataKey[];
-	// +1 por las fuentes, +n por las imagenes criticas
-	_progress.set({ loaded: 0, total: keys.length + 1 + criticalImages.length });
+	// +1 por las fuentes, +n por las imagenes criticas, y el video del hero
+	_progress.set({ loaded: 0, total: keys.length + 1 + criticalImages.length + HERO_WEIGHT });
 	_allLoaded.set(false);
 	_failed.set(false);
 
@@ -76,8 +80,21 @@ export async function loadAll(criticalImages: string[] = []) {
 		.catch(() => {})
 		.then(() => _progress.update((p) => ({ ...p, loaded: p.loaded + 1 })));
 
+	let hero = 0;
+	const advanceHero = (fraction: number) => {
+		const step = (fraction - hero) * HERO_WEIGHT;
+		hero = fraction;
+		_progress.update((p) => ({ ...p, loaded: p.loaded + step }));
+	};
+	const heroPromise = preloadHero(advanceHero).then(() => advanceHero(1));
+
 	try {
-		await Promise.all([...dataPromises, fontPromise, ...criticalImages.map(preloadImage)]);
+		await Promise.all([
+			...dataPromises,
+			fontPromise,
+			heroPromise,
+			...criticalImages.map(preloadImage)
+		]);
 	} catch (error) {
 		console.error(error);
 		_failed.set(true);

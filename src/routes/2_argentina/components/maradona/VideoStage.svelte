@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte';
 	import { base } from '$app/paths';
+	import { claim, MARADONA_VIDEO, videos } from '$lib/stores/preload';
 	import { t } from '../../text';
 
 	export type VideoMode = 'idle' | 'intro' | 'frozen' | 'resume';
@@ -25,13 +26,24 @@
 
 	// Publicidad del Mundial 2026 con la imagen y la voz de Maradona recreadas con IA.
 	// Esta en static/ porque el video de YouTube tiene restriccion de edad y no se puede embeber.
-	const SRC = 'video/maradona-ad.mp4';
 	const YOUTUBE_URL = 'https://www.youtube.com/watch?v=yv0NYRq2afI';
 	const PAUSE_AT = 9.99;
 	const END_AT = 11.95;
 
 	let video = $state<HTMLVideoElement>();
 	let failed = $state(false);
+	// La fuente se pone una sola vez: la copia ya bajada o, si el lector llega antes, la direccion de siempre
+	let source = $state<string>();
+
+	$effect(() => {
+		const local = $videos[MARADONA_VIDEO];
+		if (local) source ??= local;
+	});
+
+	/** Si le tocaba reproducirse y todavia no tenia fuente, arranca ahora */
+	function _resume() {
+		if ((mode === 'intro' && !firstPartDone) || (mode === 'resume' && !finished)) _play();
+	}
 
 	// El video avanza en un solo sentido: cada tramo se reproduce una unica vez.
 	// Si el lector vuelve para atras, queda quieto en el ultimo cuadro (no se relanza).
@@ -107,7 +119,19 @@
 
 	onMount(() => {
 		const timer = setInterval(_watch, 50);
-		return () => clearInterval(timer);
+		const near = new IntersectionObserver(
+			([entry]) => {
+				if (!entry.isIntersecting || source) return;
+				claim(MARADONA_VIDEO);
+				source = `${base}/${MARADONA_VIDEO}`;
+			},
+			{ rootMargin: '150% 0px' }
+		);
+		near.observe(video!);
+		return () => {
+			clearInterval(timer);
+			near.disconnect();
+		};
 	});
 </script>
 
@@ -115,12 +139,13 @@
 	<!-- sin controles: ni el scroll ni el lector pueden adelantarlo -->
 	<video
 		bind:this={video}
-		src="{base}/{SRC}"
+		src={source}
 		class="size-full object-cover"
 		muted
 		playsinline
 		disablepictureinpicture
 		preload="auto"
+		onloadedmetadata={_resume}
 		onerror={() => (failed = true)}
 	></video>
 	<!-- oscurece las esquinas: tapa el logo de la marca que aparece arriba a la izquierda -->

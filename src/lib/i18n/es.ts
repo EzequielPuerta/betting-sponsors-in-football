@@ -13,7 +13,7 @@ export const es = {
 	'section.label': (p) => `Sección ${p.n}`,
 	'progress.label': 'Avance de la lectura',
 	'meta.title': 'La camiseta no se mancha',
-	loading: 'Cargando partidos',
+	loading: 'Revisando el VAR',
 	'error.notFound.title': 'Pelota afuera',
 	'error.notFound.body': 'La página que buscás no existe o cambió de dirección.',
 	'error.generic.title': 'Partido suspendido',

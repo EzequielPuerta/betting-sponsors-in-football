@@ -13,7 +13,7 @@ export const en = {
 	'section.label': (p) => `Section ${p.n}`,
 	'progress.label': 'Reading progress',
 	'meta.title': '"La camiseta no se mancha"',
-	loading: 'Loading matches',
+	loading: 'Checking VAR',
 	'error.notFound.title': 'Out of play',
 	'error.notFound.body': 'The page you are looking for does not exist or has moved.',
 	'error.generic.title': 'Match abandoned',

@@ -1,20 +1,29 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { base } from '$app/paths';
+	import { get } from 'svelte/store';
+	import { videos } from '$lib/stores/preload';
 
 	let {
 		kicker,
 		title,
 		deck,
 		byline,
-		video
+		video,
+		poster
 	}: {
 		kicker: string;
 		title: string;
 		deck: string;
 		byline?: string;
 		video?: string;
+		/** Imagen fija que se ve mientras el video no llego */
+		poster?: string;
 	} = $props();
+
+	// se decide una sola vez: cambiar la fuente despues volveria a empezar el video
+	// svelte-ignore state_referenced_locally
+	const source = video && (get(videos)[video] ?? `${base}/${video}`);
 
 	let player = $state<HTMLVideoElement>();
 
@@ -39,7 +48,9 @@
 	{#if video}
 		<video
 			bind:this={player}
-			src="{base}/{video}"
+			src={source}
+			poster={poster && `${base}/${poster}`}
+			preload="auto"
 			class="absolute inset-0 -z-20 size-full object-cover"
 			autoplay
 			muted
