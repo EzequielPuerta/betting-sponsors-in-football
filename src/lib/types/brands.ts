@@ -2,7 +2,7 @@
 
 export type BetLogos = {
 	columns: string[];
-	/** Una fila por camiseta y marca; el recorte del logo de la fila i es logos/i.webp */
+	/** Una fila por camiseta y marca; el recorte de su logo es logos/<logo>.webp */
 	rows: [
 		country: string,
 		division: number,
@@ -10,7 +10,8 @@ export type BetLogos = {
 		season: string,
 		team: string,
 		brand: string,
-		region: string
+		region: string,
+		logo: string
 	][];
 	/** [longitud, latitud] a donde mirar cada pais */
 	centers: Record<string, [number, number]>;

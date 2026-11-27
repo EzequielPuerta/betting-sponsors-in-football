@@ -2,7 +2,7 @@
  "totals": {
   "kits": 15995,
   "teams": 1389,
-  "brands": 3815,
+  "brands": 3820,
   "countries": 20,
   "leagues": 40,
   "from": "2000",
@@ -10,9 +10,9 @@
   "homeShare": 0.9895592372616443
  },
  "betting": {
-  "brands": 185,
-  "kits": 1039,
-  "teams": 314,
+  "brands": 189,
+  "kits": 1063,
+  "teams": 317,
   "countries": 16,
   "leaguesFirst": 1,
   "leaguesLast": 24
@@ -104,8 +104,8 @@
   },
   {
    "name": "Dafabet",
-   "kits": 17,
-   "teams": 10,
+   "kits": 18,
+   "teams": 11,
    "countries": [
     "Brasil",
     "España",
@@ -170,8 +170,8 @@
      0.1034,
      0.1157,
      0.1084,
-     0.1076,
-     0.1077,
+     0.109,
+     0.1091,
      0.1082,
      0.1157,
      0.1146
@@ -204,7 +204,7 @@
      0.0842,
      0.0899,
      0.0951,
-     0.0959,
+     0.0973,
      0.0895,
      0.09
     ]
@@ -234,11 +234,11 @@
      0.0787,
      0.0861,
      0.077,
-     0.1403,
-     0.1916,
-     0.1959,
-     0.1749,
-     0.1678
+     0.1485,
+     0.1944,
+     0.2014,
+     0.1846,
+     0.1746
     ]
    },
    {
@@ -345,6 +345,20 @@
   "minKits": 10,
   "top": [
    {
+    "country": "Brasil",
+    "division": 2,
+    "season": "2024",
+    "bet": 18,
+    "kits": 20
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "season": "2025",
+    "bet": 17,
+    "kits": 20
+   },
+   {
     "country": "Chile",
     "division": 1,
     "season": "2026",
@@ -353,7 +367,7 @@
    },
    {
     "country": "Brasil",
-    "division": 2,
+    "division": 1,
     "season": "2024",
     "bet": 16,
     "kits": 20
@@ -368,7 +382,21 @@
    {
     "country": "Brasil",
     "division": 1,
-    "season": "2024",
+    "season": "2026",
+    "bet": 15,
+    "kits": 20
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "season": "2025",
+    "bet": 15,
+    "kits": 20
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "season": "2023",
     "bet": 14,
     "kits": 20
    },
@@ -385,34 +413,6 @@
     "season": "2024",
     "bet": 11,
     "kits": 16
-   },
-   {
-    "country": "Inglaterra",
-    "division": 2,
-    "season": "2018-19",
-    "bet": 16,
-    "kits": 24
-   },
-   {
-    "country": "Mexico",
-    "division": 1,
-    "season": "2025-26",
-    "bet": 12,
-    "kits": 18
-   },
-   {
-    "country": "Portugal",
-    "division": 1,
-    "season": "2022-23",
-    "bet": 12,
-    "kits": 18
-   },
-   {
-    "country": "Brasil",
-    "division": 1,
-    "season": "2025",
-    "bet": 13,
-    "kits": 20
    }
   ]
  },
@@ -433,7 +433,7 @@
     "country": "Brasil",
     "division": 1,
     "season": "2026",
-    "bet": 11,
+    "bet": 15,
     "kits": 20
    },
    "after": null
@@ -1989,31 +1989,31 @@
      {
       "year": 2022,
       "kits": 20,
-      "front": 7,
-      "sleeve": 0
+      "front": 12,
+      "sleeve": 1
      },
      {
       "year": 2023,
       "kits": 20,
-      "front": 12,
-      "sleeve": 0
+      "front": 13,
+      "sleeve": 1
      },
      {
       "year": 2024,
       "kits": 20,
-      "front": 14,
+      "front": 16,
       "sleeve": 0
      },
      {
       "year": 2025,
       "kits": 20,
-      "front": 13,
+      "front": 17,
       "sleeve": 0
      },
      {
       "year": 2026,
       "kits": 20,
-      "front": 10,
+      "front": 14,
       "sleeve": 1
      }
     ]
@@ -2163,19 +2163,19 @@
      {
       "year": 2024,
       "kits": 20,
-      "front": 16,
+      "front": 18,
       "sleeve": 0
      },
      {
       "year": 2025,
       "kits": 20,
-      "front": 11,
+      "front": 14,
       "sleeve": 1
      },
      {
       "year": 2026,
       "kits": 20,
-      "front": 11,
+      "front": 12,
       "sleeve": 0
      }
     ]
@@ -7188,6 +7188,13 @@
    {
     "country": "Brasil",
     "division": 1,
+    "team": "Vitória",
+    "brand": "Bet7k",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
     "team": "Flamengo",
     "brand": "Betano",
     "sleeve": false
@@ -7216,8 +7223,22 @@
    {
     "country": "Brasil",
     "division": 1,
+    "team": "Atlético Mineiro",
+    "brand": "H2bet",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
     "team": "Santos FC",
     "brand": "Novibet",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "Grêmio FBPA",
+    "brand": "Pitaco",
     "sleeve": false
    },
    {
@@ -7260,6 +7281,27 @@
     "division": 1,
     "team": "Botafogo",
     "brand": "Vbet",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "Vitória",
+    "brand": "Viva Sorte Bet",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 1,
+    "team": "Chapecoense",
+    "brand": "Zero Um",
+    "sleeve": false
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "team": "Avaí FC",
+    "brand": "1pra1bet",
     "sleeve": false
    },
    {
@@ -7336,7 +7378,7 @@
     "country": "Brasil",
     "division": 2,
     "team": "Goiás EC",
-    "brand": "Viva Sorte",
+    "brand": "Viva Sorte Bet",
     "sleeve": false
    },
    {

@@ -125,10 +125,10 @@
 			</h5>
 			<ul class="grid grid-cols-[repeat(auto-fill,minmax(8.5rem,1fr))] gap-2">
 				{#each items as i (i)}
-					{@const [country, , , season, team, brand, region] = logos.rows[i]}
+					{@const [country, , , season, team, brand, region, logo] = logos.rows[i]}
 					<li class="flex flex-col items-center gap-1 border border-base-300 p-2 text-center">
 						<img
-							src="{base}/logos/{i}.webp"
+							src="{base}/logos/{logo}.webp"
 							alt={brand}
 							class="h-14 w-full object-contain"
 							loading="lazy"
