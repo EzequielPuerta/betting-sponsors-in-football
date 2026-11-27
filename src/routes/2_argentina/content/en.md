@@ -49,18 +49,10 @@ chart:
   matchday: 'Matchday'
   kickoff: 'Kickoff time'
   goals: 'Goals'
-  matches: 'Matches'
   legend:
     impact: 'Betting sponsor impact'
   round:
     short: 'MD'
-    long: 'Matchday'
-  matchCount:
-    one: '{n} match'
-    many: '{n} matches'
-  avgIndex: 'Average index'
-  avgIndexRound: 'Average index of the matchday'
-  seasonAverage: 'Season average: {value}'
 impactLabel:
   none: 'None'
   one: 'One of the two'
@@ -287,55 +279,9 @@ In more than half of the first-stage matches (**{v.atLeastOnePct}**) you would h
 
 </Step>
 
-<Step view="bars">
-
-If we group the matches of each matchday, the question is how much each type weighs. Each bar is a matchday and each color is the number of matches at that level.
-
-</Step>
-
-<Step view="line">
-
-{#if v.flat}
-
-We averaged the index of each matchday and the line came out **perfectly flat**: {v.average} across all {v.rounds} matchdays.
-
-<Note>
-
-It's no coincidence: every team plays once per matchday, and {v.betTeams} of {v.teams} teams wear a betting company on their shirt.
-
-</Note>
-
-{:else}
-
-We averaged the index of each matchday. The line barely moved, between **{v.min}** and **{v.max}**.
-
-{/if}
-
-</Step>
-
-{#if v.flat}
-
-<Step view="line" height={1.4}>
-
-#### Why is it always the same?
-
-1. Each team plays **just one match per matchday**: {v.teams} shirts spread across {v.perRound} matches.
-2. A match's index is **(a + b) ÷ 2**, where _a_ and _b_ are 1 if that team has a betting company and 0 if not.
-3. Adding up the {v.perRound} matches, each team counts exactly once: the sum is {v.betTeams} ÷ 2, and the average is {v.betTeams} ÷ 2 ÷ {v.perRound} = **{v.betTeams} ÷ {v.teams} = {v.ratio}**.
-
-<Note>
-
-Each matchday's average is the share of teams with a betting company. The fixture decides who plays whom, but it can't change that.
-
-</Note>
-
-</Step>
-
-{/if}
-
 <Step view="clubs" height={1.2}>
 
-Behind that number are **{v.betTeams} of {v.teams} clubs** with a betting company on their shirt: {v.betTeamNames}.
+Behind those numbers are **{v.betTeams} of {v.teams} clubs** with a betting company on their shirt: {v.betTeamNames}.
 
 </Step>
 
@@ -343,11 +289,11 @@ Behind that number are **{v.betTeams} of {v.teams} clubs** with a betting compan
 
 {#if v.allChest}
 
-All {v.betBrands} brands are on the **chest**. In the shirts we analyzed, no betting company appears on the upper chest, the collar, the sleeve or the lower part.
+All {v.betTeams} wear it on the **chest**. In the shirts we analyzed, no betting company appears on the upper chest, the collar, the sleeve or the lower part.
 
 {:else}
 
-{v.chestBrands} of the {v.betBrands} brands are on the **chest**. The other {v.otherBrands} appear in another area of the shirt ({v.otherWhere}).
+{v.chestBrands} of the {v.betBrands} betting sponsorships are on the **chest**. The other {v.otherBrands} appear in another area of the shirt ({v.otherWhere}).
 
 {/if}
 

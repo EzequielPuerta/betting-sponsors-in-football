@@ -2,6 +2,7 @@
 	import { base } from '$app/paths';
 	import { t, td } from '../../text';
 	import ChartTooltip from '$lib/components/charts/ChartTooltip.svelte';
+	import { INDUSTRY_COLORS } from '$lib/constants/colors';
 	import type { IndustryClub, IndustryGroup } from '$lib/types/industry';
 
 	let {
@@ -22,6 +23,23 @@
 	const R_CLUB = [146, 216] as const;
 	const R_CREST = 181;
 	const R_TEXT = 224;
+
+	const tint = (color: string, percent: number) =>
+		`color-mix(in srgb, ${color} ${percent}%, transparent)`;
+
+	/**
+	 * Fondo del rubro y de sus clubes. Apuestas va pleno; finanzas, con el azul que tiene en la comparacion
+	 * internacional pero apagado, para que no compita; el resto, en gris.
+	 */
+	function fills({ label, isBet }: IndustryGroup) {
+		if (isBet) return { ring: 'var(--color-primary)', club: tint('var(--color-primary)', 30) };
+		if (label === 'Finanzas')
+			return { ring: tint(INDUSTRY_COLORS.Finanzas, 45), club: tint(INDUSTRY_COLORS.Finanzas, 16) };
+		return {
+			ring: tint('var(--color-base-content)', 14),
+			club: tint('var(--color-base-content)', 7)
+		};
+	}
 
 	const clubCount = $derived(groups.reduce((sum, group) => sum + group.clubs.length, 0));
 	const step = $derived(360 / Math.max(clubCount, 1));
@@ -98,9 +116,7 @@
 			<!-- anillo de industrias -->
 			<path
 				d={wedge(R_INDUSTRY[0], R_INDUSTRY[1], from, to)}
-				style:fill={group.isBet
-					? 'var(--color-primary)'
-					: 'color-mix(in srgb, var(--color-base-content) 14%, transparent)'}
+				style:fill={fills(group).ring}
 				style:stroke="var(--color-base-100)"
 				stroke-width="3"
 			/>
@@ -130,9 +146,7 @@
 				>
 					<path
 						d={wedge(R_CLUB[0], R_CLUB[1], a0, a1)}
-						style:fill={club.isBet
-							? 'color-mix(in srgb, var(--color-primary) 30%, transparent)'
-							: 'color-mix(in srgb, var(--color-base-content) 7%, transparent)'}
+						style:fill={fills(group).club}
 						style:stroke="var(--color-base-100)"
 						stroke-width="2"
 					/>

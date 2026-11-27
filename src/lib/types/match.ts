@@ -77,17 +77,6 @@ export type Team = {
 	mainSponsor: string | null;
 };
 
-export type RoundImpactRow = {
-	round: number;
-	impact: ImpactId;
-	matches: number;
-};
-
-export type RoundAverageRow = {
-	round: number;
-	average: number;
-};
-
 /** Un sponsor detectado en la camiseta de un equipo (una fila de data/sponsors.csv). */
 export type SponsorRow = {
 	teamId: string;

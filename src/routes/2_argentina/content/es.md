@@ -49,18 +49,10 @@ chart:
   matchday: 'Fecha del torneo'
   kickoff: 'Horario de inicio'
   goals: 'Goles'
-  matches: 'Partidos'
   legend:
     impact: 'Impacto de sponsors de apuestas'
   round:
     short: 'F'
-    long: 'Fecha'
-  matchCount:
-    one: '{n} partido'
-    many: '{n} partidos'
-  avgIndex: 'Índice promedio'
-  avgIndexRound: 'Índice promedio de la fecha'
-  seasonAverage: 'Promedio de la temporada: {value}'
 impactLabel:
   none: 'Ninguno'
   one: 'Uno de los dos'
@@ -287,55 +279,9 @@ En más de la mitad de los partidos de la primera fase (**{v.atLeastOnePct}**) h
 
 </Step>
 
-<Step view="bars">
-
-Si juntamos los partidos de cada fecha, la pregunta es cuánto pesa cada tipo. Cada barra es una fecha y cada color, la cantidad de partidos de ese nivel.
-
-</Step>
-
-<Step view="line">
-
-{#if v.flat}
-
-Promediamos el índice de cada fecha y la línea quedó **perfectamente plana**: {v.average} en las {v.rounds} fechas.
-
-<Note>
-
-No es casualidad: en cada fecha juega cada equipo una vez, y {v.betTeams} de {v.teams} equipos llevan una casa de apuestas en la camiseta.
-
-</Note>
-
-{:else}
-
-Promediamos el índice de cada fecha. La línea se movió poco, entre **{v.min}** y **{v.max}**.
-
-{/if}
-
-</Step>
-
-{#if v.flat}
-
-<Step view="line" height={1.4}>
-
-#### ¿Por qué da siempre lo mismo?
-
-1. Cada equipo juega **un solo partido por fecha**: hay {v.teams} camisetas repartidas en {v.perRound} partidos.
-2. El índice de un partido es **(a + b) ÷ 2**, con _a_ y _b_ en 1 si ese equipo tiene casa de apuestas y en 0 si no.
-3. Al sumar los {v.perRound} partidos, cada equipo entra una sola vez: la suma es {v.betTeams} ÷ 2, y el promedio, {v.betTeams} ÷ 2 ÷ {v.perRound} = **{v.betTeams} ÷ {v.teams} = {v.ratio}**.
-
-<Note>
-
-El promedio de cada fecha es la proporción de equipos con casa de apuestas. El fixture decide quién enfrenta a quién, pero no puede cambiarlo.
-
-</Note>
-
-</Step>
-
-{/if}
-
 <Step view="clubs" height={1.2}>
 
-Detrás de ese número hay **{v.betTeams} clubes de {v.teams}** con una casa de apuestas en la camiseta: {v.betTeamNames}.
+Detrás de esos números hay **{v.betTeams} clubes de {v.teams}** con una casa de apuestas en la camiseta: {v.betTeamNames}.
 
 </Step>
 
@@ -343,11 +289,11 @@ Detrás de ese número hay **{v.betTeams} clubes de {v.teams}** con una casa de 
 
 {#if v.allChest}
 
-Las {v.betBrands} marcas están en el **pecho**. En las camisetas que analizamos, ninguna casa de apuestas aparece en el pecho superior, el cuello, la manga ni la parte baja.
+Los {v.betTeams} la llevan en el **pecho**. En las camisetas que analizamos, ninguna casa de apuestas aparece en el pecho superior, el cuello, la manga ni la parte baja.
 
 {:else}
 
-{v.chestBrands} de las {v.betBrands} marcas están en el **pecho**. Las otras {v.otherBrands} aparecen en otra zona de la camiseta ({v.otherWhere}).
+{v.chestBrands} de los {v.betBrands} auspicios de apuestas están en el **pecho**. Los otros {v.otherBrands} aparecen en otra zona de la camiseta ({v.otherWhere}).
 
 {/if}
 

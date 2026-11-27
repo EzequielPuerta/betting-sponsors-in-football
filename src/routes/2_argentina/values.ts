@@ -2,7 +2,7 @@ import { BET_INDUSTRY } from '$lib/constants/industry';
 import { MAX_PICKS } from '$lib/constants/picks';
 import type { DataKey, DataResult } from '$lib/registry';
 import type { fmt } from '$lib/utils/format';
-import { averageByRound, countWithImpact, meanImpact } from '$lib/utils/impact';
+import { countWithImpact } from '$lib/utils/impact';
 import { rounds } from '$lib/utils/matches';
 
 type Data = Partial<{ [K in DataKey]: DataResult<K> }>;
@@ -24,10 +24,6 @@ export function argentinaValues(
 
 	const teams = data.teams ?? [];
 	const betTeams = teams.filter((team) => team.betBrands.length > 0);
-
-	const byRound = averageByRound(matches).map((r) => r.average);
-	// la linea es plana si todas las fechas dan el mismo promedio
-	const flat = byRound.length > 0 && Math.max(...byRound) - Math.min(...byRound) < 1e-9;
 
 	// zona de la camiseta de las casas de apuestas: ¿alguna aparece fuera del pecho?
 	const betRows = (data.sponsors ?? []).filter((s) => s.isBet);
@@ -85,14 +81,8 @@ export function argentinaValues(
 		onePct: format.percent(one / total),
 		bothPct: format.percent(both / total),
 		atLeastOnePct: format.percent(countWithImpact(matches, 0.5) / total),
-		flat,
-		average: format.number(meanImpact(matches)),
-		min: format.number(Math.min(...byRound)),
-		max: format.number(Math.max(...byRound)),
 		teams: teams.length,
 		betTeams: betTeams.length,
-		perRound: teams.length / 2,
-		ratio: format.number(betTeams.length / teams.length),
 		betTeamNames: format.list(betTeams.map((team) => team.name)),
 		betBrands: betRows.length,
 		allChest: outside.length === 0,
