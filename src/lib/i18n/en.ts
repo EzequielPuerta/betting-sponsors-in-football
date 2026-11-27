@@ -6,6 +6,8 @@ export const en = {
 	'section.intro.deck': 'From a continental final to 26 years of shirts in 20 countries.',
 	'section.argentina.title': 'Argentina, match by match',
 	'section.argentina.deck': 'What happens in the Liga Profesional.',
+	'section.law.title': 'The law against gambling addiction',
+	'section.law.deck': 'Two years of waiting and a vote at the wire.',
 	'section.label': (p) => `Section ${p.n}`,
 	'progress.label': 'Reading progress',
 	'meta.title': '"La camiseta no se mancha"',
@@ -20,7 +22,8 @@ export const en = {
 	'hero.deck': 'Betting companies in football, and gambling addiction.',
 	'hero.byline': 'Football Kit Archive',
 	'kit.alt': (p) => `${p.name} shirt`,
-	'footer.intro': 'International overview: Football Kit Archive shirts from the top two divisions of 20 countries, 2000-2026; sponsors detected with OCR and logo recognition.',
+	'footer.intro':
+		'International overview: Football Kit Archive shirts from the top two divisions of 20 countries, 2000-2026; sponsors detected with OCR and logo recognition.',
 	'footer.sources.title': 'Sources.',
 	'footer.sources.body':
 		'Matches, results, schedules and stadiums: AFA Liga Profesional de Fútbol (Opta data), first stage of the 2026 Torneo Clausura Mercado Libre. Shirts: Football Kit Archive, 2026 Liga Profesional season. Sponsors were detected on images of the home shirts using OCR and logo recognition, and were checked by hand.',

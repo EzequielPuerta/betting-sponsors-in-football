@@ -3,6 +3,7 @@
 	import { fade } from 'svelte/transition';
 	import { t } from '../../text';
 	import { MAX_PICKS } from '$lib/constants/picks';
+	import { navigating } from '$lib/stores/navigation';
 	import { pickedIds } from '$lib/stores/picks';
 
 	let { targetId }: { targetId: string } = $props();
@@ -10,6 +11,7 @@
 	const missing = $derived(MAX_PICKS - $pickedIds.length);
 
 	let blocked = $state(false);
+	let lastY = 0;
 	let timer: ReturnType<typeof setTimeout> | undefined;
 
 	/**
@@ -23,9 +25,12 @@
 	}
 
 	function clamp() {
-		if (missing <= 0) return;
+		const previous = lastY;
+		lastY = window.scrollY;
+		// solo frena a quien intenta pasar desde arriba: no a quien salto mas abajo con la barra de avance
+		if (missing <= 0 || $navigating) return;
 		const max = limit();
-		if (max === null || window.scrollY <= max) return;
+		if (max === null || window.scrollY <= max || previous > max + 1) return;
 		window.scrollTo({ top: max, behavior: 'instant' });
 		blocked = true;
 		clearTimeout(timer);
@@ -37,6 +42,7 @@
 	});
 
 	onMount(() => {
+		lastY = window.scrollY;
 		window.addEventListener('scroll', clamp, { passive: true });
 		return () => {
 			window.removeEventListener('scroll', clamp);

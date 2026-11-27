@@ -81,6 +81,7 @@ src/
       content/    its text (es.md, en.md)
       components/ everything that is not a chart: maradona/ pick/ result/ impact/ story/ (steps)
       charts/     the charts and their states: pick/ impact/
+    3_ley/        third block: timeline of the gambling addiction law
 scripts/          hero video
 static/           generated data, crests and kits
 ```
@@ -108,6 +109,9 @@ Each markdown file holds everything of its language:
 **Intro:** the container gets the classes `story column` (`src/app.css`). Links go as `[text][name]` with
 `[name]: https://…` at the bottom; for a hover preview, add the URL to `1_intro/previews.ts`. `<Cards>` holds
 `<Card title="…">` blocks.
+
+**Law:** `<Timeline>` holds one `<Event date="…" title="…">` per fact, in order (`highlight` for the decisive
+ones). Sources and previews work as in the intro, with `3_ley/previews.ts`.
 
 **Argentina:** `<Pick>` and `<Impact>` are the scrollytelling scenes, and each `<Step view="…">` inside is one step
 of its text (`view` is the state of the chart; `refresh` on the first step; `height` to make it last longer).

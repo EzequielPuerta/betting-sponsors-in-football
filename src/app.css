@@ -154,7 +154,7 @@
  */
 @layer components {
 	.story {
-		& > :is(p, ul:not([class]), ol, blockquote) {
+		& > :is(p, ul:not([class]), ol:not([class]), blockquote) {
 			font-family: var(--font-serif);
 			font-size: 1.25rem;
 			line-height: 1.55;
@@ -164,7 +164,7 @@
 			list-style: disc;
 			padding-left: 1.5rem;
 		}
-		& > ol {
+		& > ol:not([class]) {
 			list-style: decimal;
 			padding-left: 1.5rem;
 		}
@@ -178,7 +178,7 @@
 			line-height: 1.2;
 		}
 		/* aire arriba y abajo de graficos, fotos y tarjetas */
-		& > :is(figure, div, ul[class]) {
+		& > :is(figure, div, ul[class], ol[class]) {
 			margin-block: 1.25rem;
 		}
 		& a {
@@ -211,6 +211,19 @@
 		}
 		& ol li + li {
 			margin-top: 0.5rem;
+		}
+	}
+}
+
+/* Texto de un hecho de la linea de tiempo, escrito en markdown */
+@layer components {
+	.timeline-text {
+		margin-top: 0.5rem;
+		font-family: var(--font-serif);
+		font-size: 1.125rem;
+		line-height: 1.55;
+		& > * + * {
+			margin-top: 0.75rem;
 		}
 	}
 }

@@ -1,0 +1,181 @@
+<script>
+	import Card from '$lib/components/Card.svelte';
+	import Cards from '$lib/components/Cards.svelte';
+	import Stat from '$lib/components/Stat.svelte';
+	import Stats from '$lib/components/Stats.svelte';
+	import Event from '../components/Event.svelte';
+	import Timeline from '../components/Timeline.svelte';
+
+	let { v } = $props();
+</script>
+
+### Antes de la ley, el problema
+
+La puerta de entrada se abre temprano. Según UNICEF, los chicos empiezan a apostar [alrededor de los 13 años, sobre todo los varones, a través de las billeteras virtuales][unicef], y la mayor parte de las apuestas son deportivas, especialmente en el fútbol.
+
+<Stats>
+<Stat value="26,2 %">
+
+de los estudiantes secundarios [apostó dinero en el último año][iprofesional] (Sedronar, 2025)
+
+</Stat>
+<Stat value="20,5 %">
+
+[apostó online][iprofesional] en ese mismo período
+
+</Stat>
+<Stat value="35 % y 18 %">
+
+de varones y de mujeres [apostaron en el año][iprofesional]
+
+</Stat>
+<Stat value="1 de cada 4">
+
+adolescentes [dice haber apostado alguna vez][unicef] (UNICEF, 2025)
+
+</Stat>
+<Stat value="6 de cada 10">
+
+chicos [conocen a alguien que apostó][unicef] de manera virtual
+
+</Stat>
+<Stat value="396">
+
+[consultas a la Línea 141 por juego compulsivo][iprofesional] en 2025; en 2023 habían sido 88
+
+</Stat>
+</Stats>
+
+No es solo plata. El Hospital Garrahan advierte que la adicción al juego en chicos y adolescentes puede traer [ansiedad, depresión, aislamiento, problemas de sueño y en la escuela, deudas y, en casos graves, ideas suicidas][garrahan].
+
+> Si vos o alguien cercano necesita ayuda, la [Línea 141 de Sedronar][iprofesional] es gratuita, anónima y atiende todo el año.
+
+### La ley
+
+El 26 de noviembre de 2026, el Senado convirtió en ley, por unanimidad, el proyecto de prevención de la ludopatía y regulación de las apuestas online. Llegó sobre el límite: si no se trataba antes del 30 de noviembre, [perdía estado parlamentario][caducidad] y había que empezar de nuevo.
+
+### Dos años de espera, en orden
+
+<Timeline>
+
+<Event date="27 de noviembre de 2024" title="Diputados le da media sanción">
+
+La Cámara baja aprueba en general el proyecto, con [alrededor de 140 votos a favor, 36 en contra y 59 abstenciones][diputados]. El texto, de 54 artículos, lo apoyaron [la Coalición Cívica, Unión por la Patria, la izquierda y parte del radicalismo][chequeado]. Entre otras cosas, prohíbe la publicidad y el patrocinio de las apuestas, incluida la indumentaria deportiva.
+
+</Event>
+
+<Event date="7 de octubre de 2025" title="La Iglesia reclama por primera vez al Senado">
+
+La Conferencia Episcopal le escribe a la presidenta del Senado, Victoria Villarruel, para [pedir que se trate con urgencia][carta2025]: “La ludopatía es un atentado contra la vida”.
+
+</Event>
+
+<Event date="Mayo de 2026" title="El Gobierno presenta su propio proyecto">
+
+El Ejecutivo envía al Senado [una iniciativa distinta][gobierno], enfocada en bloquear y penar a los sitios ilegales, que deja a los legales bajo control de las provincias. El de Diputados sigue sin tratarse: las comisiones [no se convocaron para dictaminar][caducidad].
+
+</Event>
+
+<Event date="5 de noviembre de 2026" title="“Que se pongan las pilas”">
+
+A días de la visita del Papa, el presidente del Episcopado, monseñor Marcelo Colombo, [les pide a los senadores][colombo] que “se pongan las pilas y no la dejen morir”.
+
+</Event>
+
+<Event date="8 al 11 de noviembre de 2026" title="León XIV visita la Argentina" highlight>
+
+El Papa recorre [Buenos Aires, Córdoba y Luján][visita]. No encontramos que haya hablado de apuestas, pero una frase de su primer mensaje en el país iba a volver dos semanas después.
+
+</Event>
+
+<Event date="23 de noviembre" title="“No dejen morir este proyecto”" highlight>
+
+Los obispos publican una carta abierta a los senadores que [retoma aquella frase del Papa][carta2026], “es un soplo la vida… pero perdura el bien”, para pedir la sanción antes de que el proyecto caduque.
+
+</Event>
+
+<Event date="24 de noviembre" title="El Gobierno no cambia de estrategia">
+
+La Casa Rosada deja trascender que [el reclamo de la Iglesia no va a alterar sus tiempos][postura]. Quiere introducir cambios, lo que obligaría a devolver el proyecto a Diputados.
+
+</Event>
+
+<Event date="25 de noviembre" title="Acuerdo de último momento">
+
+El plenario de comisiones, con [14 proyectos sobre la mesa][chequeado], [no logra un dictamen][plenario]. Con la Iglesia presente y más de 20.000 firmas de apoyo, oficialismo y peronismo [acuerdan votar el texto de Diputados sin cambios][acuerdo] y tratar aparte las modificaciones que pide el Gobierno.
+
+</Event>
+
+<Event date="26 de noviembre" title="Es ley: 72 votos a 0" highlight>
+
+El Senado [aprueba el texto de Diputados tras el fuerte reclamo de la Iglesia][sancion]. Patricia Bullrich propone llamarla “ley León XIV”.
+
+</Event>
+
+</Timeline>
+
+### Qué cambia
+
+<Cards>
+<Card title="Publicidad y patrocinio">
+
+Se [prohíben la publicidad, el patrocinio y los bonos de bienvenida][sancion], incluidos los equipos, deportistas, estadios y la ropa deportiva.
+
+</Card>
+<Card title="Menores">
+
+Las plataformas tienen que [verificar identidad y edad con datos biométricos][contenido] contra el Renaper.
+
+</Card>
+<Card title="Medios de pago">
+
+Solo [débito y billeteras con fondos propios][contenido]: nada de tarjetas de crédito.
+
+</Card>
+<Card title="Autoexclusión">
+
+Se crea el [Registro Nacional de Autoexclusión][contenido] para quien quiera quedar afuera.
+
+</Card>
+<Card title="Operadores ilegales">
+
+Quienes operen sin autorización enfrentan [de tres a ocho años de prisión][contenido], además de multas.
+
+</Card>
+<Card title="Sitios autorizados">
+
+Tienen que usar el [dominio .bet.ar y tener oficina y servidores en el país][chequeado].
+
+</Card>
+<Card title="Escuelas">
+
+Habrá [jornadas obligatorias de concientización][chequeado] y educación financiera en las aulas.
+
+</Card>
+<Card title="Lo que falta">
+
+El Poder Ejecutivo tiene que promulgarla y [reglamentarla en un plazo de 120 días][contenido].
+
+</Card>
+</Cards>
+
+En la Primera División que recorrimos, **{v.betTeams} de {v.teams} clubes** llevan una casa de apuestas en la camiseta. La ley prohíbe ese patrocinio: cómo y cuándo desaparece de las camisetas es lo que habrá que mirar a partir de ahora.
+
+<!-- Fuentes. Para la vista previa de cada link, sumar su URL en ../previews.ts -->
+
+[diputados]: https://www.infobae.com/politica/2024/11/27/camara-de-diputados-en-vivo-comenzo-la-sesion-por-las-modificaciones-a-la-ley-de-ludopatia-y-juego-online/
+[carta2025]: https://pastoralsocial.org.ar/2025/10/07/los-gobiernos-no-pueden-ser-complices-de-la-ludopatia-carta-del-episcopado-al-senado/
+[gobierno]: https://chequeado.com/el-explicador/ludopatia-el-gobierno-presento-un-proyecto-propio-y-reavivo-el-debate-por-las-apuestas-online-en-menores/
+[chequeado]: https://chequeado.com/el-explicador/apuestas-online-que-dice-el-proyecto-de-ley-de-ludopatia-y-por-que-la-iglesia-pidio-al-congreso-no-dejarlo-caer/
+[caducidad]: https://www.diariojornada.com.ar/427131/politica/la_ley_de_ludopatia_sigue_cajoneada_y_al_borde_de_caducar
+[visita]: https://www.vaticannews.va/es/papa/news/2026-11/leon-xiv-ya-esta-en-argentina-segunda-etapa-viaje-apostolico.html
+[carta2026]: https://www.infobae.com/politica/2026/11/23/con-una-frase-del-papa-leon-xiv-la-iglesia-reclamo-al-senado-que-apruebe-la-ley-contra-la-ludopatia-no-dejen-morir-este-proyecto/
+[postura]: https://www.perfil.com/politica/ley-contra-la-ludopatia-el-senado-define-el-dictamen-con-cambios-y-el-gobierno-sostiene-su-estrategia-pese-al-reclamo-de-la-iglesia-aa8gC7u1TdVP
+[plenario]: https://www.parlamentario.com/2026/11/25/ludopatia-el-senado-avanzara-con-el-proyecto-aprobado-en-diputados-y-se-sumara-otro-proyecto-del-oficialismo/
+[acuerdo]: https://www.lanacion.com.ar/politica/tras-la-presion-de-la-iglesia-oficialismo-y-oposicion-acordaron-avanzar-con-la-ley-contra-la-nid25112026/
+[sancion]: https://www.lanacion.com.ar/politica/el-senado-se-apresta-a-aprobar-la-ley-de-ludopatia-tras-un-fuerte-reclamo-de-la-iglesia-nid26112026/
+[contenido]: https://www.parlamentario.com/2026/11/26/el-senado-convirtio-en-ley-el-proyecto-de-prevencion-de-la-ludopatia-y-regulacion-de-las-apuestas-online/
+[colombo]: https://pastoralsocial.org.ar/2026/11/05/monsenor-colombo-dejar-morir-la-ley-de-ludopatia-es-ser-parte-de-la-muerte-silenciosa-de-tantos-jovenes/
+[iprofesional]: https://www.iprofesional.com/actualidad/470070-contundentes-datos-que-muestran-por-que-ludopatia-ya-es-un-flagelo-en-argentina
+[unicef]: https://www.unicef.org/argentina/apuestas-online-salud-mental
+[garrahan]: https://www.portalgarrahan.org.ar/material/ludopatia-infanto-juvenil-una-adiccion-compleja/

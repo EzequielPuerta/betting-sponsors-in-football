@@ -9,6 +9,7 @@
 	import SectionDivider from '$lib/components/SectionDivider.svelte';
 	import Intro from './1_intro/Intro.svelte';
 	import Argentina from './2_argentina/Argentina.svelte';
+	import Ley from './3_ley/Ley.svelte';
 
 	onMount(() => {
 		loadAll([`${base}/crests/boca-juniors.png`]);
@@ -16,7 +17,8 @@
 
 	const markers = $derived([
 		{ id: '#seccion-intro', label: $t('section.intro.title') },
-		{ id: '#seccion-argentina', label: $t('section.argentina.title') }
+		{ id: '#seccion-argentina', label: $t('section.argentina.title') },
+		{ id: '#seccion-ley', label: $t('section.law.title') }
 	]);
 </script>
 
@@ -54,5 +56,13 @@
 			deck={$t('section.argentina.deck')}
 		/>
 		<Argentina />
+
+		<SectionDivider
+			id="seccion-ley"
+			n={3}
+			title={$t('section.law.title')}
+			deck={$t('section.law.deck')}
+		/>
+		<Ley />
 	</ScrollProgress>
 {/if}

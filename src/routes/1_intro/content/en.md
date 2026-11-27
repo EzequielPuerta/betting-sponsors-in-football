@@ -85,8 +85,8 @@ country:
 
 <script>
 	import BrandRanking from '../components/BrandRanking.svelte';
-	import Card from '../components/Card.svelte';
-	import Cards from '../components/Cards.svelte';
+	import Card from '$lib/components/Card.svelte';
+	import Cards from '$lib/components/Cards.svelte';
 	import CountriesWithout from '../components/CountriesWithout.svelte';
 	import Figure from '../components/Figure.svelte';
 	import IndustryTrend from '../components/IndustryTrend.svelte';

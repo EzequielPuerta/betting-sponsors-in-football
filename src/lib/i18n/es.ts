@@ -6,6 +6,8 @@ export const es = {
 	'section.intro.deck': 'De una final continental a 26 años de camisetas en 20 países.',
 	'section.argentina.title': 'Argentina, partido por partido',
 	'section.argentina.deck': 'Qué pasa en la Liga Profesional.',
+	'section.law.title': 'La ley contra la ludopatía',
+	'section.law.deck': 'Dos años de espera y una sanción sobre el límite.',
 	'section.label': (p) => `Sección ${p.n}`,
 	'progress.label': 'Avance de la lectura',
 	'meta.title': 'La camiseta no se mancha',
@@ -20,7 +22,8 @@ export const es = {
 	'hero.deck': 'Casas de apuestas en el fútbol y ludopatía.',
 	'hero.byline': 'Football Kit Archive',
 	'kit.alt': (p) => `Camiseta de ${p.name}`,
-	'footer.intro': 'Panorama internacional: camisetas de Football Kit Archive de las dos primeras divisiones de 20 países, 2000-2026; sponsors detectados con OCR y reconocimiento de logos.',
+	'footer.intro':
+		'Panorama internacional: camisetas de Football Kit Archive de las dos primeras divisiones de 20 países, 2000-2026; sponsors detectados con OCR y reconocimiento de logos.',
 	'footer.sources.title': 'Fuentes.',
 	'footer.sources.body':
 		'Partidos, resultados, horarios y estadios: Liga Profesional de Fútbol de AFA (datos de Opta), primera fase del Torneo Clausura Mercado Libre 2026. Camisetas: Football Kit Archive, temporada 2026 de la Liga Profesional. Los sponsors se detectaron sobre las imágenes de las camisetas locales con OCR y reconocimiento de logos, y se revisaron a mano.',
