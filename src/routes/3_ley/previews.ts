@@ -5,6 +5,37 @@ import type { LinkPreviewData } from '$lib/components/LinkPreview.svelte';
  * La clave es la URL tal como figura en el markdown.
  */
 export const PREVIEWS: Record<string, LinkPreviewData> = {
+	'https://www.tiempoar.com.ar/informacion-general/secretario-ninez-apuestas-online/': {
+		site: 'Tiempo Argentino',
+		title:
+			'El nuevo secretario de Niñez es un ex director de la Barrick Gold y de una empresa de apuestas online',
+		description:
+			'Juan Bautista Ordoñez viene de ser vicepresidente de Aerolíneas Argentinas. Antes, tuvo antecedentes en el sector privado, alejados de cualquier trabajo con niñeces y adolescencias…'
+	},
+	'https://www.laizquierdadiario.com/Juan-Ordonez-de-ex-ejecutivo-de-una-empresa-de-juegos-online-a-la-Secretaria-de-Ninez':
+		{
+			site: 'La Izquierda Diario',
+			title:
+				'El lobo en el gallinero. Juan Ordoñez: de ex ejecutivo de una empresa de juegos online a la Secretaría de Niñez',
+			description:
+				'Sin ninguna experiencia en infancias y adolescencias, Juan Bautista Ordoñez, ex ejecutivo de Codere Casino Online, acusada por fomentar el juego entre los más jóvenes…'
+		},
+	'https://www.lanacion.com.ar/politica/la-trastienda-del-desembarco-del-nuevo-secretario-de-ninez-y-adolescencia-con-pasado-en-las-nid18112024/':
+		{
+			site: 'La Nación',
+			title:
+				'La trastienda del desembarco del nuevo secretario de Niñez y Adolescencia: exgerente de una multinacional del juego online, sin experiencia en lo social',
+			description:
+				'Tras el episodio de la cafetera, la ministra Pettovello apuesta por Juan Bautista Ordoñez; talló su biografía profesional en el sector privado…'
+		},
+	'https://www.canal26.com/general/2026/06/08/el-mosaico-roto-regular-el-juego-online-provincia-a-provincia-es-una-solucion-que-ya-nacio-vieja/':
+		{
+			site: 'Canal 26',
+			title:
+				'El mosaico roto: regular el juego online provincia a provincia es una solución que ya nació vieja',
+			description:
+				'El avance regulatorio del juego online en Argentina es real en 2026, pero sigue edificado sobre una arquitectura que ya nació con grietas estructurales…'
+		},
 	'https://www.lanacion.com.ar/deportes/tenis/un-tenista-argentino-compartio-las-amenazas-de-muerte-que-recibio-por-parte-de-apostadores-vas-a-nid25112026/':
 		{
 			site: 'La Nación',

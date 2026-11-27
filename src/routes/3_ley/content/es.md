@@ -84,6 +84,12 @@ El 26 de noviembre de 2026, el Senado convirtió en ley, por unanimidad, el proy
 
 <Timeline>
 
+<Event date="11 de noviembre de 2024" title="Un ex Codere, al frente de Niñez">
+
+En plena discusión del proyecto, el Gobierno [pone al frente de la Secretaría de Niñez, Adolescencia y Familia][ordonez] a Juan Bautista Ordoñez, que [entre 2018 y 2022 había sido _country manager_ de Codere][codere], la casa de apuestas que por entonces auspiciaba a River. En el ministerio [aseguraron que dejó la empresa por la “incomodidad” que le generaba el juego online][ordonezMinisterio].
+
+</Event>
+
 <Event date="27 de noviembre de 2024" title="Diputados le da media sanción">
 
 La Cámara baja aprueba en general el proyecto, con [alrededor de 140 votos a favor, 36 en contra y 59 abstenciones][diputados]. El texto, de 54 artículos, lo apoyaron [la Coalición Cívica, Unión por la Patria, la izquierda y parte del radicalismo][chequeado]. Entre otras cosas, prohíbe la publicidad y el patrocinio de las apuestas, incluida la indumentaria deportiva.
@@ -99,6 +105,12 @@ La Conferencia Episcopal le escribe a la presidenta del Senado, Victoria Villarr
 <Event date="Mayo de 2026" title="El Gobierno presenta su propio proyecto">
 
 El Ejecutivo envía al Senado [una iniciativa distinta][gobierno], enfocada en bloquear y penar a los sitios ilegales, que deja a los legales bajo control de las provincias. El de Diputados sigue sin tratarse: las comisiones [no se convocaron para dictaminar][caducidad].
+
+</Event>
+
+<Event date="8 de junio de 2026" title="Mientras tanto, cada provincia a su manera">
+
+Sin una ley nacional, el juego online [se regula provincia por provincia: unas 20 de las 24 jurisdicciones lo habían habilitado][provincias]. El gobierno bonaerense reconocía que cerca del 80 % de las apuestas pasaba por plataformas no registradas.
 
 </Event>
 
@@ -189,6 +201,10 @@ En la Primera División que recorrimos, **{v.betTeams} de {v.teams} clubes** lle
 
 <!-- Fuentes. Para la vista previa de cada link, sumar su URL en ../previews.ts -->
 
+[ordonez]: https://www.tiempoar.com.ar/informacion-general/secretario-ninez-apuestas-online/
+[codere]: https://www.laizquierdadiario.com/Juan-Ordonez-de-ex-ejecutivo-de-una-empresa-de-juegos-online-a-la-Secretaria-de-Ninez
+[ordonezMinisterio]: https://www.lanacion.com.ar/politica/la-trastienda-del-desembarco-del-nuevo-secretario-de-ninez-y-adolescencia-con-pasado-en-las-nid18112024/
+[provincias]: https://www.canal26.com/general/2026/06/08/el-mosaico-roto-regular-el-juego-online-provincia-a-provincia-es-una-solucion-que-ya-nacio-vieja/
 [diputados]: https://www.infobae.com/politica/2024/11/27/camara-de-diputados-en-vivo-comenzo-la-sesion-por-las-modificaciones-a-la-ley-de-ludopatia-y-juego-online/
 [carta2025]: https://pastoralsocial.org.ar/2025/10/07/los-gobiernos-no-pueden-ser-complices-de-la-ludopatia-carta-del-episcopado-al-senado/
 [gobierno]: https://chequeado.com/el-explicador/ludopatia-el-gobierno-presento-un-proyecto-propio-y-reavivo-el-debate-por-las-apuestas-online-en-menores/

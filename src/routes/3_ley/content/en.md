@@ -84,6 +84,12 @@ On 26 November 2026, the Senate unanimously passed into law the bill on gambling
 
 <Timeline>
 
+<Event date="11 November 2024" title="A former Codere man heads the children's office">
+
+With the bill under debate, the Government [puts Juan Bautista Ordoñez in charge of the Secretariat for Children, Adolescents and Family][ordonez]. He [had been Codere's country manager from 2018 to 2022][codere], the betting company that sponsored River at the time. The ministry [said he left the firm because online gambling made him “uncomfortable”][ordonezMinisterio].
+
+</Event>
+
 <Event date="27 November 2024" title="The lower house passes it">
 
 The Chamber of Deputies approves the bill with [around 140 votes in favor, 36 against and 59 abstentions][diputados]. The 54-article text was backed by [Coalición Cívica, Unión por la Patria, the left and part of the Radical party][chequeado]. Among other things, it bans betting advertising and sponsorship, sportswear included.
@@ -99,6 +105,12 @@ The Argentine Bishops' Conference writes to the Senate president, Victoria Villa
 <Event date="May 2026" title="The Government files its own bill">
 
 The Executive sends the Senate [a different initiative][gobierno], focused on blocking and punishing illegal sites and leaving legal ones under provincial control. The lower-house bill still waits: the committees [were never called to report it][caducidad].
+
+</Event>
+
+<Event date="8 June 2026" title="Meanwhile, each province on its own">
+
+With no national law, online gambling [is regulated province by province: some 20 of the 24 jurisdictions had allowed it][provincias]. The Buenos Aires provincial government acknowledged that about 80% of bets went through unregistered platforms.
 
 </Event>
 
@@ -189,6 +201,10 @@ In the top flight we went through, **{v.betTeams} of {v.teams} clubs** wear a be
 
 <!-- Sources. For the hover preview of a link, add its URL to ../previews.ts -->
 
+[ordonez]: https://www.tiempoar.com.ar/informacion-general/secretario-ninez-apuestas-online/
+[codere]: https://www.laizquierdadiario.com/Juan-Ordonez-de-ex-ejecutivo-de-una-empresa-de-juegos-online-a-la-Secretaria-de-Ninez
+[ordonezMinisterio]: https://www.lanacion.com.ar/politica/la-trastienda-del-desembarco-del-nuevo-secretario-de-ninez-y-adolescencia-con-pasado-en-las-nid18112024/
+[provincias]: https://www.canal26.com/general/2026/06/08/el-mosaico-roto-regular-el-juego-online-provincia-a-provincia-es-una-solucion-que-ya-nacio-vieja/
 [diputados]: https://www.infobae.com/politica/2024/11/27/camara-de-diputados-en-vivo-comenzo-la-sesion-por-las-modificaciones-a-la-ley-de-ludopatia-y-juego-online/
 [carta2025]: https://pastoralsocial.org.ar/2025/10/07/los-gobiernos-no-pueden-ser-complices-de-la-ludopatia-carta-del-episcopado-al-senado/
 [gobierno]: https://chequeado.com/el-explicador/ludopatia-el-gobierno-presento-un-proyecto-propio-y-reavivo-el-debate-por-las-apuestas-online-en-menores/
