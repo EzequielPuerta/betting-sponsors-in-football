@@ -54,15 +54,20 @@
 </script>
 
 <article class="flex flex-col border border-base-300 bg-base-200 font-sans">
-	<div class="relative flex items-center justify-center bg-white" class:aspect-square={!maxHeight}>
+	<div
+		class="relative flex items-center justify-center bg-white"
+		class:aspect-square={!maxHeight}
+		class:[container-type:size]={!maxHeight}
+	>
 		<!-- las cajas van en porcentajes de la imagen, asi acompañan cualquier tamaño -->
-		<div class="relative {maxHeight ? '' : 'max-h-full'}">
+		<div class="relative">
+			<!-- sin `maxHeight`, el tope es el alto del cuadrado (100cqh) -->
 			<img
 				loading="lazy"
 				src="{base}/{image}"
 				{alt}
-				class="block {maxHeight ? 'h-auto w-auto max-w-full' : 'max-h-full w-full'}"
-				style:max-height={maxHeight}
+				class="block h-auto w-auto max-w-full"
+				style:max-height={maxHeight ?? '100cqh'}
 			/>
 			{#each sorted as brand, i (i)}
 				<div
