@@ -32,6 +32,8 @@
 		if ($isDataLoaded) prefetch(prefetchList($dataStore));
 	});
 
+	const totals = $derived($dataStore.global?.totals);
+
 	const markers = $derived([
 		{ id: '#seccion-intro', label: $t('section.intro.title') },
 		{ id: '#seccion-argentina', label: $t('section.argentina.title') },
@@ -60,7 +62,7 @@
 		kicker={$t('hero.kicker')}
 		title={$t('hero.title')}
 		deck={$t('hero.deck')}
-		byline={$t('hero.byline')}
+		byline={totals && $t('hero.byline', totals)}
 		video={HERO_VIDEO}
 		poster={HERO_POSTER}
 	/>

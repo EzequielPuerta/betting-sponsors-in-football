@@ -63,9 +63,9 @@ explorer:
 
 ### What happened elsewhere
 
-Argentina has just banned betting advertising. Other countries have already tried, with very different rules. We go through them **from the broadest to the most flexible**, to see what happened on shirts and whether the brands found a way to stay.
+Argentina has just banned betting advertising. It is a road other countries have already traveled, with very different rules from one another. We go through them **from the broadest to the most flexible**, to see what happened on shirts and whether the brands found some way to remain present on the kit on the pitch.
 
-We count shirts carrying an online betting company, telling apart those with it on the body from those that keep it only on the sleeve. Since the photos show the front, **sleeves are undercounted**.
+We count shirts carrying an online betting company, telling apart those with it on the body from those that keep it only on the sleeve. Since the photos show the front, **sleeves are undercounted** (many logos appear cut off, are not obvious and are not easy to detect automatically).
 
 </TextBlock>
 
@@ -87,7 +87,7 @@ Our photos predate it: **{v.brazil.bet} of {v.brazil.kits}** in the top flight a
 
 #### “Banning is not protecting”
 
-The effect was immediate, and so was the response. Some clubs played without a main sponsor, and Flamengo used that spot, which belonged to Betano, [to protest against the Lula government’s measure][flamengo].
+The effect was immediate, and so was the response. Some clubs took to the pitch without a main sponsor and others took on sponsors from other industries. But Flamengo’s case was the most striking, as it used that spot, which belonged to Betano, [to protest against the Lula government’s measure][flamengo].
 
 </Step>
 
@@ -119,7 +119,7 @@ In the top flight, from {v.spainBefore.bet} of {v.spainBefore.kits} to **{v.spai
 
 #### Italy: in disguise
 
-On paper [all advertising is banned, including indirect][italia], and sponsorship since 2019. But the brands came back with a new surname: _.sport_, _.live_, news or results sites.
+On paper, [all advertising (even indirect)][italia] and sponsorship have been banned since 2019. But the brands came back in a not very subtle disguise: brands linked to the same business groups, but offering news or sports results sites.
 
 In 2026 there are **{v.italy.bet} of {v.italy.kits}** in the top flight.
 
@@ -165,7 +165,7 @@ In the top flight it went from {v.englandBefore.bet} of {v.englandBefore.kits} t
 
 #### Argentina: what comes next
 
-The law [bans sponsorship, sportswear included][ley]. The starting point is **{v.argentina.bet} of {v.argentina.kits}** top-flight shirts.
+The law [bans sponsorship, sportswear included][ley]. We start from our peak, **{v.argentina.bet} of {v.argentina.kits}** top-flight shirts.
 
 <Survivors country="Argentina" />
 

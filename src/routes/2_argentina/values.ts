@@ -64,7 +64,10 @@ export function argentinaValues(
 		pioneerFirst: early[0],
 		pioneerLast: early.at(-1),
 		pioneers: format.list(
-			[...pioneers].map(([team, brands]) => `${team} (${format.list([...brands])})`)
+			[...pioneers].map(([team, brands]) => {
+				const note = brands.has('PokerStars') ? `, ${t('impact.pokerstars')}` : '';
+				return `${team} (${format.list([...brands])}${note})`;
+			})
 		),
 		comeback,
 		comebackCount: countOf(comeback ?? 0, 'online'),
@@ -73,7 +76,6 @@ export function argentinaValues(
 		total,
 		rounds: rounds(matches).length,
 		maxPicks: MAX_PICKS,
-		half: format.number(0.5),
 		none,
 		one,
 		both,

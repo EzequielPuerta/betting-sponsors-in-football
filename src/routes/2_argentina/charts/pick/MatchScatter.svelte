@@ -1,6 +1,13 @@
 <script lang="ts">
 	import { ScatterPlot, type AxisBasedMarkersConfig } from '@fundar/data-chart-telling';
-	import { DOT_RADIUS_RANGE, GOALS_DOMAIN, HOUR_DOMAIN, HOUR_TICKS } from '$lib/constants/chart';
+	import {
+		DOT_RADIUS_RANGE,
+		DOT_RADIUS_RANGE_MOBILE,
+		GOALS_DOMAIN,
+		HOUR_DOMAIN,
+		HOUR_TICKS,
+		MOBILE_BOTTOM_SPACE
+	} from '$lib/constants/chart';
 	import { IMPACT_ORDER } from '$lib/constants/impact';
 	import { t } from '../../text';
 	import { isMobile } from '$lib/stores/device';
@@ -33,12 +40,15 @@
 		highlightPicked?: boolean;
 	} = $props();
 
+	/** En el celular los rotulos son cortos, para que la leyenda entre en una fila */
+	const impactKey = $derived($isMobile ? 'impactLabelShort' : 'impactLabel');
+
 	// La libreria de graficos usa el texto de la columna de color como rotulo de la leyenda y del tooltip:
 	// se arma en el idioma activo, y los ids internos (`impact`, `pick`) quedan para la logica.
 	const points = $derived(
 		(givenPoints ?? toPoints($dataStore.matches ?? [], new Set($pickedIds))).map((point) => ({
 			...point,
-			impactLabel: $t(`impactLabel.${point.impact}`),
+			impactLabel: $t(`${impactKey}.${point.impact}`),
 			pickLabel: $t(`pickLabel.${point.pick}`)
 		}))
 	);
@@ -75,7 +85,7 @@
 	]);
 
 	// Esquema y dominio con los mismos rotulos que llevan los puntos
-	const impactDomain = $derived(IMPACT_ORDER.map((id) => $t(`impactLabel.${id}`)));
+	const impactDomain = $derived(IMPACT_ORDER.map((id) => $t(`${impactKey}.${id}`)));
 	const pickDomain = $derived([$t('pickLabel.rest'), $t('pickLabel.picked')]);
 	const scheme = $derived(
 		colorBy === 'impact'
@@ -90,7 +100,7 @@
 
 <ScatterPlot
 	{width}
-	{height}
+	height={$isMobile ? height - MOBILE_BOTTOM_SPACE : height}
 	data={points}
 	x="x"
 	y="hour"
@@ -99,8 +109,9 @@
 	tooltip={{ strategy: 'punctual', content }}
 	legend={colorBy === 'impact'
 		? {
-				series: { title: $t('chart.legend.impact'), columns: $isMobile ? 1 : 3 },
-				r: { title: $t('chart.goals') }
+				series: { title: $t('chart.legend.impact'), columns: 3 },
+				// en el celular no entra al lado: queda solo la de presencia
+				r: { title: $t('chart.goals'), enabled: !$isMobile }
 			}
 		: { series: { enabled: false }, r: { title: $t('chart.goals') } }}
 	{markers}
@@ -108,18 +119,20 @@
 		x: {
 			domain: [0.4, 16.6],
 			ticks: rounds,
-			tickFormat: (d: unknown) => (Number.isInteger(d) ? `${$t('chart.round.short')}${d}` : ''),
+			// en el celular, solo el numero: el rotulo del eje ya dice que es la fecha
+			tickFormat: (d: unknown) =>
+				Number.isInteger(d) ? `${$isMobile ? '' : $t('chart.round.short')}${d}` : '',
 			label: $t('chart.matchday'),
 			grid: false
 		},
 		y: {
 			domain: HOUR_DOMAIN,
 			ticks: HOUR_TICKS,
-			tickFormat: (d: unknown) => formatHour(Number(d)),
+			tickFormat: (d: unknown) => ($isMobile ? String(d) : formatHour(Number(d))),
 			label: $t('chart.kickoff'),
 			grid: true
 		},
-		r: { domain: GOALS_DOMAIN, range: DOT_RADIUS_RANGE },
+		r: { domain: GOALS_DOMAIN, range: $isMobile ? DOT_RADIUS_RANGE_MOBILE : DOT_RADIUS_RANGE },
 		color: {
 			scheme,
 			domain: colorBy === 'impact' ? impactDomain : pickDomain

@@ -15,12 +15,12 @@ regulations:
   brazilShirts: 'shirts with betting in Brazil’s top flight, {season}'
 analysis:
   title: 'How a shirt is read'
-  text: 'The two Premier League shirts that still carry betting in 2026-27. We detect each brand, locate it on the garment and flag the betting companies.'
+  text: 'The two Premier League shirts that still carry references to betting companies during 2026. We detect each brand, locate it on the garment and flag the ones that belong to that industry.'
   bet: 'betting'
   maker: 'kit maker'
 without:
   title: 'The {n} countries where we found none'
-  text: 'No online betting company on the shirts we analyzed. That does not rule out sponsors on the back or on other garments, which we did not look at.'
+  text: 'No online betting company appeared as a sponsor on the shirts we analyzed. This does not rule out that we missed one, or that they carry them on the back or on other garments.'
 stats:
   kits: 'shirts analyzed'
   teams: 'teams'
@@ -36,15 +36,14 @@ trend:
   title: 'The 6 most present industries, year by year'
   unit: '% of each season’s shirts with at least one sponsor from the industry'
   change: '{from} in {year} → {to} in {last}'
-  note: 'All countries combined. The year is the one in which the season starts (2019-20 counts as 2019). We left out apparel because most of those brands are kit makers, not sponsors.'
+  note: 'All countries combined. The year is the one in which the season starts (2019-20 counts as 2019). We left out the apparel industry because the vast majority of those brands appear on the garment as kit makers, not as sponsors.'
 scenarios:
-  title: 'The 10 most betting-heavy scenarios'
+  title: 'The dominance of betting companies: the top 10'
   unit: '% of shirts with at least one online betting company, by country, division and season. Complete competitions only: {total} with {min} shirts or more'
   incomplete: "{n} competitions are left out because our information on them is incomplete: shirts are missing, or they are not on Transfermarkt, so we don't know who played."
   division1: 'top flight'
   division2: 'second tier'
-  argentina: "**And Argentina?** The 2026 top flight doesn't make the top 10: it ranks **{rank} out of {total}**, with {bet} of {kits} shirts ({pct}). That year's average across all countries is {average}."
-  record: 'It is also the highest the Argentine top flight has ever had.'
+  argentina: 'The highest figure for the industry in Argentina’s top flight was {pct}, with {bet} of {kits} shirts, reached in {season}. It ranks **{rank} out of {total}**, quite far from the top 10, and still very close to being the industry with the most sponsors in the competition. That year’s average across all countries is {average}.'
 # How names coming from the data are shown (the key is the value as it is in the json)
 industry:
   'Finanzas': 'Finance'
@@ -118,7 +117,7 @@ country:
 	let { v } = $props();
 </script>
 
-On 21 November 2026, Boca and Atlético Mineiro played the Copa Sudamericana final in Barranquilla ([Boca won 2-0][final]). A few weeks earlier the picture would have been different: a betting company across each chest.
+Yeah, I’m Argentine, but I was never much of a football person. I’ve tried, but I think it’s something you pick up at a certain stage of life, one that in my case has already passed. Maybe that’s why, reading the press in the days before the [Copa Sudamericana final][final] between Boca and Atlético Mineiro, what caught my eye was not how the squads were arriving at the big day, but the “coincidence” of seeing betting companies on both shirts.
 
 <Figure
 	src="news/boca-mineiro-sponsors.webp"
@@ -126,7 +125,7 @@ On 21 November 2026, Boca and Atlético Mineiro played the Copa Sudamericana fin
 	caption="Before the ban in Brazil: Betsson at Boca, H2bet at Mineiro."
 />
 
-But in September Brazil's government [banned online betting and its advertising][brasil], through a provisional measure that remains in force while Congress considers it. Mineiro [lost its H2bet deal][h2bet], spent weeks without a main sponsor and [unveiled a new, non-betting one][nuevo] right in the final.
+The story is well known by now: Boca won 2-0. Perhaps as well known as the fact that in September Brazil’s government [banned online betting and its advertising][brasil], with a provisional measure that remains in force while Congress considers it. As a result, Mineiro [lost H2bet’s sponsorship][h2bet] and, after weeks without a main sponsor, [debuted a new one][nuevo], unrelated to betting, in the final itself.
 
 <Figure
 	src="news/sudamericana-2026-final.webp"
@@ -134,13 +133,27 @@ But in September Brazil's government [banned online betting and its advertising]
 	caption="The final: Mineiro with Torcedor Premiado, Boca with Betsson."
 />
 
+Betting sponsorship in sport, especially in football, is at the center of public debate in Argentina. That left me with some questions. How many clubs are sponsored by betting companies, here and abroad? How did it evolve at home, in the region and in Europe’s main leagues? In Argentina we see several brands in the business: are they the same ones all over the world, or have many others sprung up? I didn’t find much information about it, but I did come across [Football Kit Archive](https://www.footballkitarchive.com), a website that works as a collaborative database of football shirts. It isn’t infallible, but it is quite complete.
+
+I’ve already said I’m not much of a football person. Something else I’m not is a journalist. But I am a programmer, so I started downloading from that site the shirts of the top two divisions in {v.countries} countries (those of South America, Europe’s main leagues, Mexico and the United States), from {v.from} to {v.to}.
+
+I downloaded thousands of shirts, one for each combination of club, league and season, favoring the home kit. As I said, the source isn’t infallible: many shirts belonged to clubs that had not played in the competition they were listed under. For those cases I used another site, [Transfermarkt](https://www.transfermarkt.com), where I got the participating teams for each league and season. Crossing both sources, I dropped the shirts of clubs that, according to Transfermarkt, had not played that season. In the end I was left with almost 16,000.
+
+The result isn’t perfect. I got the shirt for 9 out of 10 teams listed as participants, and two out of three competitions are complete. Also, for some seasons, mostly the early years in South America, Transfermarkt has no list, so there, for lack of an alternative, I kept what Football Kit Archive had.
+
+With the images collected, a program located the logos and read their text using OCR to identify the sponsors. I then reviewed and corrected a number of them by hand, and many others with the help of generative AI. Finally, working side by side with Claude Code, we classified close to 4,000 brands into almost 30 industries. Some mistakes have surely slipped into that classification, but with this much data it seems a reasonable margin to accept.
+
+Almost all the downloaded photos ({v.home}) show the home shirt from the front, so brands on the back, the shorts or other garments do not appear in our analysis. That is the case, for example, of [Sportsbet on the back][sportsbet] of Gimnasia y Esgrima La Plata’s 2025 shirt.
+
+With those caveats in place, here are some of the first things I found when analyzing the data.
+
 ### Not a local phenomenon
 
-Betting companies have spread across almost every league and division we looked at: they have shown up in {v.betCountries} of the {v.countries} countries. In Brazil, before the government [banned betting and its advertising](https://www.lanacion.com.ar/el-mundo/lula-prohibio-las-apuestas-online-a-dias-de-las-elecciones-y-genero-el-rechazo-de-los-clubes-nid26092026/), {v.brazilBet} of the {v.brazilKits} top-flight clubs carried them in {v.brazilSeason}; the peak we found in our analysis was {v.brazilPeak}, in {v.brazilPeakYear}.
+Betting companies spread across almost every league and division we looked at: they appeared at least once in {v.betCountries} of the {v.countries} countries. In Brazil, during {v.brazilSeason} and before the government [banned betting and its advertising](https://www.lanacion.com.ar/el-mundo/lula-prohibio-las-apuestas-online-a-dias-de-las-elecciones-y-genero-el-rechazo-de-los-clubes-nid26092026/), {v.brazilBet} of the {v.brazilKits} top-flight clubs wore them. The peak we found in our analysis was {v.brazilPeak} shirts in {v.brazilPeakYear} in the top flight, and {v.brazilSecondPeak} in the second tier during {v.brazilSecondPeakYear}.
 
 <BrazilShirts />
 
-In other countries, regulation already shows on the shirts.
+In other countries, regulation is already reflected on the shirts.
 
 <Regulations />
 
@@ -148,11 +161,7 @@ In other countries, regulation already shows on the shirts.
 
 <CountriesWithout />
 
-### What we looked at
-
-We analyzed **{v.kits} shirts** from the top two divisions of **{v.countries} countries**, from {v.from} to {v.to}, looking for betting sponsors. The photos come from Football Kit Archive and almost all ({v.home}) show the home shirt from the front.
-
-That lets us compare thousands of shirts by the same standard, but it has limits: brands on the back, the shorts or other garments don't show up. That is the case, for example, of [Sportsbet on the back][sportsbet] of Gimnasia y Esgrima La Plata's shirt. We'll go into detail later.
+### The numbers that hit hard
 
 <StatTiles />
 
@@ -170,7 +179,7 @@ In {v.from} online betting was on {v.start} of shirts. In {v.to} it is on **{v.e
 
 ### Far more than shirts
 
-The shirt is only one of the ways in.
+This is just one of many ways in.
 
 <Cards>
 <Card title="National teams">
@@ -198,18 +207,18 @@ The Brazilian Cup [was sold as Copa Betano][copa] from 2023.
 Stoke City's ground [became the bet365 Stadium][stoke]. In Bahia, the Fonte Nova [had to suspend its deal][bahia] with Casa de Apostas because of the ban.
 
 </Card>
-<Card title="Clubs, without touching the shirt">
+<Card title="Clubs">
 
-In Spain they can't be on the shirt, yet OlyBet still signed as a partner abroad with [Betis][betis] and [Osasuna][osasuna]. That is why it isn't in our database.
+In Spain they cannot appear on the shirt, but even so the betting company OlyBet signed as a partner outside the country with [Betis][betis] and [Osasuna][osasuna]. That is why it does not appear in our database of analyzed shirts.
 
 </Card>
 </Cards>
 
-And perhaps one of the most talked-about cases of recent times wasn't a shirt, but [an ad that recreated Maradona with artificial intelligence][maradona]. That is where the story in Argentina begins.
+And there is no doubt that one of the most talked-about recent cases was not a shirt, but [an ad that recreated Maradona with artificial intelligence in the middle of the 2026 World Cup][maradona]. Setting aside the [blunder by TyC Sports, which mistakenly aired another spot from the same campaign][blooper], prepared in case Argentina’s national team was knocked out of the World Cup, the criticism was aimed at using the image of a popular sporting figure, who is no longer with us, to promote a platform that in a way works against the sport itself.
 
 <!-- Sources. For the hover preview of a link, add its URL to ../previews.ts -->
 
-[final]: https://en.wikipedia.org/wiki/2026_Copa_Sudamericana
+[final]: https://www.tycsports.com/copa-sudamericana/conmebol-copa-sudamericana-2026-atletico-mineiro-vs-boca-juniors-final-id772262.html
 [brasil]: https://www.lanacion.com.ar/el-mundo/lula-prohibio-las-apuestas-online-a-dias-de-las-elecciones-y-genero-el-rechazo-de-los-clubes-nid26092026/
 [h2bet]: https://www.otempo.com.br/sports/atletico/2026/10/3/atletico-confirma-fim-de-contrato-com-patrocinador-master-apos-mp-que-proibe-bets
 [nuevo]: https://www.otempo.com.br/sports/atletico/2026/11/18/atletico-tera-patrocinador-master-para-final-da-sul-americana-com-direito-a-promocao-para-a-massa
@@ -224,3 +233,4 @@ And perhaps one of the most talked-about cases of recent times wasn't a shirt, b
 [betis]: https://casinobeats.com/2023/10/25/real-betis-olybet-deal/
 [osasuna]: https://casinobeats.com/2023/02/08/olybet-partnership-laliga-osasuna/
 [maradona]: https://www.24horas.cl/internacional/noticias/escandalo-en-argentina-por-casa-de-apuestas-que-uso-imagen-de-maradona
+[blooper]: https://www.infocielo.com/tendencias/tyc-sports-emitio-por-error-un-spot-con-la-voz-de-maradona-lamentando-la-eliminacion-de-argentina

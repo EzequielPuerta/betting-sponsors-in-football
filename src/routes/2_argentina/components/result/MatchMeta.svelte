@@ -16,6 +16,6 @@
 		class:text-primary={match.betImpact > 0}
 		class:border-base-300={match.betImpact === 0}
 	>
-		{$t('match.index', { value: $fmt.number(match.betImpact) })}
+		{$t(`match.presence.${match.betImpact === 1 ? 'both' : match.betImpact > 0 ? 'one' : 'none'}`)}
 	</span>
 </div>

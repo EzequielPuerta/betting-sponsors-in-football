@@ -29,16 +29,18 @@
 
 	const stats = $derived($dataStore.global);
 	const brazil = $derived(stats?.regulations.find((r) => r.id === 'brazil')?.before);
-	const brazilPeak = $derived(
+	/** El año de Brasil con mas camisetas con apuestas en una division */
+	const peakIn = (division: number) =>
 		stats?.bans.series
-			.find((s) => s.country === 'Brasil' && s.division === 1)
+			.find((s) => s.country === 'Brasil' && s.division === division)
 			?.years.map(({ year, front, sleeve }) => ({ year, bet: front + sleeve }))
-			.reduce((top, item) => (item.bet >= top.bet ? item : top))
-	);
+			.reduce((top, item) => (item.bet >= top.bet ? item : top));
+	const brazilPeak = $derived(peakIn(1));
+	const brazilSecondPeak = $derived(peakIn(2));
 	const betSeries = $derived(stats?.industries.series.find((s) => s.name === 'Apuestas Online'));
 
 	const values = $derived<IntroValues | undefined>(
-		stats && betSeries && brazil && brazilPeak
+		stats && betSeries && brazil && brazilPeak && brazilSecondPeak
 			? {
 					kits: $fmt.number(stats.totals.kits),
 					countries: stats.totals.countries,
@@ -55,7 +57,9 @@
 					brazilKits: brazil.kits,
 					brazilSeason: brazil.season,
 					brazilPeak: brazilPeak.bet,
-					brazilPeakYear: brazilPeak.year
+					brazilPeakYear: brazilPeak.year,
+					brazilSecondPeak: brazilSecondPeak.bet,
+					brazilSecondPeakYear: brazilSecondPeak.year
 				}
 			: undefined
 	);

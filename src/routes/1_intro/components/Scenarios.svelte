@@ -74,11 +74,13 @@
 			</li>
 		{/each}
 	</ol>
-	{#if outside && argentina.rank !== null}
+	<!-- el texto afirma que es el record argentino: si los datos dejan de decirlo, no se muestra -->
+	{#if outside && argentina.rank !== null && argentina.isRecord}
 		<p class="mt-4 border-l-4 border-primary pl-3 text-base">
 			<Rich
 				html={inline(
 					text('scenarios.argentina', {
+						season: argentina.season,
 						rank: argentina.rank,
 						total: scenarios.total,
 						bet: argentina.bet,
@@ -88,7 +90,6 @@
 					})
 				)}
 			/>
-			{#if argentina.isRecord}{text('scenarios.record')}{/if}
 		</p>
 	{/if}
 	<p class="mt-3 text-xs text-base-content/60">

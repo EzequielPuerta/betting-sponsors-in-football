@@ -1,15 +1,11 @@
 <script lang="ts">
 	import { t } from '../../text';
-	import AverageIndex from './AverageIndex.svelte';
-	import ImpactIndex from './ImpactIndex.svelte';
 	import IncompleteNotice from './IncompleteNotice.svelte';
 	import MatchCard from './MatchCard.svelte';
 	import ResultHeadline from './ResultHeadline.svelte';
 	import { MAX_PICKS } from '$lib/constants/picks';
 	import { dataStore } from '$lib/stores/dataStore';
 	import { pickedMatches } from '$lib/stores/picks';
-	import { fmt } from '$lib/utils/format';
-	import { meanImpact } from '$lib/utils/impact';
 	import type { Match, Team } from '$lib/types/match';
 
 	const teams = $derived(new Map(($dataStore.teams ?? []).map((t) => [t.id, t])));
@@ -28,9 +24,6 @@
 		...new Set(picked.flatMap((m) => betTeams(m).flatMap((t) => t.betBrands.map((b) => b.name))))
 	]);
 	const sightings = $derived(picked.reduce((sum, m) => sum + m.betBrands, 0));
-	const average = $derived(meanImpact(picked));
-	/** La cuenta a la vista: (1 + 0 + 1 + 0,5 + 0) / 6 */
-	const sum = $derived(picked.map((m) => $fmt.number(m.betImpact)).join(' + '));
 </script>
 
 <section id="resultado" class="border-y border-base-300 bg-base-200 py-16">
@@ -39,14 +32,6 @@
 			<IncompleteNotice picked={picked.length} />
 		{:else}
 			<ResultHeadline {withBet} {sightings} {distinctBrands} />
-
-			<div class="grid gap-8 md:grid-cols-2">
-				<div class="flex flex-col gap-2">
-					<h3 class="text-lg">{$t('results.method')}</h3>
-					<ImpactIndex />
-				</div>
-				<AverageIndex {average} {sum} />
-			</div>
 
 			<div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
 				{#each picked as match (match.id)}

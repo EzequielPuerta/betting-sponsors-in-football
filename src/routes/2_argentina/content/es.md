@@ -15,12 +15,12 @@ maradona:
     text: 'quien murió en noviembre de 2020.'
   s0:
     kicker: 'Paremos la pelota'
-    text: 'Su imagen y su voz fueron recreadas con inteligencia artificial con fines publicitarios.'
+    text: 'Su imagen y su voz fueron recreadas con inteligencia artificial.'
   s1:
-    text: 'En medio de fuertes críticas, se reveló que la familia lo había autorizado.'
+    text: 'En medio de la crítica pública, se reveló que la familia lo había autorizado.'
   final:
     kicker: 'Hasta dónde llegan las casas de apuestas'
-    text: '¿Qué ocurre en el fútbol de todos los días?'
+    text: '¿Qué ocurre en nuestro fútbol?'
   scrollHint: 'Seguí bajando ↓'
   soundOn: 'Activar sonido'
   soundOff: 'Silenciar'
@@ -49,23 +49,35 @@ chart:
   matchday: 'Fecha del torneo'
   kickoff: 'Horario de inicio'
   goals: 'Goles'
+  matches: 'Partidos'
   legend:
-    impact: 'Impacto de sponsors de apuestas'
+    impact: 'Presencia de sponsors de apuestas'
   round:
     short: 'F'
+    long: 'Fecha'
+  matchCount:
+    one: '{n} partido'
+    many: '{n} partidos'
 impactLabel:
   none: 'Ninguno'
   one: 'Uno de los dos'
   both: 'Los dos'
+# rotulos cortos para la leyenda en el celular
+impactLabelShort:
+  none: 'Ninguno'
+  one: 'Uno'
+  both: 'Dos'
 pickLabel:
   rest: 'Resto'
   picked: 'Elegido'
 match:
   tooltipTitle: 'Fecha {round} · {date}, {time}'
   meta: 'Fecha {round} · {date}'
-  index: 'índice {value}'
+  presence:
+    none: 'sin apuestas'
+    one: 'uno de los dos'
+    both: 'los dos'
 results:
-  method: 'Cómo se calcula el índice de cada partido'
   kicker: 'Tu resultado'
   headline: 'En **{withBet} de tus {max} partidos** hubo casas de apuestas en las camisetas'
   sightings: 'Entre los dos equipos de cada partido se vieron **{sightings} {brandWord}** en total, de **{brands} {companyWord}** ({names}).'
@@ -74,21 +86,11 @@ results:
   companyOne: 'casa distinta'
   companyMany: 'casas distintas'
   noBet: 'Ninguna camiseta de los equipos de tus partidos llevaba una casa de apuestas.'
-  closing: '¿Tuviste suerte o mala suerte? Para saberlo hay que mirar los {total} partidos, no solo {max}.'
-  average:
-    kicker: 'Índice promedio de tus partidos'
+  closing: 'Estos son apenas {max} partidos. ¿Se repite lo mismo en el resto? Para saberlo hay que mirar los {total}.'
   incomplete:
     title: 'Todavía te faltan partidos'
     text: 'Elegiste {picked} de {max}. Volvé al gráfico o dejá que el azar complete el resto.'
     button: 'Completar al azar'
-  index:
-    col: 'Índice'
-    none: 'Ninguno de los dos equipos tiene una casa de apuestas en la camiseta'
-    one: 'Solo uno de los dos equipos la tiene'
-    both: 'Los dos equipos la tienen'
-    note: 'En cualquier zona visible de la camiseta de frente: pecho, pecho superior, cuello, manga o parte baja.'
-  when:
-    col: 'Cuando…'
 kit:
   none: 'Sin sponsors detectados'
 impact:
@@ -96,7 +98,9 @@ impact:
     total: 'partidos en la primera fase'
     atLeastOne: 'con al menos un equipo con casa de apuestas'
     both: 'con los dos equipos con casa de apuestas'
-    average: 'índice promedio de toda la temporada'
+    probability: 'probabilidad de ver una casa de apuestas al mirar un partido'
+  # aclaracion que va junto a PokerStars en el parrafo de las pioneras
+  pokerstars: 'que comenzó con póker, sumó juegos de casino y finalmente apuestas online'
   # como se nombra el puesto del rubro de apuestas: "el segundo rubro"
   ranks:
     r1: 'primer'
@@ -207,7 +211,7 @@ evolution:
 
 <Maradona />
 
-<TextBlock>
+<TextBlock roomy>
 
 Cuando mirás un partido de la Liga Profesional, ¿cuántas veces ves el logo de una casa de apuestas en las camisetas?
 
@@ -236,7 +240,7 @@ El tamaño marca los **goles**: los partidos más chicos terminaron con pocos, l
 
 </Step>
 
-<Step view="pick" height={3}>
+<Step view="pick" height={1.2}>
 
 Ahora te toca a vos. Elegí **{v.maxPicks} partidos al azar**, con un clic sobre <Mark color="rest">cualquier punto</Mark>.
 
@@ -261,7 +265,7 @@ Volvamos al gráfico completo, con los **{v.total} partidos**. Los tuyos están 
 
 <Step view="impact">
 
-Ahora pintamos cada partido según el **índice de sponsors de casas de apuestas online**: <Mark color="none">0</Mark> si ninguno de los dos equipos tiene una en la camiseta, <Mark color="one">{v.half}</Mark> si la tiene uno y <Mark color="both">1</Mark> si la tienen los dos.
+Ahora pintamos cada partido según la presencia de algún sponsor de casas de apuestas online: <Mark color="none" label="punto grisazulado" /> si ninguno de los dos equipos tiene una en la camiseta, <Mark color="one" label="punto naranja" /> si la tiene uno y <Mark color="both" label="punto rojo" /> si la tienen los dos.
 
 </Step>
 
@@ -271,9 +275,9 @@ En <Mark color="none">{v.none} partidos ({v.nonePct})</Mark> ninguno de los dos 
 
 </Step>
 
-<Step view="impact" height={1.5}>
+<Step view="bars" height={1.5}>
 
-En más de la mitad de los partidos de la primera fase (**{v.atLeastOnePct}**) hubieras visto una casa de apuestas en alguna camiseta.
+En más de la mitad de los partidos de la primera fase hubieras visto una casa de apuestas en alguna camiseta.
 
 <SeasonStats />
 
@@ -289,7 +293,7 @@ Detrás de esos números hay **{v.betTeams} clubes de {v.teams}** con una casa d
 
 {#if v.allChest}
 
-Los {v.betTeams} la llevan en el **pecho**. En las camisetas que analizamos, ninguna casa de apuestas aparece en el pecho superior, el cuello, la manga ni la parte baja.
+Los {v.betTeams} la llevan en el **pecho**, la parte más cara y con más exposición de la vestimenta. En las camisetas que analizamos, ninguna casa de apuestas aparece en el pecho superior, el cuello, la manga ni la parte baja.
 
 {:else}
 
@@ -317,9 +321,9 @@ Como ninguna casa de apuestas aparece fuera del pecho, este gráfico no deja nin
 
 ### Cómo llegaron a la camiseta
 
-Lo de {v.historyTo} no apareció de un día para otro. Miramos {v.historyKits} camisetas de la Primera División, de {v.historyFrom} a {v.historyTo}.
+Lo de {v.historyTo} no apareció de un día para otro. Miremos las {v.historyKits} camisetas de la Primera División, de {v.historyFrom} a {v.historyTo}.
 
-Antes de las casas online, algunas ya llevaban **apuestas tradicionales**: bingos, casinos y loterías. Aparecen entre {v.traditionalFirst} y {v.traditionalLast}, nunca en más de {v.maxTraditional} camisetas por año, y después no vimos ninguna.
+Antes de las casas online, algunas ya llevaban **apuestas tradicionales**: bingos, casinos y loterías. Aparecieron entre {v.traditionalFirst} y {v.traditionalLast}, nunca en más de {v.maxTraditional} camisetas por año, y después no volvieron a verse.
 
 Las **apuestas online** asomaron entre {v.pioneerFirst} y {v.pioneerLast}, con {v.pioneers}. Volvieron en {v.comeback}, en {v.comebackCount} camisetas, y como ya vimos, en {v.historyTo} llegaron a ser **{v.lastCount} de {v.lastTotal}**.
 
@@ -329,6 +333,6 @@ Las **apuestas online** asomaron entre {v.pioneerFirst} y {v.pioneerLast}, con {
 
 <TextBlock>
 
-Cada camiseta de color es publicidad que se ve en la cancha, en la tele y en la calle, también por chicos. Del otro lado está la ludopatía: qué dicen los números sobre adolescentes y qué hizo el Congreso es lo que viene.
+Cada camiseta es publicidad que se ve en la cancha, en la tele y en la calle. Del otro lado está la gente que recibe oleadas de discursos vinculados con el rubro, especialmente los adolescentes.
 
 </TextBlock>

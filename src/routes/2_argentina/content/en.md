@@ -15,12 +15,12 @@ maradona:
     text: 'who died in November 2020.'
   s0:
     kicker: 'Hold on a second'
-    text: 'His image and voice were recreated with artificial intelligence for advertising purposes.'
+    text: 'His image and voice were recreated with artificial intelligence.'
   s1:
-    text: 'Amid strong criticism, it emerged that his family had authorized it.'
+    text: 'Amid the public criticism, it emerged that his family had authorized it.'
   final:
     kicker: 'How far betting companies reach'
-    text: 'What happens in everyday football?'
+    text: 'What happens in Argentine football?'
   scrollHint: 'Keep scrolling ↓'
   soundOn: 'Turn sound on'
   soundOff: 'Mute'
@@ -49,23 +49,35 @@ chart:
   matchday: 'Matchday'
   kickoff: 'Kickoff time'
   goals: 'Goals'
+  matches: 'Matches'
   legend:
-    impact: 'Betting sponsor impact'
+    impact: 'Betting sponsor presence'
   round:
     short: 'MD'
+    long: 'Matchday'
+  matchCount:
+    one: '{n} match'
+    many: '{n} matches'
 impactLabel:
   none: 'None'
   one: 'One of the two'
   both: 'Both'
+# short legend labels for phones
+impactLabelShort:
+  none: 'None'
+  one: 'One'
+  both: 'Two'
 pickLabel:
   rest: 'Rest'
   picked: 'Picked'
 match:
   tooltipTitle: 'Matchday {round} · {date}, {time}'
   meta: 'Matchday {round} · {date}'
-  index: 'index {value}'
+  presence:
+    none: 'no betting'
+    one: 'one of the two'
+    both: 'both'
 results:
-  method: "How each match's index is calculated"
   kicker: 'Your result'
   headline: 'Betting companies appeared on the shirts in **{withBet} of your {max} matches**'
   sightings: 'Across the two teams in each match, **{sightings} {brandWord}** appeared in total, from **{brands} {companyWord}** ({names}).'
@@ -74,21 +86,11 @@ results:
   companyOne: 'distinct company'
   companyMany: 'distinct companies'
   noBet: 'None of the shirts worn by the teams in your matches carried a betting company.'
-  closing: 'Were you lucky or unlucky? To find out, we have to look at all {total} matches, not just {max}.'
-  average:
-    kicker: 'Average index of your matches'
+  closing: 'These are just {max} matches. Is it the same in the rest? To find out, we need to look at all {total}.'
   incomplete:
     title: 'You still have matches to pick'
     text: 'You picked {picked} of {max}. Go back to the chart or let chance fill in the rest.'
     button: 'Complete at random'
-  index:
-    col: 'Index'
-    none: 'Neither team has a betting company on its shirt'
-    one: 'Only one of the two teams has one'
-    both: 'Both teams have one'
-    note: 'In any area visible on the front of the shirt: chest, upper chest, collar, sleeve or lower part.'
-  when:
-    col: 'When…'
 kit:
   none: 'No sponsors detected'
 impact:
@@ -96,7 +98,9 @@ impact:
     total: 'matches in the first stage'
     atLeastOne: 'with at least one team sponsored by a betting company'
     both: 'with both teams sponsored by a betting company'
-    average: 'average index over the whole season'
+    probability: 'chance of seeing a betting company when watching a match'
+  # note shown next to PokerStars in the paragraph about the pioneers
+  pokerstars: 'which started with poker, added casino games and finally online betting'
   # how the position of the betting industry is named: "the second-largest industry"
   ranks:
     r1: 'largest'
@@ -207,7 +211,7 @@ evolution:
 
 <Maradona />
 
-<TextBlock>
+<TextBlock roomy>
 
 When you watch a Liga Profesional match, how many times do you see a betting company's logo on the shirts?
 
@@ -236,7 +240,7 @@ Size shows **goals**: the smaller dots are low-scoring matches, the bigger ones 
 
 </Step>
 
-<Step view="pick" height={3}>
+<Step view="pick" height={1.2}>
 
 Now it's your turn. Pick **{v.maxPicks} matches at random** by clicking on <Mark color="rest">any dot</Mark>.
 
@@ -261,7 +265,7 @@ Back to the full chart, with all **{v.total} matches**. Yours are marked in the 
 
 <Step view="impact">
 
-Now we color each match by its **online betting sponsor index**: <Mark color="none">0</Mark> if neither team has one on its shirt, <Mark color="one">{v.half}</Mark> if one does and <Mark color="both">1</Mark> if both do.
+Now we color each match by the presence of any online betting sponsor: <Mark color="none" label="grayish-blue dot" /> if neither team has one on the shirt, <Mark color="one" label="orange dot" /> if one of them has it and <Mark color="both" label="red dot" /> if both do.
 
 </Step>
 
@@ -271,9 +275,9 @@ In <Mark color="none">{v.none} matches ({v.nonePct})</Mark> neither team had a b
 
 </Step>
 
-<Step view="impact" height={1.5}>
+<Step view="bars" height={1.5}>
 
-In more than half of the first-stage matches (**{v.atLeastOnePct}**) you would have seen a betting company on at least one shirt.
+In more than half of the first-stage matches you would have seen a betting company on at least one shirt.
 
 <SeasonStats />
 
@@ -289,7 +293,7 @@ Behind those numbers are **{v.betTeams} of {v.teams} clubs** with a betting comp
 
 {#if v.allChest}
 
-All {v.betTeams} wear it on the **chest**. In the shirts we analyzed, no betting company appears on the upper chest, the collar, the sleeve or the lower part.
+All {v.betTeams} wear it on the **chest**, the most expensive and most exposed part of the kit. On the shirts we analyzed, no betting company appears on the upper chest, the collar, the sleeve or the lower part.
 
 {:else}
 
@@ -317,9 +321,9 @@ Since no betting company appears outside the chest, this chart leaves none out.
 
 ### How they got onto the shirt
 
-What we see in {v.historyTo} did not appear overnight. We looked at {v.historyKits} top-flight shirts, from {v.historyFrom} to {v.historyTo}.
+What we see in {v.historyTo} did not appear overnight. Let’s look at the {v.historyKits} top-flight shirts, from {v.historyFrom} to {v.historyTo}.
 
-Before online betting arrived, some already carried **traditional gambling**: bingo halls, casinos and lotteries. They show up between {v.traditionalFirst} and {v.traditionalLast}, never on more than {v.maxTraditional} shirts a year, and we saw none afterwards.
+Before online betting companies, some shirts already carried **traditional betting**: bingo halls, casinos and lotteries. They appeared between {v.traditionalFirst} and {v.traditionalLast}, never on more than {v.maxTraditional} shirts a year, and were not seen again after that.
 
 **Online betting** first peeked out between {v.pioneerFirst} and {v.pioneerLast}, with {v.pioneers}. It came back in {v.comeback}, on {v.comebackCount} shirts, and as we already saw, by {v.historyTo} it had reached **{v.lastCount} of {v.lastTotal}**.
 
@@ -329,6 +333,6 @@ Before online betting arrived, some already carried **traditional gambling**: bi
 
 <TextBlock>
 
-Every coloured shirt is advertising seen in the stadium, on television and on the street, by children too. On the other side is gambling addiction: what the numbers say about teenagers, and what Congress did, comes next.
+Every shirt is advertising that is seen at the stadium, on TV and on the street. On the other side are the people who receive waves of messages tied to the industry, especially teenagers.
 
 </TextBlock>

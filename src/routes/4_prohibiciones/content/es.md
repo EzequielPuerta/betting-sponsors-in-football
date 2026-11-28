@@ -63,9 +63,9 @@ explorer:
 
 ### Lo que pasó en otros lugares
 
-Argentina acaba de prohibir la publicidad de apuestas. Otros países ya probaron, con reglas muy distintas. Los recorremos **de la más amplia a la más flexible**, para ver qué pasó en las camisetas y si las marcas encontraron cómo quedarse.
+Argentina acaba de prohibir la publicidad de apuestas. Es un camino que otros países ya han transitado, con reglas muy distintas entre sí. Los recorremos **de la más amplia a la más flexible**, para ver qué pasó en las camisetas y si las marcas encontraron alguna forma de seguir presentes en la vestimenta dentro de la cancha.
 
-Contamos camisetas con una casa de apuestas online, separando las que la llevan en el cuerpo de las que la dejan solo en la manga. Como las fotos son de frente, **las mangas están subcontadas**.
+Contamos camisetas con una casa de apuestas online, separando las que la llevan en el cuerpo de las que la dejan solo en la manga. Como las fotos son de frente, **las mangas están subcontadas** (muchos logos se ven cortados, no resultan evidentes y no es fácil detectarlos de manera automática).
 
 </TextBlock>
 
@@ -87,7 +87,7 @@ Nuestras fotos son anteriores: **{v.brazil.bet} de {v.brazil.kits}** en Primera 
 
 #### “Prohibir no es proteger”
 
-El efecto fue inmediato y también la respuesta. Hubo clubes que salieron sin sponsor principal, y Flamengo usó ese lugar, que era de Betano, [para protestar contra la medida del gobierno de Lula][flamengo].
+El efecto fue inmediato y también la respuesta. Hubo clubes que salieron a jugar sin sponsor principal y otros que tomaron sponsors de otros rubros. Pero el caso de Flamengo fue el más llamativo, ya que usó ese lugar, que era de Betano, [para protestar contra la medida del gobierno de Lula][flamengo].
 
 </Step>
 
@@ -119,7 +119,7 @@ En Primera, de {v.spainBefore.bet} de {v.spainBefore.kits} a **{v.spain.bet} de 
 
 #### Italia: el disfraz
 
-En el papel [está prohibida toda publicidad, incluso indirecta][italia], y el patrocinio desde 2019. Pero las marcas volvieron con otro apellido: _.sport_, _.live_, sitios de noticias o resultados.
+En los papeles [está prohibida toda publicidad (incluso indirecta)][italia] y patrocinio desde 2019. Pero las marcas volvieron con un disfraz muy poco sutil: marcas vinculadas a los mismos grupos empresariales, pero que ofrecen sitios de noticias o resultados deportivos.
 
 En 2026 hay **{v.italy.bet} de {v.italy.kits}** en Primera.
 
@@ -165,7 +165,7 @@ En Primera pasó de {v.englandBefore.bet} de {v.englandBefore.kits} a {v.england
 
 #### Argentina: lo que viene
 
-La ley [prohíbe el patrocinio, incluida la ropa deportiva][ley]. Se parte de **{v.argentina.bet} de {v.argentina.kits}** camisetas en Primera.
+La ley [prohíbe el patrocinio, incluida la ropa deportiva][ley]. Partimos desde nuestro pico, **{v.argentina.bet} de {v.argentina.kits}** camisetas en Primera.
 
 <Survivors country="Argentina" />
 

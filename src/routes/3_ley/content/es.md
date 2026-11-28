@@ -50,13 +50,13 @@ chicos [conocen a alguien que apostó][unicef] de manera virtual
 
 El problema no termina en la adolescencia. La psicóloga Débora Blanca, especialista en ludopatía, cuenta que [atiende pacientes de 18, 19 y 20 años que empezaron a apostar a los 15 o 16][blanca]. Una de las señales de la adicción es justamente la plata: falta, y cuando las pérdidas se acumulan llegan los préstamos y las deudas. Mientras tanto, el endeudamiento creció en todo el país. Según el Banco Central, a fines de 2025 había [6,7 millones de personas con créditos de empresas fintech, 2 millones más que un año antes][bcraInclusion], por montos chicos: en promedio, un 10 % de lo que se debe a un banco. Y cuesta cada vez más pagarlos: en febrero de 2026, [el 26,2 % del dinero prestado por las fintech estaba en mora][bcraMora], 6,6 puntos más que seis meses antes.
 
-Las deudas también alcanzan a los chicos. En una encuesta de Cruz Roja Argentina, [el 12 % de los adolescentes que habían apostado dijo haber quedado endeudado][cruzroja], es decir, cerca de [uno de cada ocho][deudaOcho]. Blanca describe que [piden prestado a amigos y familiares, y a veces a prestamistas que los contactan por redes sociales][blanca].
+Las deudas también alcanzan a los chicos. En una encuesta de Cruz Roja Argentina, [el 12 % de los adolescentes que habían apostado dijo haber quedado endeudado][cruzroja], es decir, como señaló la analista María Migliore en Infobae, cerca de [uno de cada ocho][deudaOcho]. Blanca también describe que [piden prestado a amigos y familiares, y a veces a prestamistas que los contactan por redes sociales][blanca].
 
 El Hospital Garrahan enumera [otras señales de que un chico o adolescente puede estar sufriendo adicción al juego][garrahan]: pide plata todo el tiempo sin explicar para qué, se muestra ansioso o irritable, tiene depresión, se aísla, duerme mal, rinde menos en la escuela y puede tener ideas suicidas. El psiquiatra Federico Pavlovsky conecta ese malestar con las deudas: [“Estamos viendo chicos que presentan síntomas de ansiedad, con síntomas depresivos, con ideas suicidas, muchas veces porque endeudan a la familia y están muy preocupados y avergonzados”][pavlovsky].
 
-En la Argentina, desde 2022 el suicidio es [la principal causa de muerte entre los 15 y los 24 años][suicidio], y en 2024 pasó a serlo también entre los 25 y los 34. Claramente tiene muchas causas, y si bien no podemos relacionar esas muertes directamente con las apuestas, el riesgo de todos modos está documentado.
+En paralelo, en la Argentina ocurre otro flagelo. Desde 2022 el suicidio es [la principal causa de muerte entre los 15 y los 24 años][suicidio], y en 2024 pasó a serlo también entre los 25 y los 34. Claramente esto tiene muchas causas, y si bien no podemos relacionar esas muertes directamente con las apuestas, el riesgo de todos modos está documentado.
 
-La Organización Mundial de la Salud advierte que [el juego puede aumentar las enfermedades mentales y el suicidio][oms], y cita un estudio sueco en el que las personas con trastorno por juego tenían 15 veces más probabilidades de morir de esa manera que la población general. De hecho, los [suicidios de jóvenes y el endeudamiento][iglesia] fueron parte de las razones por las que la Iglesia presionó para que saliera la ley.
+La Organización Mundial de la Salud advierte que [el juego puede aumentar las enfermedades mentales y el suicidio][oms], y cita un estudio sueco en el que las personas con trastorno por juego tenían 15 veces más probabilidades de morir de esa manera que la población general.
 
 <Cards>
 <Help kicker="Juego y consumos" number="141" title="Línea de Sedronar">
@@ -73,7 +73,7 @@ Si vos o alguien cercano necesita ayuda, es [gratuita, anónima y atiende todo e
 
 ### Las apuestas dentro de la cancha
 
-El daño no termina en quien apuesta. Cuando hay plata puesta en lo que pasa durante un partido, los deportistas quedan en el medio: algunos reciben amenazas y otros, sospechas de jugar en contra de su propio equipo.
+Como si fuera poco, el daño no termina en quien apuesta. Cuando hay plata en juego según lo que pasa durante un partido, los deportistas quedan en el medio y algunos hasta reciben amenazas.
 
 En noviembre de 2026, el tenista argentino Juan Manuel La Serna, de 22 años, mostró [los mensajes que le mandó un apostador][serna] en el Challenger de Florianópolis. Durante el partido le pedía que llegara a un tie break; La Serna ganó sin jugarlo, y entonces llegaron las amenazas contra él y su familia.
 
@@ -81,7 +81,7 @@ En noviembre de 2026, el tenista argentino Juan Manuel La Serna, de 22 años, mo
 
 <Capture src="news/la-serna-mensajes.png" href="https://tn.com.ar/resizer/v2/en-una-de-las-capturas-el-usuario-le-escribio-vas-a-pagar-de-alguna-forma-el-dinero-que-nos-hiciste-perder-pero-la-intimidacion-fue-mucho-mas-alla-en-otro-mensaje-el-agresor-le-advirtio-los-proximos-seran-tu-familiamanulaserna-ig-C3NUHKID3BGALJOMLUAZQCQZZU.jpg?auth=083d28ec006bd7b5296938b9165c34ea7b52c37f6117cdd23375f2fca0091c28&width=1440" alt="Captura de los mensajes que un apostador le envió a La Serna" caption="Capturas de los mensajes, compartidas por La Serna en Instagram. Vía TN. También compartió otras con fotos de violencia extrema explícita, que decidí no mostrar." />
 
-En el fútbol, la sospecha apunta a veces al propio plantel.
+En el fútbol, la sospecha de jugar en contra de su propio equipo a veces apunta incluso al propio plantel. Los propios deportistas no son ajenos a esta problemática.
 
 <Cards>
 <Card title="El Porvenir, 2022">
@@ -98,7 +98,7 @@ Una [denuncia de la Lotería de la Ciudad de Buenos Aires][godoy] por presuntos 
 
 ### Ley de Prevención de Ludopatía y Regulación de Apuestas en Línea
 
-El 26 de noviembre de 2026, el Senado convirtió en ley, por unanimidad, el proyecto de prevención de la ludopatía y regulación de las apuestas online. Llegó sobre el límite: si no se trataba antes del 30 de noviembre, [perdía estado parlamentario][caducidad] y había que empezar de nuevo.
+El 26 de noviembre de 2026, a raíz de todo lo que venimos hablando, el Senado convirtió en ley, por unanimidad, el proyecto de prevención de la ludopatía y regulación de las apuestas online. Llegó sobre el límite. Si no se trataba antes del 30 de noviembre, [perdía estado parlamentario][caducidad] y había que empezar de nuevo.
 
 ### Dos años de espera
 
@@ -148,7 +148,7 @@ El Papa recorre [Buenos Aires, Córdoba y Luján][visita]. No encontramos que ha
 
 <Event date="23 de noviembre de 2026" title="“No dejen morir este proyecto”" highlight>
 
-Los obispos publican una carta abierta a los senadores que [retoma aquella frase del Papa][carta2026], “es un soplo la vida… pero perdura el bien”, para pedir la sanción antes de que el proyecto caduque.
+Los obispos publican una carta abierta a los senadores que [retoma aquella frase del Papa][carta2026], “es un soplo la vida… pero perdura el bien”, para pedir la sanción antes de que el proyecto caduque. Entre los motivos de la campaña estaban [los suicidios de jóvenes y el endeudamiento][iglesia].
 
 </Event>
 
@@ -166,7 +166,7 @@ El plenario de comisiones, con [14 proyectos sobre la mesa][chequeado], [no logr
 
 <Event date="26 de noviembre de 2026" title="Es ley: 72 votos a 0" highlight>
 
-El Senado [aprueba el texto de Diputados tras el fuerte reclamo de la Iglesia][sancion]. Patricia Bullrich propone llamarla “ley León XIV”.
+El Senado [aprueba el texto de Diputados tras el fuerte reclamo de la Iglesia][sancion].
 
 </Event>
 
@@ -217,7 +217,7 @@ El Poder Ejecutivo tiene que promulgarla y [reglamentarla en un plazo de 120 dí
 </Card>
 </Cards>
 
-En la Primera División que recorrimos, **{v.betTeams} de {v.teams} clubes** llevan una casa de apuestas en la camiseta. La ley prohíbe ese patrocinio: cómo y cuándo desaparece de las camisetas es lo que habrá que mirar a partir de ahora.
+En el capítulo anterior recorrimos las camisetas de la Primera División, donde **{v.betTeams} de {v.teams} clubes** llevan una casa de apuestas en la camiseta. Ahora la ley prohíbe ese patrocinio: cómo y cuándo desaparecerán de la vestimenta es lo que habrá que mirar a partir de ahora.
 
 <!-- Fuentes. Para la vista previa de cada link, sumar su URL en ../previews.ts -->
 

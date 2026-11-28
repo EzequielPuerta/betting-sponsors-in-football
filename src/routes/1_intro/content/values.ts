@@ -24,4 +24,7 @@ export type IntroValues = {
 	/** El año de Primera con mas camisetas con apuestas */
 	brazilPeak: number;
 	brazilPeakYear: number;
+	/** Lo mismo en la segunda division */
+	brazilSecondPeak: number;
+	brazilSecondPeakYear: number;
 };

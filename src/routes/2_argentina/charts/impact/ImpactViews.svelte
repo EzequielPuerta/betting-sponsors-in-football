@@ -1,13 +1,16 @@
 <script lang="ts" module>
-	export type ImpactView = 'scatter-plain' | 'scatter-impact' | 'clubs' | 'industries';
+	export type ImpactView = 'scatter-plain' | 'scatter-impact' | 'bars' | 'clubs' | 'industries';
 </script>
 
 <script lang="ts">
 	import { fade } from 'svelte/transition';
+	import { MOBILE_BOTTOM_SPACE } from '$lib/constants/chart';
+	import { isMobile } from '$lib/stores/device';
 	import MatchScatter from '../pick/MatchScatter.svelte';
 	import type { IndustryGroup } from '$lib/types/industry';
-	import type { MatchPoint, SponsorRow, Team } from '$lib/types/match';
+	import type { MatchPoint, RoundImpactRow, SponsorRow, Team } from '$lib/types/match';
 	import BetClubs from './BetClubs.svelte';
+	import ImpactBars from './ImpactBars.svelte';
 	import IndustryWheel from './IndustryWheel.svelte';
 
 	let {
@@ -15,6 +18,7 @@
 		height,
 		view,
 		points,
+		barRows,
 		teams,
 		sponsors,
 		groups
@@ -23,6 +27,7 @@
 		height: number;
 		view: ImpactView;
 		points: MatchPoint[];
+		barRows: RoundImpactRow[];
 		teams: Team[];
 		sponsors: SponsorRow[];
 		groups: IndustryGroup[];
@@ -41,6 +46,15 @@
 				{points}
 				colorBy={view === 'scatter-impact' ? 'impact' : 'pick'}
 				highlightPicked={view === 'scatter-impact'}
+			/>
+		</div>
+	{:else if view === 'bars'}
+		<div class="absolute inset-0" transition:fade={{ duration: 450 }}>
+			<!-- un poco mas bajo: el rotulo del eje no tiene que quedar tapado por la barra de avance -->
+			<ImpactBars
+				{width}
+				height={height - ($isMobile ? MOBILE_BOTTOM_SPACE + 12 : 32)}
+				rows={barRows}
 			/>
 		</div>
 	{:else if view === 'clubs'}

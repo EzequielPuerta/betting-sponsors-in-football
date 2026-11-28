@@ -28,9 +28,21 @@ export const PREVIEWS: Record<string, LinkPreviewData> = {
 			description:
 				'Atlético estreia o Torcedor Premiado na camisa na final da Sul-Americana; parceria pode render R$ 75 milhões e prevê benefícios para a torcida. Saiba mais'
 		},
-	'https://en.wikipedia.org/wiki/2026_Copa_Sudamericana': {
-		site: 'Wikipedia',
-		title: '2026 Copa Sudamericana'
+	'https://www.tycsports.com/copa-sudamericana/conmebol-copa-sudamericana-2026-atletico-mineiro-vs-boca-juniors-final-id772262.html':
+		{
+			site: 'TyC Sports',
+			title: 'Atlético Mineiro vs. Boca Juniors, final de la Copa Sudamericana 2026'
+		},
+	// estas dos paginas rechazan las consultas automaticas: el titulo y la bajada son nuestros
+	'https://www.footballkitarchive.com': {
+		site: 'Football Kit Archive',
+		title: 'Football Kit Archive',
+		description: 'A collaborative database of football shirts, season by season.'
+	},
+	'https://www.transfermarkt.com': {
+		site: 'Transfermarkt',
+		title: 'Transfermarkt',
+		description: 'Football database: clubs, players, competitions and transfers.'
 	},
 	'https://www.lamoncloa.gob.es/consejodeministros/Paginas/enlaces/031120-enlace-juego.aspx': {
 		site: 'La Moncloa',
@@ -117,5 +129,11 @@ export const PREVIEWS: Record<string, LinkPreviewData> = {
 				'Indignación en Argentina por video de casa de apuestas que usó versión IA de Maradona',
 			description:
 				'El Mundial de la FIFA 2026 ha aumentado la competencia entre las casas de apuestas a nivel mundial. Incluso una de ellas llegó a utilizar la imagen de Maradona'
+		},
+	'https://www.infocielo.com/tendencias/tyc-sports-emitio-por-error-un-spot-con-la-voz-de-maradona-lamentando-la-eliminacion-de-argentina':
+		{
+			site: 'Infocielo',
+			title:
+				'TyC Sports emitió por error un spot con la voz de Maradona lamentando la eliminación de Argentina'
 		}
 };

@@ -50,13 +50,13 @@ children [know someone who has bet][unicef] online
 
 The problem does not end with adolescence. Psychologist Débora Blanca, a gambling addiction specialist, says she [treats 18, 19 and 20 year old patients who started betting at 15 or 16][blanca]. One of the signs of addiction is precisely money: it goes missing, and as losses pile up, loans and debt follow. Meanwhile, debt has grown across the country. According to the Central Bank, by the end of 2025 [6.7 million people had loans from fintech companies, 2 million more than a year earlier][bcraInclusion], for small amounts: on average, about 10% of what is owed to a bank. And paying them back is getting harder: in February 2026, [26.2% of the money lent by fintech companies was overdue][bcraMora], 6.6 points more than six months before.
 
-Debt reaches children too. In an Argentine Red Cross survey, [12% of teenagers who had bet said they ended up in debt][cruzroja], that is, close to [one in eight][deudaOcho]. Blanca describes how [they borrow from friends and family, and sometimes from lenders who contact them on social media][blanca].
+Debt reaches children too. In an Argentine Red Cross survey, [12% of teenagers who had bet said they ended up in debt][cruzroja], that is, as analyst María Migliore noted on Infobae, close to [one in eight][deudaOcho]. Blanca also describes how [they borrow from friends and family, and sometimes from lenders who contact them on social media][blanca].
 
 Garrahan Hospital lists [other signs that a child or teenager may be suffering from gambling addiction][garrahan]: constantly asking for money without saying what for, being anxious or irritable, depression, withdrawing, sleeping badly, doing worse at school, and possibly suicidal thoughts. Psychiatrist Federico Pavlovsky connects that distress with debt: [“We are seeing kids with symptoms of anxiety, with depressive symptoms, with suicidal thoughts, often because they put their families in debt and are very worried and ashamed”][pavlovsky].
 
-In Argentina, suicide has been [the leading cause of death among 15 to 24 year olds][suicidio] since 2022, and in 2024 it also became so for those aged 25 to 34. It clearly has many causes, and although we cannot link those deaths directly to betting, the risk is documented all the same.
+Alongside this, Argentina is facing another scourge. Since 2022, suicide has been [the leading cause of death among 15 to 24 year olds][suicidio], and in 2024 it also became so for those aged 25 to 34. This clearly has many causes, and although we cannot link those deaths directly to betting, the risk is documented all the same.
 
-The World Health Organization warns that [gambling can increase mental illness and suicide][oms], and cites a Swedish study in which people with a gambling disorder were 15 times more likely to die this way than the general population. In fact, [youth suicides and debt][iglesia] were among the reasons why the Church pushed for the law.
+The World Health Organization warns that [gambling can increase mental illness and suicide][oms], and cites a Swedish study in which people with a gambling disorder were 15 times more likely to die this way than the general population.
 
 <Cards>
 <Help kicker="Gambling and substance use" number="141" title="Sedronar helpline">
@@ -73,7 +73,7 @@ If you or someone close needs help, in Argentina it is [free, anonymous and open
 
 ### When betting gets into the game
 
-The harm does not stop with the person betting. When money rides on what happens during a match, athletes are caught in the middle: some receive threats, others are suspected of playing against their own team.
+As if that were not enough, the harm does not stop with the person betting. When money rides on what happens during a match, athletes are caught in the middle and some even receive threats.
 
 In November 2026, 22-year-old Argentine tennis player Juan Manuel La Serna posted [the messages a bettor sent him][serna] during the Florianópolis Challenger. In mid-match he was asked to take it to a tie break; La Serna won without playing one, and then came the threats against him and his family.
 
@@ -81,7 +81,7 @@ In November 2026, 22-year-old Argentine tennis player Juan Manuel La Serna poste
 
 <Capture src="news/la-serna-mensajes.png" href="https://tn.com.ar/resizer/v2/en-una-de-las-capturas-el-usuario-le-escribio-vas-a-pagar-de-alguna-forma-el-dinero-que-nos-hiciste-perder-pero-la-intimidacion-fue-mucho-mas-alla-en-otro-mensaje-el-agresor-le-advirtio-los-proximos-seran-tu-familiamanulaserna-ig-C3NUHKID3BGALJOMLUAZQCQZZU.jpg?auth=083d28ec006bd7b5296938b9165c34ea7b52c37f6117cdd23375f2fca0091c28&width=1440" alt="Screenshot of the messages a bettor sent to La Serna" caption="Screenshots of the messages, shared by La Serna on Instagram. Via TN. He also shared others with explicit, extremely violent photos, which I chose not to show." />
 
-In football, suspicion sometimes falls on the squad itself.
+In football, the suspicion of playing against their own team sometimes falls on the squad itself. Athletes themselves are not removed from this problem.
 
 <Cards>
 <Card title="El Porvenir, 2022">
@@ -98,7 +98,7 @@ A [complaint by the Buenos Aires City Lottery][godoy] over alleged match-fixing 
 
 ### Gambling Addiction Prevention and Online Betting Regulation Law
 
-On 26 November 2026, the Senate unanimously passed into law the bill on gambling addiction prevention and online betting regulation. It made it at the wire: had it not been taken up before 30 November, [it would have lapsed][caducidad] and the process would have started over.
+On 26 November 2026, as a result of everything we have been discussing, the Senate unanimously passed into law the bill on gambling addiction prevention and online betting regulation. It made it at the wire. Had it not been taken up before 30 November, [it would have lapsed][caducidad] and the process would have started over.
 
 ### Two years of waiting
 
@@ -148,7 +148,7 @@ The Pope travels to [Buenos Aires, Córdoba and Luján][visita]. We found no sig
 
 <Event date="23 November 2026" title="“Do not let this bill die”" highlight>
 
-The bishops publish an open letter to the senators that [takes up that line of the Pope's][carta2026], roughly “life is a breath… but good endures”, to ask for a vote before the bill lapses.
+The bishops publish an open letter to the senators that [takes up that line of the Pope's][carta2026], roughly “life is a breath… but good endures”, to ask for a vote before the bill lapses. Among the reasons for the campaign were [youth suicides and debt][iglesia].
 
 </Event>
 
@@ -166,7 +166,7 @@ The joint committees, with [14 bills on the table][chequeado], [fail to agree on
 
 <Event date="26 November 2026" title="It's law: 72 votes to 0" highlight>
 
-The Senate [passes the lower-house text after the Church's strong appeal][sancion]. Senator Patricia Bullrich suggests calling it the “Leo XIV law”.
+The Senate [passes the lower-house text after the Church's strong appeal][sancion].
 
 </Event>
 
@@ -217,7 +217,7 @@ The Executive has to promulgate it and [issue its regulations within 120 days][c
 </Card>
 </Cards>
 
-In the top flight we went through, **{v.betTeams} of {v.teams} clubs** wear a betting company on their shirt. The law bans that sponsorship: how and when it disappears from the shirts is what to watch from now on.
+In the previous chapter we went through the shirts of the top flight, where **{v.betTeams} of {v.teams} clubs** wear a betting company on their shirt. Now the law bans that sponsorship: how and when those companies will disappear from the kits is what we will have to watch from here on.
 
 <!-- Sources. For the hover preview of a link, add its URL to ../previews.ts -->
 
