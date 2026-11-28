@@ -5,6 +5,7 @@
 	import Stat from '$lib/components/Stat.svelte';
 	import Stats from '$lib/components/Stats.svelte';
 	import Event from '../components/Event.svelte';
+	import Help from '../components/Help.svelte';
 	import Timeline from '../components/Timeline.svelte';
 
 	let { v } = $props();
@@ -47,9 +48,28 @@ chicos [conocen a alguien que apostó][unicef] de manera virtual
 </Stat>
 </Stats>
 
-No es solo plata. El Hospital Garrahan advierte que la adicción al juego en chicos y adolescentes puede traer [ansiedad, depresión, aislamiento, problemas de sueño y en la escuela, deudas y, en casos graves, ideas suicidas][garrahan].
+El problema no termina en la adolescencia. La psicóloga Débora Blanca, especialista en ludopatía, cuenta que [atiende pacientes de 18, 19 y 20 años que empezaron a apostar a los 15 o 16][blanca]. Una de las señales de la adicción es justamente la plata: falta, y cuando las pérdidas se acumulan llegan los préstamos y las deudas. Mientras tanto, el endeudamiento creció en todo el país. Según el Banco Central, a fines de 2025 había [6,7 millones de personas con créditos de empresas fintech, 2 millones más que un año antes][bcraInclusion], por montos chicos: en promedio, un 10 % de lo que se debe a un banco. Y cuesta cada vez más pagarlos: en febrero de 2026, [el 26,2 % del dinero prestado por las fintech estaba en mora][bcraMora], 6,6 puntos más que seis meses antes.
 
-> Si vos o alguien cercano necesita ayuda, la [Línea 141 de Sedronar][iprofesional] es gratuita, anónima y atiende todo el año.
+Las deudas también alcanzan a los chicos. En una encuesta de Cruz Roja Argentina, [el 12 % de los adolescentes que habían apostado dijo haber quedado endeudado][cruzroja], es decir, cerca de [uno de cada ocho][deudaOcho]. Blanca describe que [piden prestado a amigos y familiares, y a veces a prestamistas que los contactan por redes sociales][blanca].
+
+El Hospital Garrahan enumera [otras señales de que un chico o adolescente puede estar sufriendo adicción al juego][garrahan]: pide plata todo el tiempo sin explicar para qué, se muestra ansioso o irritable, tiene depresión, se aísla, duerme mal, rinde menos en la escuela y puede tener ideas suicidas. El psiquiatra Federico Pavlovsky conecta ese malestar con las deudas: [“Estamos viendo chicos que presentan síntomas de ansiedad, con síntomas depresivos, con ideas suicidas, muchas veces porque endeudan a la familia y están muy preocupados y avergonzados”][pavlovsky].
+
+En la Argentina, desde 2022 el suicidio es [la principal causa de muerte entre los 15 y los 24 años][suicidio], y en 2024 pasó a serlo también entre los 25 y los 34. Claramente tiene muchas causas, y si bien no podemos relacionar esas muertes directamente con las apuestas, el riesgo de todos modos está documentado.
+
+La Organización Mundial de la Salud advierte que [el juego puede aumentar las enfermedades mentales y el suicidio][oms], y cita un estudio sueco en el que las personas con trastorno por juego tenían 15 veces más probabilidades de morir de esa manera que la población general. De hecho, los [suicidios de jóvenes y el endeudamiento][iglesia] fueron parte de las razones por las que la Iglesia presionó para que saliera la ley.
+
+<Cards>
+<Help kicker="Juego y consumos" number="141" title="Línea de Sedronar">
+
+Si vos o alguien cercano necesita ayuda, es [gratuita, anónima y atiende todo el año][iprofesional].
+
+</Help>
+<Help kicker="Crisis o ideas de suicidio" number="135" title="Centro de Asistencia al Suicida">
+
+[Gratis desde CABA y el Gran Buenos Aires][suicidio]. Desde todo el país, <span class="whitespace-nowrap">**[(011) 5275-1135](tel:+541152751135)**</span>. También podés llamar al Hospital Bonaparte, <span class="whitespace-nowrap">**[0800-999-0091](tel:08009990091)**</span>, las 24 horas.
+
+</Help>
+</Cards>
 
 ### Las apuestas dentro de la cancha
 
@@ -76,7 +96,7 @@ Una [denuncia de la Lotería de la Ciudad de Buenos Aires][godoy] por presuntos 
 </Card>
 </Cards>
 
-### La ley
+### Ley de Prevención de Ludopatía y Regulación de Apuestas en Línea
 
 El 26 de noviembre de 2026, el Senado convirtió en ley, por unanimidad, el proyecto de prevención de la ludopatía y regulación de las apuestas online. Llegó sobre el límite: si no se trataba antes del 30 de noviembre, [perdía estado parlamentario][caducidad] y había que empezar de nuevo.
 
@@ -205,6 +225,15 @@ En la Primera División que recorrimos, **{v.betTeams} de {v.teams} clubes** lle
 [codere]: https://www.laizquierdadiario.com/Juan-Ordonez-de-ex-ejecutivo-de-una-empresa-de-juegos-online-a-la-Secretaria-de-Ninez
 [ordonezMinisterio]: https://www.lanacion.com.ar/politica/la-trastienda-del-desembarco-del-nuevo-secretario-de-ninez-y-adolescencia-con-pasado-en-las-nid18112024/
 [provincias]: https://www.canal26.com/general/2026/06/08/el-mosaico-roto-regular-el-juego-online-provincia-a-provincia-es-una-solucion-que-ya-nacio-vieja/
+[suicidio]: https://chequeado.com/el-explicador/el-suicidio-ya-es-la-principal-causa-de-muerte-entre-adolescentes-y-jovenes-adultos-en-argentina/
+[oms]: https://www.who.int/news-room/fact-sheets/detail/gambling
+[iglesia]: https://www.lanacion.com.ar/politica/por-que-presiona-la-iglesia-los-suicidios-y-el-fuerte-endeudamiento-explican-la-campana-de-los-nid26112026/
+[bcraInclusion]: https://www.bcra.gob.ar/archivos/Pdfs/publicacionesestadisticas/informes/informe-inclusion-financiera-2026-04.pdf
+[bcraMora]: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/informe-proveedores-no-financieros-credito-junio-2026.pdf
+[cruzroja]: https://www.infobae.com/salud/2025/12/02/apuestas-online-en-el-pais-el-60-de-los-adolescentes-esta-expuesto-segun-una-encuesta-de-cruz-roja-argentina/
+[pavlovsky]: https://www.infobae.com/salud/2024/07/05/apuestas-online-9-signos-de-ludopatia-en-los-jovenes-y-como-deben-actuar-los-padres/
+[deudaOcho]: https://www.infobae.com/politica/2026/11/03/uno-de-cada-ocho-adolescentes-que-aposto-tiene-deudas-la-preocupacion-por-el-avance-del-juego-online/
+[blanca]: https://www.cadena3.com/noticia/politica-y-economia/ludopatia-las-senales-que-pueden-revelar-que-un-adolescente-es-adicto-a-las-apuestas_616866
 [diputados]: https://www.infobae.com/politica/2024/11/27/camara-de-diputados-en-vivo-comenzo-la-sesion-por-las-modificaciones-a-la-ley-de-ludopatia-y-juego-online/
 [carta2025]: https://pastoralsocial.org.ar/2025/10/07/los-gobiernos-no-pueden-ser-complices-de-la-ludopatia-carta-del-episcopado-al-senado/
 [gobierno]: https://chequeado.com/el-explicador/ludopatia-el-gobierno-presento-un-proyecto-propio-y-reavivo-el-debate-por-las-apuestas-online-en-menores/

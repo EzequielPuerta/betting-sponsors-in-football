@@ -5,6 +5,65 @@ import type { LinkPreviewData } from '$lib/components/LinkPreview.svelte';
  * La clave es la URL tal como figura en el markdown.
  */
 export const PREVIEWS: Record<string, LinkPreviewData> = {
+	'https://www.cadena3.com/noticia/politica-y-economia/ludopatia-las-senales-que-pueden-revelar-que-un-adolescente-es-adicto-a-las-apuestas_616866':
+		{
+			site: 'Cadena 3',
+			title:
+				'Ludopatía: las señales que pueden revelar que un adolescente es adicto a las apuestas',
+			description:
+				'La psicóloga Débora Blanca detalló los cambios económicos, emocionales y de comportamiento que pueden advertir a los padres…'
+		},
+	'https://www.infobae.com/politica/2026/11/03/uno-de-cada-ocho-adolescentes-que-aposto-tiene-deudas-la-preocupacion-por-el-avance-del-juego-online/':
+		{
+			site: 'Infobae',
+			title:
+				'Uno de cada ocho adolescentes que apostó tiene deudas: la preocupación por el avance del juego online'
+		},
+	'https://www.bcra.gob.ar/archivos/Pdfs/publicacionesestadisticas/informes/informe-inclusion-financiera-2026-04.pdf':
+		{
+			site: 'Banco Central (PDF)',
+			title: 'Informe de Inclusión Financiera, abril de 2026'
+		},
+	'https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/informe-proveedores-no-financieros-credito-junio-2026.pdf':
+		{
+			site: 'Banco Central (PDF)',
+			title: 'Informe de Proveedores No Financieros de Crédito, junio de 2026'
+		},
+	'https://www.infobae.com/salud/2025/12/02/apuestas-online-en-el-pais-el-60-de-los-adolescentes-esta-expuesto-segun-una-encuesta-de-cruz-roja-argentina/':
+		{
+			site: 'Infobae',
+			title:
+				'Apuestas online en el país: el 60% de los adolescentes está expuesto, según una encuesta de Cruz Roja Argentina'
+		},
+	'https://www.infobae.com/salud/2024/07/05/apuestas-online-9-signos-de-ludopatia-en-los-jovenes-y-como-deben-actuar-los-padres/':
+		{
+			site: 'Infobae',
+			title: 'Apuestas online: 9 signos de ludopatía en los jóvenes y cómo deben actuar los padres',
+			description:
+				'Acceden a las plataformas a través de dispositivos móviles y hasta juegan en la escuela. Los expertos indican cómo detectar esta práctica y proteger a tiempo la salud mental de los chicos'
+		},
+	'https://chequeado.com/el-explicador/el-suicidio-ya-es-la-principal-causa-de-muerte-entre-adolescentes-y-jovenes-adultos-en-argentina/':
+		{
+			site: 'Chequeado',
+			title:
+				'El suicidio ya es la principal causa de muerte entre adolescentes y jóvenes adultos en Argentina',
+			description:
+				'Desde 2022 lidera las causas de muerte en personas de 15 a 24 años y, en 2024, volvió a ocupar el primer lugar entre quienes tienen entre 25 y 34 años…'
+		},
+	'https://www.who.int/news-room/fact-sheets/detail/gambling': {
+		site: 'Organización Mundial de la Salud',
+		title: 'Gambling',
+		description:
+			'Gambling can threaten health, leading to increased incidence of mental illness and suicide.'
+	},
+	'https://www.lanacion.com.ar/politica/por-que-presiona-la-iglesia-los-suicidios-y-el-fuerte-endeudamiento-explican-la-campana-de-los-nid26112026/':
+		{
+			site: 'La Nación',
+			title:
+				'¿Por qué presiona la Iglesia? Los suicidios y el fuerte endeudamiento explican la campaña de los obispos contra la ludopatía',
+			description:
+				'El Episcopado intensificó la presión en el Congreso para evitar que la ley del juego pierda estado parlamentario…'
+		},
 	'https://www.tiempoar.com.ar/informacion-general/secretario-ninez-apuestas-online/': {
 		site: 'Tiempo Argentino',
 		title:

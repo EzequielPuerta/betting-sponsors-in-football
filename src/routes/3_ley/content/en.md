@@ -5,6 +5,7 @@
 	import Stat from '$lib/components/Stat.svelte';
 	import Stats from '$lib/components/Stats.svelte';
 	import Event from '../components/Event.svelte';
+	import Help from '../components/Help.svelte';
 	import Timeline from '../components/Timeline.svelte';
 
 	let { v } = $props();
@@ -47,9 +48,28 @@ children [know someone who has bet][unicef] online
 </Stat>
 </Stats>
 
-It is not only money. Garrahan Hospital warns that gambling addiction in children and teenagers can bring [anxiety, depression, isolation, trouble sleeping and at school, debt and, in severe cases, suicidal thoughts][garrahan].
+The problem does not end with adolescence. Psychologist Débora Blanca, a gambling addiction specialist, says she [treats 18, 19 and 20 year old patients who started betting at 15 or 16][blanca]. One of the signs of addiction is precisely money: it goes missing, and as losses pile up, loans and debt follow. Meanwhile, debt has grown across the country. According to the Central Bank, by the end of 2025 [6.7 million people had loans from fintech companies, 2 million more than a year earlier][bcraInclusion], for small amounts: on average, about 10% of what is owed to a bank. And paying them back is getting harder: in February 2026, [26.2% of the money lent by fintech companies was overdue][bcraMora], 6.6 points more than six months before.
 
-> If you or someone close needs help in Argentina, [Sedronar's helpline 141][iprofesional] is free, anonymous and open all year.
+Debt reaches children too. In an Argentine Red Cross survey, [12% of teenagers who had bet said they ended up in debt][cruzroja], that is, close to [one in eight][deudaOcho]. Blanca describes how [they borrow from friends and family, and sometimes from lenders who contact them on social media][blanca].
+
+Garrahan Hospital lists [other signs that a child or teenager may be suffering from gambling addiction][garrahan]: constantly asking for money without saying what for, being anxious or irritable, depression, withdrawing, sleeping badly, doing worse at school, and possibly suicidal thoughts. Psychiatrist Federico Pavlovsky connects that distress with debt: [“We are seeing kids with symptoms of anxiety, with depressive symptoms, with suicidal thoughts, often because they put their families in debt and are very worried and ashamed”][pavlovsky].
+
+In Argentina, suicide has been [the leading cause of death among 15 to 24 year olds][suicidio] since 2022, and in 2024 it also became so for those aged 25 to 34. It clearly has many causes, and although we cannot link those deaths directly to betting, the risk is documented all the same.
+
+The World Health Organization warns that [gambling can increase mental illness and suicide][oms], and cites a Swedish study in which people with a gambling disorder were 15 times more likely to die this way than the general population. In fact, [youth suicides and debt][iglesia] were among the reasons why the Church pushed for the law.
+
+<Cards>
+<Help kicker="Gambling and substance use" number="141" title="Sedronar helpline">
+
+If you or someone close needs help, in Argentina it is [free, anonymous and open all year][iprofesional].
+
+</Help>
+<Help kicker="Crisis or suicidal thoughts" number="135" title="Suicide Assistance Centre">
+
+[Free from Buenos Aires city and suburbs][suicidio]. From anywhere in Argentina, <span class="whitespace-nowrap">**[(011) 5275-1135](tel:+541152751135)**</span>. You can also call the Bonaparte Hospital, <span class="whitespace-nowrap">**[0800-999-0091](tel:08009990091)**</span>, 24 hours a day.
+
+</Help>
+</Cards>
 
 ### When betting gets into the game
 
@@ -76,7 +96,7 @@ A [complaint by the Buenos Aires City Lottery][godoy] over alleged match-fixing 
 </Card>
 </Cards>
 
-### The law
+### Gambling Addiction Prevention and Online Betting Regulation Law
 
 On 26 November 2026, the Senate unanimously passed into law the bill on gambling addiction prevention and online betting regulation. It made it at the wire: had it not been taken up before 30 November, [it would have lapsed][caducidad] and the process would have started over.
 
@@ -205,6 +225,15 @@ In the top flight we went through, **{v.betTeams} of {v.teams} clubs** wear a be
 [codere]: https://www.laizquierdadiario.com/Juan-Ordonez-de-ex-ejecutivo-de-una-empresa-de-juegos-online-a-la-Secretaria-de-Ninez
 [ordonezMinisterio]: https://www.lanacion.com.ar/politica/la-trastienda-del-desembarco-del-nuevo-secretario-de-ninez-y-adolescencia-con-pasado-en-las-nid18112024/
 [provincias]: https://www.canal26.com/general/2026/06/08/el-mosaico-roto-regular-el-juego-online-provincia-a-provincia-es-una-solucion-que-ya-nacio-vieja/
+[suicidio]: https://chequeado.com/el-explicador/el-suicidio-ya-es-la-principal-causa-de-muerte-entre-adolescentes-y-jovenes-adultos-en-argentina/
+[oms]: https://www.who.int/news-room/fact-sheets/detail/gambling
+[iglesia]: https://www.lanacion.com.ar/politica/por-que-presiona-la-iglesia-los-suicidios-y-el-fuerte-endeudamiento-explican-la-campana-de-los-nid26112026/
+[bcraInclusion]: https://www.bcra.gob.ar/archivos/Pdfs/publicacionesestadisticas/informes/informe-inclusion-financiera-2026-04.pdf
+[bcraMora]: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/informe-proveedores-no-financieros-credito-junio-2026.pdf
+[cruzroja]: https://www.infobae.com/salud/2025/12/02/apuestas-online-en-el-pais-el-60-de-los-adolescentes-esta-expuesto-segun-una-encuesta-de-cruz-roja-argentina/
+[pavlovsky]: https://www.infobae.com/salud/2024/07/05/apuestas-online-9-signos-de-ludopatia-en-los-jovenes-y-como-deben-actuar-los-padres/
+[deudaOcho]: https://www.infobae.com/politica/2026/11/03/uno-de-cada-ocho-adolescentes-que-aposto-tiene-deudas-la-preocupacion-por-el-avance-del-juego-online/
+[blanca]: https://www.cadena3.com/noticia/politica-y-economia/ludopatia-las-senales-que-pueden-revelar-que-un-adolescente-es-adicto-a-las-apuestas_616866
 [diputados]: https://www.infobae.com/politica/2024/11/27/camara-de-diputados-en-vivo-comenzo-la-sesion-por-las-modificaciones-a-la-ley-de-ludopatia-y-juego-online/
 [carta2025]: https://pastoralsocial.org.ar/2025/10/07/los-gobiernos-no-pueden-ser-complices-de-la-ludopatia-carta-del-episcopado-al-senado/
 [gobierno]: https://chequeado.com/el-explicador/ludopatia-el-gobierno-presento-un-proyecto-propio-y-reavivo-el-debate-por-las-apuestas-online-en-menores/
