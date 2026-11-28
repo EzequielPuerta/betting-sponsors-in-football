@@ -175,12 +175,6 @@ La ley [prohíbe el patrocinio, incluida la ropa deportiva][ley]. Se parte de **
 
 <TextBlock>
 
-### ¿Funciona prohibir?
-
-En las camisetas, depende de cómo esté escrita la regla y de cómo se controle. Donde la prohibición alcanzó al patrocinio sin atajos, como en España y Países Bajos, las apuestas desaparecieron de las fotos. Donde quedó una puerta, las marcas la usaron: un apellido nuevo en Italia y Bélgica, la manga en Inglaterra.
-
-Eso no dice si se apuesta menos: solo qué se ve en la camiseta. En Argentina habrá que mirar tres cosas: si el frente se vacía, si aparecen las mangas y si las casas vuelven disfrazadas de medio o de app.
-
 ### Compará vos
 
 Los 20 países que miramos, en sus dos primeras divisiones.

@@ -175,12 +175,6 @@ The law [bans sponsorship, sportswear included][ley]. The starting point is **{v
 
 <TextBlock>
 
-### Does banning work?
-
-On shirts, it depends on how the rule is written and how it is enforced. Where the ban reached sponsorship with no shortcuts, as in Spain and the Netherlands, betting vanished from the photos. Where a door was left open, brands used it: a new surname in Italy and Belgium, the sleeve in England.
-
-That does not tell us whether people bet less: only what shows on the shirt. In Argentina there will be three things to watch: whether the front empties, whether sleeves fill up, and whether the firms come back dressed as media or apps.
-
 ### Compare for yourself
 
 All 20 countries we looked at, in their top two divisions.
