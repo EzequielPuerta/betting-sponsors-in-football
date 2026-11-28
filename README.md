@@ -1,26 +1,28 @@
 # betting-sponsors-in-football
 
-Data stories about betting-company sponsors on football shirts. The first piece, **La camiseta no se mancha** (working title), is an interactive scrollytelling article built with SvelteKit.
+**La camiseta no se mancha** is an interactive, bilingual (Spanish and English) scrollytelling article about online
+betting sponsors on football shirts, built with SvelteKit. It looks at almost 16,000 shirts from the top two
+divisions of 20 countries, from 2000 to 2026, and then at what is happening in Argentina.
 
-The project is not tied to one country or season: the first story uses the Argentine Liga Profesional, and more leagues, seasons and stories will be added over time.
+## The story
 
-## First story: Argentine Liga Profesional
-
-Readers pick six matches from the 240 played in the first phase of the tournament, then see how many featured betting sponsors on the shirts. The story then zooms out to the whole season:
-
-- A per-match **betting impact index**: 0 if neither team has a betting sponsor, 0.5 if one does, 1 if both do.
-- The index by round, and the season average.
-- The ten clubs with a betting sponsor, and the zone of the shirt where each one appears.
-- The industries behind every club's main sponsor.
-
-Shirt photos mostly show the front, so only the visible zones (chest, upper chest, collar, sleeve and lower part) are analysed.
+1. **A global phenomenon.** From the 2026 Copa Sudamericana final to 26 years of shirts: bans that already show on the
+   kits, the biggest brands (with a globe to explore them), industries over time and the most betting-heavy
+   competitions.
+2. **And how are things at home?** The Argentine Liga Profesional. Readers pick six of the 240 matches of a
+   tournament's first phase and see how many had betting companies on the shirts; then the whole season, the ten clubs
+   involved, their main sponsors by industry and every top-flight shirt year by year.
+3. **The law against gambling addiction.** What it does to young people (debt, mental health, help lines), what happens
+   to athletes, and the two years the bill took to pass.
+4. **What other countries did.** What happened on shirts where betting sponsorship was restricted, and a comparison
+   tool.
 
 ## Stack
 
 - [SvelteKit](https://svelte.dev/docs/kit) 2 and Svelte 5 (runes), TypeScript
-- Tailwind CSS 4 and daisyUI 5 (custom `journal-dark` / `journal-light` themes)
+- Tailwind CSS 4 and daisyUI 5 (custom themes in `src/app.css`)
 - [`@fundar/data-scrolly-telling`](https://www.npmjs.com/package/@fundar/data-scrolly-telling) and [`@fundar/data-chart-telling`](https://www.npmjs.com/package/@fundar/data-chart-telling) for the scrollytelling and the charts
-- Python 3 (standard library only) to build the static data
+- [mdsvex](https://mdsvex.com/): the running text is written in markdown
 
 ## Getting started
 
@@ -39,89 +41,108 @@ pnpm lint       # prettier + eslint
 pnpm format     # prettier --write
 ```
 
+The build still uses `adapter-auto`: pick the adapter that matches the hosting before deploying.
+
 ## Data
 
-The page loads static files from `static/data`, `static/crests` and `static/kits`. They are generated in the
-`football-kits` project, by `notebooks/outputs.ipynb` (code in `src/football_kits/outputs/`). The notebook writes
-to `outputs/` at the root of that project, with the same layout as `static/`; copy what changed by hand.
+### How it was put together
 
-| File                              | Content                                                                   |
-| --------------------------------- | ------------------------------------------------------------------------- |
-| `static/data/matches.json`        | Matches with round, date, kick-off time, venue, score and betting impact  |
-| `static/data/teams.json`          | Teams with crest, kit and detected sponsors (and which ones are betting)  |
-| `static/data/sponsors.csv`        | One row per team and sponsor: industry, shirt zone, main sponsor, betting |
-| `static/data/industries.json`     | Main sponsor of each club grouped by industry, ready for the wheel chart  |
-| `static/data/global.json`         | International overview of the first section                               |
-| `static/data/argentina_kits.json` | Top-flight shirts of every year, with the brands detected on each         |
-| `static/evolution/`               | Their thumbnails and photos                                               |
-| `static/examples/`                | Sample shirts of the first section                                        |
+- **Shirts:** [Football Kit Archive](https://www.footballkitarchive.com), one per club, league and season, favoring the
+  home kit.
+- **Who played each season:** [Transfermarkt](https://www.transfermarkt.com), used to drop shirts of clubs that had not
+  taken part. Some seasons have no list there, and some competitions are incomplete.
+- **Sponsors:** logos are located and their text is read automatically (OWLv2 and EasyOCR), then reviewed by hand and
+  with generative AI. Brands are grouped into industries. Expect some errors.
+- **Matches** (Argentina): the public Opta feed behind the fixture widget of
+  [ligaprofesional.ar](https://www.ligaprofesional.ar/).
+- **World map:** [world-atlas](https://github.com/topojson/world-atlas) (Natural Earth, public domain).
 
-Link previews (the card shown when hovering a source) are kept by hand in `src/routes/1_intro/previews.ts`.
+Only the front of the shirt is analyzed (chest, upper chest, collar, sleeve and lower part), so sponsors on the back or
+on other garments do not show up, and sleeves are undercounted. In the Argentine matches each team always wears its
+2026 home shirt, which is an approximation.
 
-Sources:
+### Files
 
-- **Matches, results, kick-off times and venues:** the public Opta feed that powers the fixture widget on [ligaprofesional.ar](https://www.ligaprofesional.ar/).
-- **Kits and sponsors:** the `football-kits` project, which detects logos on kit images (OCR plus a logo detector), reviewed by hand. `DATA_DIR` must point to its processed CSVs and images.
+The data is generated by a separate pipeline (`football-kits`, not part of this repository), which writes an `outputs/`
+folder with the same layout as `static/`. What changed is copied by hand.
 
-Kits are matched per team using the 2026 home shirt, so each team's sponsors are the same in all its matches. This is an approximation: a team may play in a different shirt.
+| Path                              | Content                                                                    |
+| --------------------------------- | -------------------------------------------------------------------------- |
+| `static/data/global.json`         | International figures: totals, regulations, rankings, industries and bans  |
+| `static/data/bet_logos.json`      | Every shirt with a betting company, for the brand explorer                 |
+| `static/data/world.json`          | Country shapes for the globe                                               |
+| `static/data/matches.json`        | Matches with round, date, kick-off time, venue, score and betting presence |
+| `static/data/teams.json`          | Teams with crest, kit and detected sponsors                                |
+| `static/data/sponsors.csv`        | One row per team and sponsor: industry, shirt zone, main sponsor, betting  |
+| `static/data/industries.json`     | Main sponsor of each club, grouped by industry                             |
+| `static/data/argentina_kits.json` | Argentine top-flight shirts of every year, with the brands on each         |
+| `static/crests/`, `static/kits/`  | Argentine crests and shirts                                                |
+| `static/evolution/`               | Thumbnails and photos of the year-by-year shirts                           |
+| `static/examples/`                | Sample shirts of the first section                                         |
+| `static/logos/`, `static/bans/`   | Logo crops and shirts shown by the explorer and the fourth section         |
+
+`static/news/`, `static/video/` and `static/lang/` are put together by hand. The hero background is a collage of
+betting ads built with `scripts/build_hero_collage.py` (needs ffmpeg and the source videos, which are not in the repo).
 
 ## Project structure
 
 ```
 src/
   lib/
-    components/   shared components (hero, footer, scrolly wrappers, tooltips)
-    i18n/         active locale and shared texts
-    constants/    shared constants (colors, chart settings, impact levels)
-    registry/     static data files and how they are parsed
-    stores/       data loading, picks, device
-    types/        shared types
-    utils/        pure helpers (impact stats, formatting, point positions)
+    components/       shared components (hero, footer, section covers, link previews, scrolly wrappers)
+    i18n/             active locale and the texts that frame the page
+    constants/        colors, chart settings, impact levels
+    markdown/         how links are rendered inside the markdown
+    registry/         static data files, how they are parsed and what gets prefetched
+    stores/           data loading, preload, picks, device
+    types/            shared types
+    utils/            pure helpers
   routes/
-    1_intro/      first block: international overview
-    2_argentina/  second block: the Argentine league
-      content/    its text (es.md, en.md)
-      components/ everything that is not a chart: maradona/ pick/ result/ impact/ story/ (steps)
-      charts/     the charts and their states: pick/ impact/ evolution/
-    3_ley/        third block: timeline of the gambling addiction law
-scripts/          hero video
-static/           generated data, crests and kits
+    1_intro/          section 1: the international picture
+    2_argentina/      section 2: the Argentine league
+    3_ley/            section 3: the problem and the law
+    4_prohibiciones/  section 4: bans abroad
+scripts/              hero video
+static/               data, images and video
 ```
 
-Each block of the story has its own numbered folder. Inside, each section has its main component and a `components/` folder with the pieces only it uses. The `$lib` alias points to `src/lib`.
+Each section has its main component, a `content/` folder with its text, a `components/` folder and, when it needs one,
+a `charts/` folder. The `$lib` alias points to `src/lib`.
 
 ## Texts and languages
 
-The page is in Spanish and English. Each block of the story is a folder (`src/routes/1_intro/`,
-`src/routes/2_argentina/`) with one component that renders `content/es.md` or `content/en.md`, written like a blog
-post ([mdsvex](https://mdsvex.com/), configured in `vite.config.ts`). Only what frames the page (hero, section
-covers, footer, language selector) and values from the data are in `src/lib/i18n/`.
+Each section renders `content/es.md` or `content/en.md`, written like a blog post
+([mdsvex](https://mdsvex.com/), configured in `vite.config.ts`). Only what frames the page (hero, section covers,
+footer, error page, language selector) is in `src/lib/i18n/`.
 
 Each markdown file holds everything of its language:
 
-- The header between `---` has the labels of components and charts (YAML). Braces such as `{n}` are filled by the
-  component.
+- The header between `---`, when there is one, has the labels of components and charts (YAML). Braces such as `{n}` are
+  filled by the component.
 - Below goes the running text. A blank line separates paragraphs, `###` is a heading, `**bold**` is bold.
 - A chart, photo or scrolly is a component, imported in the `<script>` at the top: `<Regulations />`,
   `<Figure src="news/x.webp" alt="…" caption="…" />`. Leave a blank line around markdown written inside a component.
-- Figures from the data go as `{v.name}` (`content/values.ts` in the intro, `values.ts` in Argentina). Because of
-  this, a literal `{` or `<` in the text has to be written as `&lbrace;` or `&lt;`.
+- Figures from the data go as `{v.name}`. Because of this, a literal `{` or `<` in the text has to be written as
+  `&lbrace;` or `&lt;`.
+- Links go as `[text][name]`, with `[name]: https://…` at the bottom. For a hover preview, add the URL to the
+  section's `previews.ts`.
+- Some figures are written by hand (in the hero and in the running text): check them after regenerating the data.
 - Nothing checks that both languages say the same: when editing one, edit the other.
 
-**Intro:** the container gets the classes `story column` (`src/app.css`). Links go as `[text][name]` with
-`[name]: https://…` at the bottom; for a hover preview, add the URL to `1_intro/previews.ts`. `<Cards>` holds
-`<Card title="…">` blocks.
+**Scrolly scenes:** `<Pick>` and `<Impact>` (section 2) and `<BanStory>` (section 4) hold `<Step view="…">` blocks, one
+per step of the text. `view` is the state of the chart, `refresh` goes on the first step and `height` makes a step last
+longer. `<Mark color="one">` highlights with the chart's color (`label` shows the dot alone) and `<Note>` is small
+print. `{#if}` / `{:else}` / `{/if}` must be on their own lines, never inside a paragraph.
 
-**Law:** `<Timeline>` holds one `<Event date="…" title="…">` per fact, in order (`highlight` for the decisive
-ones). Sources and previews work as in the intro, with `3_ley/previews.ts`.
+**Other blocks:** `<Cards>` holds `<Card title="…">` blocks (or `<Help>` for help lines), and `<Timeline>` holds one
+`<Event date="…" title="…">` per fact, in order (`highlight` for the decisive ones).
 
-**Argentina:** `<Pick>` and `<Impact>` are the scrollytelling scenes, and each `<Step view="…">` inside is one step
-of its text (`view` is the state of the chart; `refresh` on the first step; `height` to make it last longer).
-`<Mark color="one">` highlights with the chart's color and `<Note>` is small print. `{#if}` / `{:else}` /
-`{/if}` must be on their own lines, never inside a paragraph.
-
-## Notes
+## License
 
 - The code is released under the [MIT License](LICENSE).
-- The original texts and charts of the article are released under [Creative Commons Attribution-ShareAlike 4.0](LICENSE-CONTENT) (CC BY-SA 4.0), a copyleft license: reuse them with attribution and share what you derive under the same terms.
-- Neither license covers third-party material. Match data, crests, kit images, photos, videos, screenshots and trademarks belong to their respective owners (leagues, clubs, brands, media and the Football Kit Archive) and are not relicensed here.
+- The original texts and charts of the article are released under
+  [Creative Commons Attribution-ShareAlike 4.0](LICENSE-CONTENT) (CC BY-SA 4.0), a copyleft license: reuse them with
+  attribution and share what you derive under the same terms.
+- Neither license covers third-party material. Match data, crests, kit images, photos, videos (including the betting
+  ads), screenshots and trademarks belong to their respective owners (leagues, clubs, brands, media and Football Kit
+  Archive) and are not relicensed here.
