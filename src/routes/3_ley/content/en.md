@@ -84,7 +84,7 @@ On 26 November 2026, the Senate unanimously passed into law the bill on gambling
 
 <Timeline>
 
-<Event date="11 November 2024" title="A former Codere man heads the children's office">
+<Event date="11 November 2024" title="A former Codere man heads the children's office" highlight>
 
 With the bill under debate, the Government [puts Juan Bautista Ordoñez in charge of the Secretariat for Children, Adolescents and Family][ordonez]. He [had been Codere's country manager from 2018 to 2022][codere], the betting company that sponsored River at the time. The ministry [said he left the firm because online gambling made him “uncomfortable”][ordonezMinisterio].
 

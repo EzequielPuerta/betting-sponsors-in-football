@@ -84,7 +84,7 @@ El 26 de noviembre de 2026, el Senado convirtió en ley, por unanimidad, el proy
 
 <Timeline>
 
-<Event date="11 de noviembre de 2024" title="Un ex Codere, al frente de Niñez">
+<Event date="11 de noviembre de 2024" title="Un ex Codere, al frente de Niñez" highlight>
 
 En plena discusión del proyecto, el Gobierno [pone al frente de la Secretaría de Niñez, Adolescencia y Familia][ordonez] a Juan Bautista Ordoñez, que [entre 2018 y 2022 había sido _country manager_ de Codere][codere], la casa de apuestas que por entonces auspiciaba a River. En el ministerio [aseguraron que dejó la empresa por la “incomodidad” que le generaba el juego online][ordonezMinisterio].
 
