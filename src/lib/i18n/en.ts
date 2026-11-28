@@ -39,14 +39,11 @@ export const en = {
 	'kit.link': 'View on Football Kit Archive',
 	'kit.plainLink': 'View source',
 	'kit.alt': (p) => `${p.name} shirt`,
-	'footer.intro':
-		'International overview: Football Kit Archive shirts from the top two divisions of 20 countries, 2000-2026; sponsors detected with OCR and logo recognition.',
-	'footer.sources.title': 'Sources.',
-	'footer.sources.body':
-		'Matches, results, schedules and stadiums: AFA Liga Profesional de Fútbol (Opta data), first stage of the 2026 Torneo Clausura Mercado Libre. Shirts: Football Kit Archive, 2026 Liga Profesional season. Sponsors were detected on images of the home shirts using OCR and logo recognition, and were checked by hand.',
-	'footer.index.title': 'How the index is calculated.',
-	'footer.index.body':
-		'For each match: 0 if neither team has an online betting sponsor on its shirt (on the chest, the sleeve or any other area visible from the front), 0.5 if only one does and 1 if both do.',
-	'footer.note':
-		"Each team's 2026 home shirt was used for both matches of each pairing. This is an approximation: a team may play in a different shirt."
+	'footer.shirts': 'Shirts:',
+	'footer.participants': 'Participating teams in each season:',
+	'footer.license': 'Copyleft: original texts and charts licensed under',
+	'footer.licenseUrl': 'https://creativecommons.org/licenses/by-sa/4.0/deed.en',
+	'footer.thirdParty': 'Third-party photos, videos and trademarks belong to their owners.',
+	'footer.matches':
+		'Match data: AFA’s Liga Profesional de Fútbol (Opta). In every match, teams are shown with their home shirt.'
 } satisfies Record<keyof typeof es, Message>;

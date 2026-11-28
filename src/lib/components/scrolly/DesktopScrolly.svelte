@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Layer, Responsive, Scrolly, Slide } from '@fundar/data-scrolly-telling';
 	import type { TimelineEntry } from '@fundar/data-scrolly-telling';
-	import type { Component, Snippet } from 'svelte';
+	import type { ComponentProps, Snippet } from 'svelte';
 
 	let {
 		telling,
@@ -10,7 +10,7 @@
 		timeline = []
 	}: {
 		telling: Snippet;
-		content: Component<any>;
+		content: ComponentProps<typeof Responsive>['content'];
 		props?: Record<string, unknown>;
 		timeline?: TimelineEntry[];
 	} = $props();
@@ -22,11 +22,12 @@
 	</Layer>
 {/snippet}
 
+<!-- `as never`: en la libreria, el tipo de Slide no coincide con el que pide `layout` -->
 <Scrolly
 	{data}
 	{telling}
 	{timeline}
-	layout={Slide as any}
+	layout={Slide as never}
 	layoutProps={{
 		offsetTop: '0px',
 		offsetBottom: '0px',

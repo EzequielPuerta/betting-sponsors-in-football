@@ -39,14 +39,11 @@ export const es = {
 	'kit.link': 'Ver en Football Kit Archive',
 	'kit.plainLink': 'Ver en origen',
 	'kit.alt': (p) => `Camiseta de ${p.name}`,
-	'footer.intro':
-		'Panorama internacional: camisetas de Football Kit Archive de las dos primeras divisiones de 20 países, 2000-2026; sponsors detectados con OCR y reconocimiento de logos.',
-	'footer.sources.title': 'Fuentes.',
-	'footer.sources.body':
-		'Partidos, resultados, horarios y estadios: Liga Profesional de Fútbol de AFA (datos de Opta), primera fase del Torneo Clausura Mercado Libre 2026. Camisetas: Football Kit Archive, temporada 2026 de la Liga Profesional. Los sponsors se detectaron sobre las imágenes de las camisetas locales con OCR y reconocimiento de logos, y se revisaron a mano.',
-	'footer.index.title': 'Cómo se calcula el índice.',
-	'footer.index.body':
-		'Para cada partido: 0 si ninguno de los dos equipos tiene un sponsor de casa de apuestas online en su camiseta (en el pecho, la manga o cualquier otra zona visible de frente), 0,5 si solo uno lo tiene y 1 si los dos lo tienen.',
-	'footer.note':
-		'Se usó la camiseta local de la temporada 2026 de cada equipo para los dos partidos de cada cruce. Es una aproximación: un equipo puede jugar con otra camiseta.'
+	'footer.shirts': 'Camisetas:',
+	'footer.participants': 'Equipos participantes de cada temporada:',
+	'footer.license': 'Copyleft: textos y gráficos propios bajo licencia',
+	'footer.licenseUrl': 'https://creativecommons.org/licenses/by-sa/4.0/deed.es',
+	'footer.thirdParty': 'Las fotos, videos y marcas de terceros pertenecen a sus titulares.',
+	'footer.matches':
+		'Datos de los partidos: Liga Profesional de Fútbol de AFA (Opta). En cada partido, los equipos se muestran con su camiseta local.'
 } satisfies Record<string, Message>;

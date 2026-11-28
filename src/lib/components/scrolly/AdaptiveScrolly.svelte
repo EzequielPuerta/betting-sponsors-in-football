@@ -2,8 +2,8 @@
 	import { isSmallDevice } from '$lib/stores/device';
 	import MobileScrolly from './MobileScrolly.svelte';
 	import DesktopScrolly from './DesktopScrolly.svelte';
-	import type { TimelineEntry } from '@fundar/data-scrolly-telling';
-	import type { Component, Snippet } from 'svelte';
+	import type { Responsive, TimelineEntry } from '@fundar/data-scrolly-telling';
+	import type { ComponentProps, Snippet } from 'svelte';
 
 	let {
 		telling,
@@ -12,7 +12,7 @@
 		timeline = []
 	}: {
 		telling: Snippet;
-		content: Component<any>;
+		content: ComponentProps<typeof Responsive>['content'];
 		props?: Record<string, unknown>;
 		timeline?: TimelineEntry[];
 	} = $props();

@@ -77,7 +77,7 @@
 							dotStrokeWidth: 2.5,
 							dotStrokeOpacity: (d: MatchPoint) => (highlightPicked && d.pick === 'picked' ? 1 : 0),
 							cursor: interactive ? 'pointer' : undefined
-						} as any,
+						} as Extract<AxisBasedMarkersConfig, { type: 'dot' }>['styles'],
 						onclick: interactive ? (_event: Event, row: MatchPoint) => onpick?.(row) : undefined
 					} as AxisBasedMarkersConfig
 				]

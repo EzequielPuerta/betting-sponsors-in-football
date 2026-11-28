@@ -2,20 +2,19 @@
 	import { Step } from '@fundar/data-scrolly-telling';
 	import { threshold } from '$lib/stores/threshold';
 	import { isSmallDevice } from '$lib/stores/device';
-	import type { Snippet } from 'svelte';
+	import type { ComponentProps, Snippet } from 'svelte';
 
 	type ShowData = boolean | 'force-refresh';
+	type StepProps = ComponentProps<typeof Step>;
 
 	let {
 		showData = false,
 		transition,
 		children,
 		...stepProps
-	}: {
+	}: Omit<StepProps, 'threshold' | 'showData' | 'layout' | 'container' | 'children'> & {
 		showData?: ShowData;
-		transition?: any;
 		children: Snippet;
-		[key: string]: any;
 	} = $props();
 
 	const hasData = $derived(showData === true || showData === 'force-refresh');

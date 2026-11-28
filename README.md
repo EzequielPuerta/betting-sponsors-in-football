@@ -123,4 +123,5 @@ of its text (`view` is the state of the chart; `refresh` on the first step; `hei
 ## Notes
 
 - The code is released under the [MIT License](LICENSE).
-- The MIT License covers the code only. Match data, crests and kit images belong to their respective owners (leagues, clubs, brands and the Football Kit Archive) and are not relicensed here.
+- The original texts and charts of the article are released under [Creative Commons Attribution-ShareAlike 4.0](LICENSE-CONTENT) (CC BY-SA 4.0), a copyleft license: reuse them with attribution and share what you derive under the same terms.
+- Neither license covers third-party material. Match data, crests, kit images, photos, videos, screenshots and trademarks belong to their respective owners (leagues, clubs, brands, media and the Football Kit Archive) and are not relicensed here.
