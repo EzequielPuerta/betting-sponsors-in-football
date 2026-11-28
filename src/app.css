@@ -228,7 +228,13 @@
 	}
 }
 
-/* Mientras el segundo scrolly esta en pantalla, la pagina "engancha" en su comienzo */
-html.snap-proximity {
-	scroll-snap-type: y proximity;
+/*
+ * Mientras el segundo scrolly esta en pantalla, la pagina "engancha" en su comienzo. En WebKit (Safari,
+ * Epiphany) no: ahi `proximity` salta al proximo punto aunque este a miles de pixeles. Solo WebKit reconoce
+ * `-webkit-hyphens`.
+ */
+@supports not (-webkit-hyphens: none) {
+	html.snap-proximity {
+		scroll-snap-type: y proximity;
+	}
 }

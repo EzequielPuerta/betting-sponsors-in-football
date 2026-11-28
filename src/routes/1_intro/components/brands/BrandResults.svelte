@@ -68,51 +68,60 @@
 </script>
 
 <div class="flex h-full flex-col border border-base-300 bg-base-100/92 shadow-xl backdrop-blur-sm">
-	<div class="flex items-start gap-3 border-b border-base-300 px-3 py-2">
-		<dl class="flex flex-1 flex-wrap gap-x-8 gap-y-1">
+	<div class="flex items-start gap-1 border-b border-base-300 px-3 py-2 md:gap-3">
+		<!-- en celular van todos en una fila, para dejarle alto al listado -->
+		<dl
+			class="flex flex-1 justify-between gap-x-2 md:flex-wrap md:justify-start md:gap-x-8 md:gap-y-1"
+		>
 			{#each stats as stat (stat.label)}
 				<div class="flex flex-col-reverse justify-end">
-					<dd class="text-lg leading-tight font-bold tabular-nums">{stat.value}</dd>
-					<dt class="text-xs text-base-content/60">{stat.label}</dt>
+					<dd class="text-base leading-tight font-bold tabular-nums md:text-lg">{stat.value}</dd>
+					<dt class="text-[10px] text-base-content/60 md:text-xs">{stat.label}</dt>
 				</div>
 			{/each}
 			<div class="flex flex-col-reverse justify-end">
-				<dd class="flex flex-wrap items-center gap-x-2 text-lg leading-tight font-bold">
-					{countries
-						.slice(0, SHOWN)
-						.map((c) => c.name)
-						.join(', ')}
-					{#if countries.length > SHOWN}
-						<!-- la lista completa aparece al pasar el mouse o al enfocarlo -->
-						<span class="group relative">
-							<button
-								type="button"
-								class="badge cursor-pointer badge-ghost badge-sm font-bold"
-								aria-describedby="{id}-countries"
-							>
-								+{countries.length - SHOWN}
-							</button>
-							<span
-								id="{id}-countries"
-								role="tooltip"
-								class="invisible absolute top-full left-1/2 z-40 mt-1 flex w-max -translate-x-1/2 flex-col gap-0.5 border border-base-300 bg-base-200 px-3 py-2 text-xs font-normal shadow-lg group-focus-within:visible group-hover:visible"
-							>
-								{#each countries as country (country.name)}
-									<span class="flex justify-between gap-4">
-										{country.name}
-										<span class="text-base-content/60 tabular-nums">{$fmt.number(country.n)}</span>
-									</span>
-								{/each}
-							</span>
+				<dd
+					class="flex flex-wrap items-center gap-x-2 text-base leading-tight font-bold md:text-lg"
+				>
+					<!-- en escritorio se nombran los primeros; en celular va solo la cantidad -->
+					<span class="hidden md:inline">
+						{countries
+							.slice(0, SHOWN)
+							.map((c) => c.name)
+							.join(', ')}
+					</span>
+					<!-- la lista completa aparece al tocarlo, pasar el mouse o enfocarlo -->
+					<span class="group relative {countries.length > SHOWN ? '' : 'md:hidden'}">
+						<!-- Safari solo enfoca un boton al tocarlo si tiene `tabindex` -->
+						<button
+							type="button"
+							tabindex="0"
+							class="cursor-pointer font-bold tabular-nums underline decoration-dotted underline-offset-4 md:badge md:badge-ghost md:badge-sm md:no-underline"
+							aria-describedby="{id}-countries"
+						>
+							<span class="md:hidden">{$fmt.number(countries.length)}</span>
+							<span class="hidden md:inline">+{countries.length - SHOWN}</span>
+						</button>
+						<span
+							id="{id}-countries"
+							role="tooltip"
+							class="invisible absolute top-full right-0 z-40 flex max-h-60 w-max flex-col gap-0.5 overflow-y-auto overscroll-contain border border-base-300 bg-base-200 px-3 py-2 text-xs font-normal shadow-lg group-focus-within:visible group-hover:visible md:right-auto md:left-1/2 md:-translate-x-1/2"
+						>
+							{#each countries as country (country.name)}
+								<span class="flex justify-between gap-4">
+									{country.name}
+									<span class="text-base-content/60 tabular-nums">{$fmt.number(country.n)}</span>
+								</span>
+							{/each}
 						</span>
-					{/if}
+					</span>
 				</dd>
-				<dt class="text-xs text-base-content/60">{text('explorer.countries')}</dt>
+				<dt class="text-[10px] text-base-content/60 md:text-xs">{text('explorer.countries')}</dt>
 			</div>
 		</dl>
 		<button
 			type="button"
-			class="btn btn-square btn-ghost btn-sm"
+			class="btn btn-square btn-ghost btn-xs md:btn-sm"
 			aria-label={text('explorer.close')}
 			onclick={onclose}>×</button
 		>
@@ -130,7 +139,7 @@
 						<img
 							src="{base}/logos/{logo}.webp"
 							alt={brand}
-							class="h-14 w-full object-contain"
+							class="h-10 w-full object-contain md:h-14"
 							loading="lazy"
 						/>
 						<span class="text-xs leading-tight font-semibold">{team}</span>

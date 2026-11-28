@@ -260,7 +260,7 @@
 			</div>
 		{:else if open && logos}
 			<div
-				class="mx-auto min-h-0 w-full flex-1 {wide ? '' : 'mt-[22dvh]'}"
+				class="mx-auto min-h-0 w-full flex-1 {wide ? '' : 'mt-[8dvh]'}"
 				style:max-width="{panel}px"
 			>
 				<BrandResults {logos} {found} onclose={clear} />
