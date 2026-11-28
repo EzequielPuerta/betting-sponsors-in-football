@@ -4,6 +4,8 @@
 betting sponsors on football shirts, built with SvelteKit. It looks at almost 16,000 shirts from the top two
 divisions of 20 countries, from 2000 to 2026, and then at what is happening in Argentina.
 
+**[How this story was made](docs/how-it-was-made.md):** the data pipeline, the review dashboard (with screenshots) and its limits.
+
 ## The story
 
 1. **A global phenomenon.** From the 2026 Copa Sudamericana final to 26 years of shirts: bans that already show on the
@@ -119,6 +121,7 @@ src/
     3_ley/            section 3: the problem and the law
     4_prohibiciones/  section 4: bans abroad
 deploy/               web server configuration of the container
+docs/                 how the data and the tools were built
 scripts/              hero video
 static/               data, images and video
 ```
