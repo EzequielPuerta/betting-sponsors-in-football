@@ -6,9 +6,9 @@
 	import { isMobile } from '$lib/stores/device';
 	import { chartConfiguration } from '$lib/utils/chartTheme';
 	import favicon from '$lib/assets/favicon.svg';
+	import CookieBanner from '$lib/components/CookieBanner.svelte';
 	import Footer from '$lib/components/Footer.svelte';
 	import { OG_IMAGE, SITE_URL, X_HANDLE } from '$lib/constants/site';
-	import { startAnalytics } from '$lib/utils/analytics';
 	import LanguageToggle from '$lib/components/language/LanguageToggle.svelte';
 	import { initLocale, locale, t } from '$lib/i18n';
 
@@ -21,7 +21,6 @@
 
 	// El idioma se decide ya hidratada la pagina (en el servidor no hay navegador del que leerlo)
 	onMount(initLocale);
-	onMount(startAnalytics);
 
 	$effect(() => {
 		document.documentElement.lang = $locale;
@@ -53,6 +52,7 @@
 </svelte:head>
 
 <LanguageToggle />
+<CookieBanner />
 
 <div class="bg-base-100">
 	{@render children()}

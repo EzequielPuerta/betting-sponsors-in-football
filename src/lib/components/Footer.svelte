@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { t } from '$lib/i18n';
+	import { askingConsent } from '$lib/stores/consent';
 	import { GA_ID } from '$lib/utils/analytics';
 
 	// las mismas direcciones que en la seccion 1: asi comparten la vista previa
@@ -59,7 +60,12 @@
 			</p>
 			<p>{$t('footer.matches')}</p>
 			{#if GA_ID}
-				<p>{$t('footer.analytics')}</p>
+				<p>
+					{$t('footer.analytics')}
+					<button type="button" class="link cursor-pointer" onclick={() => askingConsent.set(true)}>
+						{$t('footer.cookies')}
+					</button>.
+				</p>
 			{/if}
 			<p class="mt-3">
 				<!-- el simbolo copyleft es el de copyright dado vuelta -->

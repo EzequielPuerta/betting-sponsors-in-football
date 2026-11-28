@@ -44,7 +44,14 @@ export const es = {
 	'kit.alt': (p) => `Camiseta de ${p.name}`,
 	'footer.shirts': 'Camisetas:',
 	'footer.participants': 'Equipos participantes de cada temporada:',
-	'footer.analytics': 'Este sitio usa Google Analytics para contar las visitas.',
+	'cookies.label': 'Cookies',
+	'cookies.text':
+		'Si aceptás, usamos cookies de Google Analytics para contar las visitas. La nota se lee igual si no.',
+	'cookies.reject': 'Rechazar',
+	'cookies.accept': 'Aceptar',
+	'footer.analytics':
+		'Este sitio usa Google Analytics para contar las visitas, solo si lo aceptás.',
+	'footer.cookies': 'Cambiar mi elección',
 	'footer.license': 'Copyleft: textos y gráficos propios bajo licencia',
 	'footer.licenseUrl': 'https://creativecommons.org/licenses/by-sa/4.0/deed.es',
 	'footer.thirdParty': 'Las fotos, videos y marcas de terceros pertenecen a sus titulares.',
