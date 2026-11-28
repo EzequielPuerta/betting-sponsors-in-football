@@ -45,8 +45,7 @@ export const en = {
 	'footer.shirts': 'Shirts:',
 	'footer.participants': 'Participating teams in each season:',
 	'cookies.label': 'Cookies',
-	'cookies.text':
-		'If you accept, we use Google Analytics cookies to count visits. The story reads the same if you don’t.',
+	'cookies.text': 'We use Google Analytics cookies only to count visits.',
 	'cookies.reject': 'Reject',
 	'cookies.accept': 'Accept',
 	'footer.analytics': 'This site uses Google Analytics to count visits, only if you accept.',
