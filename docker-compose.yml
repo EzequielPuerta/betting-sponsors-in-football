@@ -1,0 +1,11 @@
+services:
+  camiseta:
+    build: .
+    restart: unless-stopped
+    # sin puertos publicados: lo alcanza el proxy por la red compartida
+    networks:
+      - web
+
+networks:
+  web:
+    external: true

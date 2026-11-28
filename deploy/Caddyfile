@@ -1,0 +1,17 @@
+# Sirve los archivos dentro del contenedor, sin certificado: de eso se encarga el proxy de adelante
+:80 {
+	root * /srv
+	encode zstd gzip
+
+	# los archivos de _app/immutable llevan el contenido en el nombre: nunca cambian
+	@immutable path /_app/immutable/*
+	header @immutable Cache-Control "public, max-age=31536000, immutable"
+
+	file_server
+
+	# lo que no existe muestra la pagina de error de la nota, con codigo 404
+	handle_errors {
+		rewrite * /404.html
+		file_server
+	}
+}

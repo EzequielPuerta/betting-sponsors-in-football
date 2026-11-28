@@ -41,7 +41,16 @@ pnpm lint       # prettier + eslint
 pnpm format     # prettier --write
 ```
 
-The build still uses `adapter-auto`: pick the adapter that matches the hosting before deploying.
+## Deploy
+
+The site is fully static (`@sveltejs/adapter-static`, output in `build/`). `Dockerfile` builds it and serves it with
+Caddy on port 80 of the container, without publishing ports: `docker-compose.yml` joins it to an external network
+called `web`, where a reverse proxy in front of it handles the domain and HTTPS and forwards to `camiseta:80`.
+
+```sh
+docker network create web   # once per server
+docker compose up -d --build
+```
 
 ## Data
 
@@ -102,6 +111,7 @@ src/
     2_argentina/      section 2: the Argentine league
     3_ley/            section 3: the problem and the law
     4_prohibiciones/  section 4: bans abroad
+deploy/               web server configuration of the container
 scripts/              hero video
 static/               data, images and video
 ```
