@@ -13,6 +13,9 @@ export const es = {
 	'section.label': (p) => `Sección ${p.n}`,
 	'progress.label': 'Avance de la lectura',
 	'meta.title': 'La camiseta no se mancha',
+	'meta.description':
+		'Un tercio de los clubes de Primera lleva una casa de apuestas en la camiseta y uno de cada cuatro adolescentes ya apostó.',
+	'meta.imageAlt': 'Camisetas de clubes argentinos con casas de apuestas',
 	loading: 'Revisando el VAR',
 	'error.notFound.title': 'Pelota afuera',
 	'error.notFound.body': 'La página que buscás no existe o cambió de dirección.',
@@ -41,6 +44,7 @@ export const es = {
 	'kit.alt': (p) => `Camiseta de ${p.name}`,
 	'footer.shirts': 'Camisetas:',
 	'footer.participants': 'Equipos participantes de cada temporada:',
+	'footer.analytics': 'Este sitio usa Google Analytics para contar las visitas.',
 	'footer.license': 'Copyleft: textos y gráficos propios bajo licencia',
 	'footer.licenseUrl': 'https://creativecommons.org/licenses/by-sa/4.0/deed.es',
 	'footer.thirdParty': 'Las fotos, videos y marcas de terceros pertenecen a sus titulares.',

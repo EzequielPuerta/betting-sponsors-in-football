@@ -7,6 +7,8 @@
 	import { chartConfiguration } from '$lib/utils/chartTheme';
 	import favicon from '$lib/assets/favicon.svg';
 	import Footer from '$lib/components/Footer.svelte';
+	import { OG_IMAGE, SITE_URL, X_HANDLE } from '$lib/constants/site';
+	import { startAnalytics } from '$lib/utils/analytics';
 	import LanguageToggle from '$lib/components/language/LanguageToggle.svelte';
 	import { initLocale, locale, t } from '$lib/i18n';
 
@@ -19,6 +21,7 @@
 
 	// El idioma se decide ya hidratada la pagina (en el servidor no hay navegador del que leerlo)
 	onMount(initLocale);
+	onMount(startAnalytics);
 
 	$effect(() => {
 		document.documentElement.lang = $locale;
@@ -30,6 +33,23 @@
 <svelte:head>
 	<title>{$t('meta.title')}</title>
 	<link rel="icon" href={favicon} />
+	<!-- la tarjeta que se ve al compartir el link: quedan escritas en el HTML al compilar, en castellano -->
+	{#if !page.error}
+		<meta name="description" content={$t('meta.description')} />
+		<link rel="canonical" href="{SITE_URL}/" />
+		<meta property="og:type" content="article" />
+		<meta property="og:site_name" content={$t('meta.title')} />
+		<meta property="og:title" content={$t('meta.title')} />
+		<meta property="og:description" content={$t('meta.description')} />
+		<meta property="og:url" content="{SITE_URL}/" />
+		<meta property="og:locale" content="es_AR" />
+		<meta property="og:image" content="{SITE_URL}/{OG_IMAGE.path}" />
+		<meta property="og:image:width" content={String(OG_IMAGE.width)} />
+		<meta property="og:image:height" content={String(OG_IMAGE.height)} />
+		<meta property="og:image:alt" content={$t('meta.imageAlt')} />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:creator" content={X_HANDLE} />
+	{/if}
 </svelte:head>
 
 <LanguageToggle />

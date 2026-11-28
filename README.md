@@ -52,6 +52,12 @@ docker network create web   # once per server
 docker compose up -d --build
 ```
 
+**Analytics:** copy `.env.example` to `.env` and set `PUBLIC_GA_ID` to a Google Analytics 4 measurement ID. It is read
+at build time (rebuild after changing it); empty, or in development, nothing is loaded.
+
+**Social card:** the Open Graph tags are in `src/routes/+layout.svelte`, the public address in
+`src/lib/constants/site.ts` and the image in `static/og.jpg`.
+
 ## Data
 
 ### How it was put together

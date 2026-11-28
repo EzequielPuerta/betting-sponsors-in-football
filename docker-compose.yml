@@ -1,6 +1,9 @@
 services:
   camiseta:
-    build: .
+    build:
+      context: .
+      args:
+        PUBLIC_GA_ID: ${PUBLIC_GA_ID:-}
     restart: unless-stopped
     # sin puertos publicados: lo alcanza el proxy por la red compartida
     networks:

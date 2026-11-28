@@ -13,6 +13,9 @@ export const en = {
 	'section.label': (p) => `Section ${p.n}`,
 	'progress.label': 'Reading progress',
 	'meta.title': '"La camiseta no se mancha"',
+	'meta.description':
+		'A third of Argentina’s top-flight clubs wear a betting company on their shirt, and one in four teenagers has already placed a bet.',
+	'meta.imageAlt': 'Shirts of Argentine clubs sponsored by betting companies',
 	loading: 'Checking VAR',
 	'error.notFound.title': 'Out of play',
 	'error.notFound.body': 'The page you are looking for does not exist or has moved.',
@@ -41,6 +44,7 @@ export const en = {
 	'kit.alt': (p) => `${p.name} shirt`,
 	'footer.shirts': 'Shirts:',
 	'footer.participants': 'Participating teams in each season:',
+	'footer.analytics': 'This site uses Google Analytics to count visits.',
 	'footer.license': 'Copyleft: original texts and charts licensed under',
 	'footer.licenseUrl': 'https://creativecommons.org/licenses/by-sa/4.0/deed.en',
 	'footer.thirdParty': 'Third-party photos, videos and trademarks belong to their owners.',

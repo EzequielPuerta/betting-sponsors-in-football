@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { t } from '$lib/i18n';
+	import { GA_ID } from '$lib/utils/analytics';
 
 	// las mismas direcciones que en la seccion 1: asi comparten la vista previa
 	const FOOTBALL_KIT_ARCHIVE = 'https://www.footballkitarchive.com';
@@ -57,6 +58,9 @@
 				>.
 			</p>
 			<p>{$t('footer.matches')}</p>
+			{#if GA_ID}
+				<p>{$t('footer.analytics')}</p>
+			{/if}
 			<p class="mt-3">
 				<!-- el simbolo copyleft es el de copyright dado vuelta -->
 				<span class="inline-block -scale-x-100" aria-hidden="true">©</span>
