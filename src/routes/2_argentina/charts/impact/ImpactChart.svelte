@@ -8,11 +8,15 @@
 	let {
 		width,
 		height,
-		view
+		view,
+		highlight = null,
+		interactive = true
 	}: {
 		width: number;
 		height: number;
 		view: ImpactView;
+		highlight?: string | null;
+		interactive?: boolean;
 	} = $props();
 
 	const matches = $derived($dataStore.matches ?? []);
@@ -24,6 +28,8 @@
 	{width}
 	{height}
 	{view}
+	{highlight}
+	{interactive}
 	{points}
 	{barRows}
 	teams={$dataStore.teams ?? []}

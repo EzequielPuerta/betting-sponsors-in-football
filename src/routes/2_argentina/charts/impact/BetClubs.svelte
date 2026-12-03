@@ -8,40 +8,55 @@
 		width,
 		height,
 		teams,
-		sponsors
+		sponsors,
+		scope = 'chest'
 	}: {
 		width: number;
 		height: number;
 		teams: Team[];
 		sponsors: SponsorRow[];
+		/** `chest`: clubes con una casa de apuestas en el pecho; `other`: los que la llevan solo en otras zonas */
+		scope?: 'chest' | 'other';
 	} = $props();
 
 	/** Los clubes con casa de apuestas, con la marca y la zona de la camiseta donde aparece */
 	const clubs = $derived(
 		teams
-			.filter((team) => team.betBrands.length > 0)
+			.filter((team) => {
+				const onChest = sponsors.some(
+					(s) => s.teamId === team.id && s.isBet && s.region.split(',').includes('pecho')
+				);
+				return team.betBrands.length > 0 && onChest === (scope === 'chest');
+			})
 			.map((team) => ({
 				team,
 				brands: team.betBrands.map((b) => ({
 					name: b.name,
+					zoom: b.zoom ?? [],
 					regions: sponsors
 						.filter((s) => s.teamId === team.id && s.sponsor === b.name)
-						.map((s) => s.region)
+						.flatMap((s) => s.region.split(','))
 				}))
 			}))
 	);
 
 	const narrow = $derived(width < 560);
+	// los clubes con la marca fuera del pecho llevan un detalle ampliado de cada logo, que es chico
+	const zoomed = $derived(scope === 'other');
+	// en el celular esos pocos clubes van uno arriba del otro
+	const columns = $derived(narrow ? (zoomed ? 1 : 2) : Math.min(5, clubs.length));
 </script>
 
 <!-- en el celular las filas se reparten el alto disponible: entran los diez sin desplazar -->
 <div
-	class="grid {narrow ? 'gap-1.5 pt-11 pb-8' : 'content-center gap-3 overflow-auto'}"
+	class="grid {narrow
+		? (clubs.length > 4 ? 'gap-1.5' : 'content-start gap-1.5') + ' pt-11 pb-8'
+		: 'content-center gap-3 overflow-auto'}"
 	style:width="{width}px"
 	style:height="{height}px"
-	style:grid-template-columns="repeat({narrow ? 2 : 5}, minmax(0, 1fr))"
+	style:grid-template-columns="repeat({columns}, minmax(0, 1fr))"
 	style:grid-template-rows={narrow
-		? `repeat(${Math.ceil(clubs.length / 2)}, minmax(0, 1fr))`
+		? `repeat(${Math.ceil(clubs.length / columns)}, minmax(0, ${clubs.length > 4 ? '1fr' : zoomed ? '20rem' : '15rem'}))`
 		: undefined}
 >
 	{#each clubs as { team, brands } (team.id)}
@@ -57,6 +72,22 @@
 					class="object-contain {narrow ? 'absolute inset-0 size-full' : 'aspect-square w-full'}"
 				/>
 				<KitLink url={team.kitUrl} archive={team.kitArchive} />
+				{#if zoomed}
+					<!-- detalle de los logos, ampliados: en la foto se ven muy chicos -->
+					<div
+						class="pointer-events-none absolute inset-x-12 bottom-2 flex items-end justify-center gap-1.5"
+					>
+						{#each brands.flatMap((brand) => brand.zoom) as src (src)}
+							<img
+								src="{base}/{src}"
+								alt=""
+								class="max-h-24 min-w-0 border-2 border-primary bg-white object-contain shadow-lg {narrow
+									? 'max-h-16'
+									: ''}"
+							/>
+						{/each}
+					</div>
+				{/if}
 			</div>
 			<div class="flex max-w-full items-center {narrow ? 'gap-1' : 'gap-1.5'}">
 				<img
@@ -64,8 +95,9 @@
 					alt=""
 					class="object-contain {narrow ? 'size-3.5' : 'size-5'}"
 				/>
-				<span class="leading-tight font-semibold {narrow ? 'truncate text-[11px]' : 'text-xs'}"
-					>{team.name}</span
+				<span
+					class="line-clamp-2 leading-tight font-semibold {narrow ? 'text-[11px]' : 'text-xs'}"
+					title={team.name}>{team.name}</span
 				>
 			</div>
 			{#each brands as brand (brand.name)}

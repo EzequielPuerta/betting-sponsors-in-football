@@ -1,8 +1,12 @@
 <script lang="ts">
 	/** Camiseta basica. El cuerpo y las mangas se pintan por separado: en la Premier solo quedan las mangas */
-	let { body, sleeve }: { body: boolean; sleeve: boolean } = $props();
+	let {
+		body,
+		sleeve,
+		color = 'var(--color-primary)'
+	}: { body: boolean; sleeve: boolean; /** Color de lo pintado */ color?: string } = $props();
 
-	const ON = 'var(--color-primary)';
+	const ON = $derived(color);
 	const OFF = 'var(--color-base-300)';
 </script>
 

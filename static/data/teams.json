@@ -617,14 +617,6 @@
     "regions": [
      "pecho"
     ]
-   },
-   {
-    "name": "River Plate",
-    "category": null,
-    "isBet": false,
-    "regions": [
-     "pecho_superior"
-    ]
    }
   ],
   "betBrands": [
@@ -750,6 +742,18 @@
   "mainSponsor": "Holcim",
   "sponsors": [
    {
+    "name": "bplay",
+    "category": "Apuestas Online",
+    "isBet": true,
+    "regions": [
+     "pecho_superior"
+    ],
+    "zoom": [
+     "kits/zoom/talleres-de-cordoba-bplay-1.webp",
+     "kits/zoom/talleres-de-cordoba-bplay-2.webp"
+    ]
+   },
+   {
     "name": "Holcim",
     "category": "Construcción",
     "isBet": false,
@@ -758,7 +762,20 @@
     ]
    }
   ],
-  "betBrands": []
+  "betBrands": [
+   {
+    "name": "bplay",
+    "category": "Apuestas Online",
+    "isBet": true,
+    "regions": [
+     "pecho_superior"
+    ],
+    "zoom": [
+     "kits/zoom/talleres-de-cordoba-bplay-1.webp",
+     "kits/zoom/talleres-de-cordoba-bplay-2.webp"
+    ]
+   }
+  ]
  },
  {
   "id": "t2580",
@@ -798,6 +815,18 @@
   "mainSponsor": "OSPAT",
   "sponsors": [
    {
+    "name": "bplay",
+    "category": "Apuestas Online",
+    "isBet": true,
+    "regions": [
+     "pecho_superior"
+    ],
+    "zoom": [
+     "kits/zoom/union-santa-fe-bplay-1.webp",
+     "kits/zoom/union-santa-fe-bplay-2.webp"
+    ]
+   },
+   {
     "name": "OSPAT",
     "category": "Organismos y gremios",
     "isBet": false,
@@ -806,7 +835,20 @@
     ]
    }
   ],
-  "betBrands": []
+  "betBrands": [
+   {
+    "name": "bplay",
+    "category": "Apuestas Online",
+    "isBet": true,
+    "regions": [
+     "pecho_superior"
+    ],
+    "zoom": [
+     "kits/zoom/union-santa-fe-bplay-1.webp",
+     "kits/zoom/union-santa-fe-bplay-2.webp"
+    ]
+   }
+  ]
  },
  {
   "id": "t570",

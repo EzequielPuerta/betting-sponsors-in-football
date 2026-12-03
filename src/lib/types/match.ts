@@ -54,6 +54,8 @@ export type Sponsor = {
 	isBet: boolean;
 	/** Zonas de la camiseta donde se detecto: pecho, manga, etc. */
 	regions: string[];
+	/** Recortes ampliados de sus logos en la camiseta (solo las casas de apuestas), relativos a static/ */
+	zoom?: string[];
 };
 
 export type Team = {

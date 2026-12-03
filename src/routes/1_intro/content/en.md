@@ -19,8 +19,8 @@ analysis:
   bet: 'betting'
   maker: 'kit maker'
 without:
-  title: 'The {n} countries where we found none'
-  text: 'No online betting company appeared as a sponsor on the shirts we analyzed. This does not rule out that we missed one, or that they carry them on the back or on other garments.'
+  title: 'The {n} countries where I found none'
+  text: 'No online betting company appeared as a sponsor on the shirts I analyzed. This does not rule out that I missed one, or that they carry them on the back or on other garments.'
 stats:
   kits: 'shirts analyzed'
   teams: 'teams'
@@ -36,14 +36,14 @@ trend:
   title: 'The 6 most present industries, year by year'
   unit: '% of each season’s shirts with at least one sponsor from the industry'
   change: '{from} in {year} → {to} in {last}'
-  note: 'All countries combined. The year is the one in which the season starts (2019-20 counts as 2019). We left out the apparel industry because the vast majority of those brands appear on the garment as kit makers, not as sponsors.'
+  note: 'All countries combined. The year is the one in which the season starts (2019-20 counts as 2019). I left out the apparel industry because the vast majority of those brands appear on the garment as kit makers, not as sponsors.'
 scenarios:
   title: 'The dominance of betting companies: the top 10'
   unit: '% of shirts with at least one online betting company, by country, division and season. Complete competitions only: {total} with {min} shirts or more'
-  incomplete: "{n} competitions are left out because our information on them is incomplete: shirts are missing, or they are not on Transfermarkt, so we don't know who played."
+  incomplete: "{n} competitions are left out because my information on them is incomplete: shirts are missing, or they are not on Transfermarkt, so I don't know who played."
   division1: 'top flight'
   division2: 'second tier'
-  argentina: 'The highest figure for the industry in Argentina’s top flight was {pct}, with {bet} of {kits} shirts, reached in {season}. It ranks **{rank} out of {total}**, quite far from the top 10, and still very close to being the industry with the most sponsors in the competition. That year’s average across all countries is {average}.'
+  argentina: 'The highest figure for the industry in Argentina’s top flight was {pct}, with {bet} of {kits} shirts, reached in {season}. It ranks **{rank} out of {total}**, quite far from the top 10, and yet it is the industry present on the most shirts in the competition. That year’s average across all countries is {average}.'
 # How names coming from the data are shown (the key is the value as it is in the json)
 industry:
   'Finanzas': 'Finance'
@@ -58,6 +58,62 @@ region:
   'cuello': 'collar'
   'manga': 'sleeve'
   'parte_baja': 'lower part'
+check:
+  title: 'Example: the {division} division of {country} during the {season} season'
+  division1: 'first'
+  division2: 'second'
+  unit: 'Each downloaded shirt is compared with the teams that played that season, according to Transfermarkt.'
+  source: 'Football Kit Archive'
+  downloaded: '{n} shirts downloaded'
+  compared: 'Cross-check with Transfermarkt'
+  comparedText: 'Who played that season and whose shirt is on file.'
+  ok: '{n} validated: according to Transfermarkt, the team played that season.'
+  no: '{n} discarded: according to Transfermarkt, the team did not play that season.'
+  missing: '{n} missing: the team played according to Transfermarkt, but there is no shirt available in Football Kit Archive.'
+boxes:
+  title: 'The aspect ratio of the identified logos'
+  unit: 'Each dot is a rectangle that contains a logo, by its width and height in the photo (in pixels). Both axes are on a logarithmic scale. On the diagonal, the box is square.'
+  x: 'width (px)'
+  y: 'height (px)'
+  none: '{n} not identified'
+  all: '{n} identified (sponsor, maker or crest)'
+  sponsors: '{n} identified as sponsor'
+  buttonFirst: 'Any brand'
+  buttonLater: 'Sponsors only'
+  aria: 'Scatter plot of the width and height of every detected box. Almost all identified sponsors sit below the diagonal: they are boxes wider than tall.'
+boxesSecond:
+  title: 'Sponsors identified after rotating the shirts'
+  unit: 'Each dot is a box, by its width and height in the original photo (in pixels). Both axes are on a logarithmic scale. On the diagonal, the box is square.'
+  x: 'width (px)'
+  y: 'height (px)'
+  none: '{n} not identified'
+  sponsors: '{n} identified as sponsor in the first pass'
+  added: '{n} added by the second pass'
+  buttonFirst: 'First pass'
+  buttonLater: 'With the second'
+  firstGroup: 'First pass: {n} sponsors identified'
+  secondGroup: 'The {n} added by the second pass'
+  below: 'Below the diagonal (wider than tall)'
+  above: 'Above the diagonal (taller than wide)'
+  aria: 'Scatter plot of the width and height of every detected box. The ones added by the second pass, in blue, fall on both sides of the diagonal, many of them taller than wide.'
+anatomy:
+  title: 'How logos look on a shirt'
+  unit: 'Each rectangle is a box where it found a logo. Beside it, the crop, what the OCR read and what it decided about each one.'
+  noText: 'logo without text'
+  auto: 'automatic'
+  ignored: 'ignored'
+  none: 'not identified'
+  sponsor: 'sponsor'
+  fabricante: 'maker'
+  club: 'crest'
+  texto: 'by text'
+  posicion: 'by position'
+  hint: 'Hover over a box or a row (or tap it) to see how it was decided.'
+  why1: 'The OCR was very sure ({ocr}) it had read “{text}”. That is compared, letter by letter, with the names Football Kit Archive lists for the shirt (sponsor, maker and club): 5 of 6 letters match {match} ({score}) and, since that clears the 60% minimum, it is assigned automatically.'
+  why2: "With no text to read, the program uses the shirt convention: on the upper chest, the crest goes on the wearer's left. And the club is already known from the shirt's record: River Plate."
+  why3: "It has no text either: by convention, the maker goes on the wearer's right and is small (under 2% of the shirt), so it gets the one listed for the shirt, adidas."
+  why4: 'The OCR read “{text}” inside the crest. Since the whole crest had already been captured, this box repeats it and was ignored: the crest mattered, not the logo inside it.'
+  why5: 'A tiny logo on the lower part of the shirt: with no text and no known position, it could not be tied to any brand.'
 explorer:
   title: 'Explore the brands'
   unit: 'Every shirt with an online betting company, by country, division and brand.'
@@ -105,13 +161,17 @@ country:
 	import BrandExplorer from '../components/brands/BrandExplorer.svelte';
 	import Card from '$lib/components/Card.svelte';
 	import Cards from '$lib/components/Cards.svelte';
+	import BoxSizes from '../components/BoxSizes.svelte';
 	import CountriesWithout from '../components/CountriesWithout.svelte';
 	import Figure from '../components/Figure.svelte';
 	import IndustryTrend from '../components/IndustryTrend.svelte';
+	import FigurePair from '../components/FigurePair.svelte';
+	import KitAnatomy from '../components/KitAnatomy.svelte';
 	import KitAnalysis from '../components/KitAnalysis.svelte';
 	import BrazilShirts from '../components/regulations/BrazilShirts.svelte';
 	import Regulations from '../components/regulations/Regulations.svelte';
 	import Scenarios from '../components/Scenarios.svelte';
+	import SeasonCheck from '../components/SeasonCheck.svelte';
 	import StatTiles from '../components/StatTiles.svelte';
 
 	let { v } = $props();
@@ -139,17 +199,50 @@ I’ve already said I’m not much of a football person. Something else I’m no
 
 I downloaded thousands of shirts, one for each combination of club, league and season, favoring the home kit. As I said, the source isn’t infallible: many shirts belonged to clubs that had not played in the competition they were listed under. For those cases I used another site, [Transfermarkt](https://www.transfermarkt.com), where I got the participating teams for each league and season. Crossing both sources, I dropped the shirts of clubs that, according to Transfermarkt, had not played that season. In the end I was left with almost 16,000.
 
-The result isn’t perfect. I got the shirt for 9 out of 10 teams listed as participants, and two out of three competitions are complete. Also, for some seasons, mostly the early years in South America, Transfermarkt has no list, so there, for lack of an alternative, I kept what Football Kit Archive had.
+<SeasonCheck />
 
-With the images collected, a program located the logos and read their text using OCR to identify the sponsors. I then reviewed and corrected a number of them by hand, and many others with the help of generative AI. Finally, working side by side with Claude Code, we classified close to 4,000 brands into almost 30 industries. Some mistakes have surely slipped into that classification, but with this much data it seems a reasonable margin to accept.
+The result isn’t perfect. I got the shirt for 9 out of 10 teams listed as participants, and three out of four competitions are complete. Also, for some seasons, mostly the early years in South America, Transfermarkt has no list, so there, for lack of an alternative, I kept what Football Kit Archive had.
 
-Almost all the downloaded photos ({v.home}) show the home shirt from the front, so brands on the back, the shorts or other garments do not appear in our analysis. That is the case, for example, of [Sportsbet on the back][sportsbet] of Gimnasia y Esgrima La Plata’s 2025 shirt.
+With the images collected, a program located the logos with OWLv2 (a vision model that detects objects from a text description) and read their text using OCR to identify the sponsors. I then reviewed and corrected a number of them by hand, and many others with the help of generative AI.
+
+<KitAnatomy />
+
+<BoxSizes />
+
+As the chart above shows, the vast majority of the logos identified as sponsors (that is, not makers' brands or club crests) are much wider than they are tall: they are horizontal logos. Sponsors placed diagonally or vertically are underrepresented.
+
+To improve that, I decided to rotate the images of all the shirts by 90º and 270º and process them again, to better identify the brands laid out vertically.
+
+<BoxSizes variant="second" />
+
+The change is plain to see. Of the sponsors the first pass identified, 19 out of 20 were horizontal logos. For their part, of the new ones identified in the second run, almost half (49%) are vertical. They were brands the program had right in front of it and originally “couldn't read”. While 186 boxes is not a huge number, it is a considerable advantage: that is almost 200 more logos, and 17 of the 45 brands that showed up in this pass are completely new.
+
+Finally, working side by side with Claude Code, we classified close to 4,000 brands into almost 30 industries. Some mistakes have surely slipped into that classification, but with this much data it seems a reasonable margin to accept.
+
+Almost all the downloaded photos ({v.home}) show the home shirt from the front, so brands on the back, the shorts or other garments do not appear in the analysis. That is the case, for example, of [Sportsbet on the back][sportsbet] of Gimnasia y Esgrima La Plata’s 2025 shirt.
+
+<FigurePair
+items={[
+{
+src: 'news/gimnasia-frente.webp',
+href: 'https://www.footballkitarchive.com/gimnasia-y-esgrima-la-plata-2025-home-kit-344163/',
+alt: 'Front of the 2025 Gimnasia y Esgrima La Plata shirt, with RapiCuotas on the chest',
+caption: 'The front of the 2025 Gimnasia y Esgrima La Plata shirt, obtained from Football Kit Archive: Sportsbet does not appear.'
+},
+{
+src: 'news/gimnasia-sportsbet.webp',
+href: 'https://www.instagram.com/p/DMBVCpvvcTk/',
+alt: 'Back of the Gimnasia y Esgrima La Plata shirt with Sportsbet below the number',
+caption: 'Sportsbet shows up on the back of that same shirt. Taken from the official Instagram account of Gimnasia y Esgrima La Plata.'
+}
+]}
+/>
 
 With those caveats in place, here are some of the first things I found when analyzing the data.
 
 ### Not a local phenomenon
 
-Betting companies spread across almost every league and division we looked at: they appeared at least once in {v.betCountries} of the {v.countries} countries. In Brazil, during {v.brazilSeason} and before the government [banned betting and its advertising](https://www.lanacion.com.ar/el-mundo/lula-prohibio-las-apuestas-online-a-dias-de-las-elecciones-y-genero-el-rechazo-de-los-clubes-nid26092026/), {v.brazilBet} of the {v.brazilKits} top-flight clubs wore them. The peak we found in our analysis was {v.brazilPeak} shirts in {v.brazilPeakYear} in the top flight, and {v.brazilSecondPeak} in the second tier during {v.brazilSecondPeakYear}.
+Betting companies spread across almost every league and division analyzed: they appeared at least once in {v.betCountries} of the {v.countries} countries. In Brazil, during {v.brazilSeason} and before the government [banned betting and its advertising](https://www.lanacion.com.ar/el-mundo/lula-prohibio-las-apuestas-online-a-dias-de-las-elecciones-y-genero-el-rechazo-de-los-clubes-nid26092026/), {v.brazilBet} of the {v.brazilKits} top-flight clubs wore them. The peak we found in our analysis was {v.brazilPeak} shirts in {v.brazilPeakYear} in the top flight, and {v.brazilSecondPeak} in the second tier during {v.brazilSecondPeakYear}.
 
 <BrazilShirts />
 
@@ -209,7 +302,7 @@ Stoke City's ground [became the bet365 Stadium][stoke]. In Bahia, the Fonte Nova
 </Card>
 <Card title="Clubs">
 
-In Spain they cannot appear on the shirt, but even so the betting company OlyBet signed as a partner outside the country with [Betis][betis] and [Osasuna][osasuna]. That is why it does not appear in our database of analyzed shirts.
+In Spain they cannot appear on the shirt, but even so the betting company OlyBet signed as a partner outside the country with [Betis][betis] and [Osasuna][osasuna]. That is why it does not appear in the database of analyzed shirts.
 
 </Card>
 </Cards>

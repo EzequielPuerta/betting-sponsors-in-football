@@ -142,7 +142,7 @@ A días de la visita del Papa, el presidente del Episcopado, monseñor Marcelo C
 
 <Event date="8 al 11 de noviembre de 2026" title="León XIV visita la Argentina" highlight>
 
-El Papa recorre [Buenos Aires, Córdoba y Luján][visita]. No encontramos que haya hablado de apuestas, pero una frase de su primer mensaje en el país iba a volver dos semanas después.
+El Papa recorre [Buenos Aires, Córdoba y Luján][visita]. Una frase de su primer mensaje en el país iba a volver a los titulares dos semanas después.
 
 </Event>
 

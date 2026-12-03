@@ -1,5 +1,6 @@
 <script lang="ts">
 	import Combobox from '$lib/components/Combobox.svelte';
+	import { MIN_KITS_PER_YEAR } from '$lib/constants/kits';
 	import { dataStore } from '$lib/stores/dataStore';
 	import BanChart from '../charts/BanChart.svelte';
 	import { t } from '../text';
@@ -34,7 +35,7 @@
 		/>
 	</div>
 	<BanChart {country} fit={false} />
-	<p class="px-2 text-xs text-base-content/60">{$t('explorer.note')}</p>
+	<p class="px-2 text-xs text-base-content/60">{$t('explorer.note', { min: MIN_KITS_PER_YEAR })}</p>
 	<div class="px-2">
 		<Survivors {country} />
 	</div>

@@ -45,7 +45,7 @@ explorer:
   search: 'Pick a country'
   clear: 'Clear selection'
   empty: 'No results'
-  note: 'Years with fewer than 10 shirts are not drawn.'
+  note: 'With few shirts the percentage jumps a lot: years with fewer than {min} are not drawn.'
 ---
 
 <script>
@@ -65,7 +65,7 @@ explorer:
 
 Argentina has just banned betting advertising. It is a road other countries have already traveled, with very different rules from one another. We go through them **from the broadest to the most flexible**, to see what happened on shirts and whether the brands found some way to remain present on the kit on the pitch.
 
-We count shirts carrying an online betting company, telling apart those with it on the body from those that keep it only on the sleeve. Since the photos show the front, **sleeves are undercounted** (many logos appear cut off, are not obvious and are not easy to detect automatically).
+Let's count shirts with at least one online betting company, telling apart those with it on the body from those that keep it only on the sleeve. Since the photos show the front, **sleeves are undercounted** (many logos appear cut off, are not obvious and are not easy to detect automatically).
 
 </TextBlock>
 
@@ -77,7 +77,7 @@ We count shirts carrying an online betting company, telling apart those with it 
 
 The broadest rule: since September 2026 a [provisional measure bans both running and advertising bets][mp]. Congress still has to approve it, and [several clubs have asked the Supreme Court to stop it][justicia].
 
-Our photos predate it: **{v.brazil.bet} of {v.brazil.kits}** in the top flight and **{v.brazil2.bet} of {v.brazil2.kits}** in the second tier.
+The photos analyzed predate it: **{v.brazil.bet} of {v.brazil.kits}** in the top flight and **{v.brazil2.bet} of {v.brazil2.kits}** in the second tier.
 
 <Survivors country="Brasil" />
 
@@ -141,7 +141,7 @@ That is **{v.belgium.bet} of {v.belgium.kits}** top-flight shirts.
 
 <LogoCrops country="Belgica" />
 
-<div class="font-sans text-sm leading-snug text-base-content/60">We have few second-tier shirts ({v.belgium2.kits} in {v.belgium2.year}) and skip years with fewer than 10: read that jump with care.</div>
+<div class="font-sans text-sm leading-snug text-base-content/60">I obtained few second-tier shirts ({v.belgium2.kits} in {v.belgium2.year}), so we skip years with fewer than {v.minKits}: read that jump with care.</div>
 
 <Survivors country="Belgica" />
 
@@ -177,7 +177,7 @@ The law [bans sponsorship, sportswear included][ley]. We start from our peak, **
 
 ### Compare for yourself
 
-All 20 countries we looked at, in their top two divisions.
+All 20 countries analyzed, in their top two divisions.
 
 </TextBlock>
 

@@ -60,9 +60,11 @@
 	});
 
 	/** Lo que lista el tooltip: las casas de apuestas, y lo elegido en el desplegable */
-	const tipBrands = (kit: (typeof history.kits)[number]) => [
-		...new Set([...(filter ? matching(kit, filter) : []), ...kit.brands.filter((b) => b.bet)])
-	];
+	const tipBrands = (kit: (typeof history.kits)[number]) => {
+		const brands = [...(filter ? matching(kit, filter) : []), ...kit.brands.filter((b) => b.bet)];
+		// una marca que aparece en varias partes de la camiseta se nombra una sola vez
+		return brands.filter((b, i) => brands.findIndex((x) => x.name === b.name) === i);
+	};
 
 	let width = $state(0);
 	let height = $state(0);
@@ -247,7 +249,7 @@
 			style:top="{tip.y - 12}px"
 		>
 			<p class="font-bold">{hovered.team} · {hovered.year}</p>
-			{#each tipBrands(hovered) as brand (brand.name + brand.region)}
+			{#each tipBrands(hovered) as brand (brand.name)}
 				<p style:color={brand.bet ? KIND_COLORS[brand.bet] : selectedColor}>{brand.name}</p>
 			{/each}
 		</div>

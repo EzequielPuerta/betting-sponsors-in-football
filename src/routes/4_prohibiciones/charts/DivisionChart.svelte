@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { BanYear } from '$lib/types/global';
+	import { MIN_KITS_PER_YEAR } from '$lib/constants/kits';
 	import { fmt } from '$lib/utils/format';
 	import { t } from '../text';
 
@@ -25,10 +26,9 @@
 
 	const FROM = 2000;
 	const TO = 2027;
-	/** Con menos camisetas que estas el porcentaje salta demasiado: el año no se dibuja */
-	const MIN_KITS = 10;
-	const MAX = 0.85;
-	const TICKS = [0, 0.4, 0.8];
+	// hasta el 100 %: en Brasil la curva pasa el 90 % y no debe quedar cortada
+	const MAX = 1;
+	const TICKS = [0, 0.5, 1];
 	const PAD = { left: 40, right: 12, top: 18, bottom: 20 };
 	const SERIES = [
 		{ key: 'front', color: 'var(--color-primary)', stroke: 3 },
@@ -43,7 +43,7 @@
 	const y = (share: number) =>
 		height - PAD.bottom - (share / MAX) * (height - PAD.top - PAD.bottom);
 
-	const drawn = $derived(years.filter((d) => d.kits >= MIN_KITS));
+	const drawn = $derived(years.filter((d) => d.kits >= MIN_KITS_PER_YEAR));
 	// un año sin datos corta la linea; el punto suelto queda visible por la punta redondeada
 	const line = (key: 'front' | 'sleeve') =>
 		drawn

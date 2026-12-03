@@ -27,3 +27,11 @@ export const INK_COLOR = 'var(--color-base-content)';
 /** Aclara un color mezclandolo con blanco (el brillo de la barra sobre la que esta el mouse). */
 export const brighten = (color: string, amount = 0.1) =>
 	`color-mix(in srgb, ${color} ${Math.round((1 - amount) * 100)}%, white)`;
+
+/** Celdas del heatmap de rubros (y sus referencias en el texto) */
+export const HEATMAP_COLORS = {
+	bet: 'var(--color-primary)',
+	finance: INDUSTRY_COLORS.Finanzas,
+	other: 'color-mix(in srgb, var(--color-base-content) 35%, transparent)',
+	empty: 'var(--color-base-200)'
+} as const;

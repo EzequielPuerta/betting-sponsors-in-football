@@ -19,8 +19,8 @@ analysis:
   bet: 'apuestas'
   maker: 'fabricante'
 without:
-  title: 'Los {n} países donde no encontramos ninguna'
-  text: 'Ninguna casa de apuestas online apareció como sponsor en las camisetas que analizamos. Esto no descarta que se nos haya pasado alguna o que las lleven en la espalda u otras prendas.'
+  title: 'Los {n} países donde no encontré ninguna'
+  text: 'Ninguna casa de apuestas online apareció como sponsor en las camisetas que analicé. Esto no descarta que se me haya pasado alguna o que las lleven en la espalda u otras prendas.'
 stats:
   kits: 'camisetas analizadas'
   teams: 'equipos'
@@ -36,14 +36,14 @@ trend:
   title: 'Los 6 rubros con más presencia, año por año'
   unit: '% de las camisetas de cada temporada con al menos un sponsor del rubro'
   change: '{from} en {year} → {to} en {last}'
-  note: 'Suma de todos los países. El año es el de inicio de la temporada (2019-20 cuenta como 2019). Dejamos afuera el rubro indumentaria porque la gran mayoría de esas marcas figuran en la vestimenta como fabricantes y no como sponsors.'
+  note: 'Suma de todos los países. El año es el de inicio de la temporada (2019-20 cuenta como 2019). Dejé afuera el rubro indumentaria porque la gran mayoría de esas marcas figuran en la vestimenta como fabricantes y no como sponsors.'
 scenarios:
   title: 'La hegemonía de las casas de apuestas: el top 10'
   unit: '% de camisetas con al menos una casa de apuestas online, por país, división y temporada. Solo torneos completos: {total} con {min} camisetas o más'
-  incomplete: 'Quedan afuera {n} torneos de los que no tenemos la información completa: les faltan camisetas o no figuran en Transfermarkt, así que no sabemos quiénes jugaron.'
+  incomplete: 'Quedan afuera {n} torneos de los que no tengo la información completa: les faltan camisetas o no figuran en Transfermarkt, así que no sé quiénes jugaron.'
   division1: '1.ª división'
   division2: '2.ª división'
-  argentina: 'El valor más alto del rubro en la Primera argentina fue de {pct}, con {bet} de {kits} camisetas, y se dio durante {season}. Está en el puesto **{rank} de {total}**, bastante lejos del top 10, y aun así muy cerca de ser el rubro con más sponsors del torneo. El promedio de ese año en todos los países es de {average}.'
+  argentina: 'El valor más alto del rubro en la Primera argentina fue de {pct}, con {bet} de {kits} camisetas, y se dio durante {season}. Está en el puesto **{rank} de {total}**, bastante lejos del top 10, y aun así es el rubro presente en más camisetas del torneo. El promedio de ese año en todos los países es de {average}.'
 # Como se muestran los nombres que vienen de los datos (la clave es el valor tal como esta en el json)
 industry:
   'Finanzas': 'Finanzas'
@@ -58,6 +58,62 @@ region:
   'cuello': 'cuello'
   'manga': 'manga'
   'parte_baja': 'parte baja'
+check:
+  title: 'Ejemplo: la {division} división de {country} durante la temporada {season}'
+  division1: 'primera'
+  division2: 'segunda'
+  unit: 'Cada camiseta descargada se compara con los equipos que jugaron esa temporada, según Transfermarkt.'
+  source: 'Football Kit Archive'
+  downloaded: '{n} camisetas descargadas'
+  compared: 'Cruce con Transfermarkt'
+  comparedText: 'Quién jugó esa temporada y de quién hay camiseta.'
+  ok: '{n} validadas: según Transfermarkt, el equipo jugó esa temporada.'
+  no: '{n} descartadas: según Transfermarkt, el equipo no jugó esa temporada.'
+  missing: '{n} faltantes: el equipo jugó según Transfermarkt, pero no hay camiseta disponible en Football Kit Archive.'
+boxes:
+  title: 'La relación de aspecto de los logos identificados'
+  unit: 'Cada punto es un rectángulo que contiene un logo, según su ancho y su alto en la foto (en píxeles). Ambos ejes están en escala logarítmica. Sobre la diagonal, la caja es cuadrada.'
+  x: 'ancho (px)'
+  y: 'alto (px)'
+  none: '{n} sin identificar'
+  all: '{n} identificadas (sponsor, fabricante o escudo)'
+  sponsors: '{n} identificadas como sponsor'
+  buttonFirst: 'Toda marca'
+  buttonLater: 'Solo sponsors'
+  aria: 'Gráfico de puntos con el ancho y el alto de cada caja detectada. Los sponsors identificados quedan casi todos por debajo de la diagonal: son cajas más anchas que altas.'
+boxesSecond:
+  title: 'Sponsors identificados después de rotar las camisetas'
+  unit: 'Cada punto es una caja, según su ancho y su alto en la foto original (en píxeles). Ambos ejes están en escala logarítmica. Sobre la diagonal, la caja es cuadrada.'
+  x: 'ancho (px)'
+  y: 'alto (px)'
+  none: '{n} sin identificar'
+  sponsors: '{n} identificadas como sponsor en la primera pasada'
+  added: '{n} que sumó la segunda pasada'
+  buttonFirst: 'Primera pasada'
+  buttonLater: 'Con la segunda'
+  firstGroup: 'Primera pasada: {n} sponsors identificados'
+  secondGroup: 'Los {n} que sumó la segunda pasada'
+  below: 'Debajo de la diagonal (más anchos que altos)'
+  above: 'Encima de la diagonal (más altos que anchos)'
+  aria: 'Gráfico de puntos con el ancho y el alto de cada caja detectada. Las que sumó la segunda pasada, en azul, se reparten a ambos lados de la diagonal, muchas de ellas más altas que anchas.'
+anatomy:
+  title: 'Así se ven los logos en una camiseta'
+  unit: 'Cada rectángulo es una caja donde encontró un logo. Al lado, su recorte, lo que leyó el OCR y lo que decidió con cada uno.'
+  noText: 'logo sin texto'
+  auto: 'automático'
+  ignored: 'ignorado'
+  none: 'sin identificar'
+  sponsor: 'sponsor'
+  fabricante: 'fabricante'
+  club: 'escudo'
+  texto: 'por texto'
+  posicion: 'por posición'
+  hint: 'Pasá el mouse por una caja o por una fila (o tocala) para ver cómo se decidió.'
+  why1: 'El OCR estaba muy seguro ({ocr}) de haber leído “{text}”. Eso se compara, letra por letra, con los nombres que Football Kit Archive indica para la camiseta (sponsor, fabricante y club): coinciden 5 de 6 letras con {match} ({score}) y, como supera el mínimo de 60 %, se le asigna solo.'
+  why2: 'Sin texto que leer, el programa usa la convención de las camisetas: en el pecho superior, el escudo va del lado izquierdo de quien la usa. Y el club ya se sabe por la ficha: River Plate.'
+  why3: 'Tampoco tiene texto: por convención, el fabricante va del lado derecho de quien la usa y es chico (mide menos del 2 % de la camiseta), así que se le asigna el que figura para la camiseta, adidas.'
+  why4: 'El OCR leyó “{text}” dentro del escudo. Como ya se había capturado el escudo entero, esta caja repite lo mismo y se ignoró: interesaba el escudo, no el logo que lleva adentro.'
+  why5: 'Es un logo diminuto en la parte baja de la camiseta: sin texto y sin una posición conocida, no se pudo asociar a ninguna marca.'
 explorer:
   title: 'Explorá las marcas'
   unit: 'Cada camiseta con una casa de apuestas online, por país, división y marca.'
@@ -105,13 +161,17 @@ country:
 	import BrandExplorer from '../components/brands/BrandExplorer.svelte';
 	import Card from '$lib/components/Card.svelte';
 	import Cards from '$lib/components/Cards.svelte';
+	import BoxSizes from '../components/BoxSizes.svelte';
 	import CountriesWithout from '../components/CountriesWithout.svelte';
 	import Figure from '../components/Figure.svelte';
 	import IndustryTrend from '../components/IndustryTrend.svelte';
+	import FigurePair from '../components/FigurePair.svelte';
+	import KitAnatomy from '../components/KitAnatomy.svelte';
 	import KitAnalysis from '../components/KitAnalysis.svelte';
 	import BrazilShirts from '../components/regulations/BrazilShirts.svelte';
 	import Regulations from '../components/regulations/Regulations.svelte';
 	import Scenarios from '../components/Scenarios.svelte';
+	import SeasonCheck from '../components/SeasonCheck.svelte';
 	import StatTiles from '../components/StatTiles.svelte';
 
 	let { v } = $props();
@@ -139,17 +199,50 @@ Ya dije que no soy muy futbolero. Otra cosa que no soy es periodista. Pero sí s
 
 Descargué miles de camisetas, una por cada combinación de club, liga y temporada, priorizando la de local. Como dije, la fuente no es infalible: muchas correspondían a clubes que no habían participado del torneo que indicaban. Para esos casos usé otra web, [Transfermarkt](https://www.transfermarkt.com), de donde obtuve los equipos participantes de cada liga y temporada. Cruzando ambas fuentes descarté las camisetas de clubes que, según Transfermarkt, no habían jugado esa temporada. Al final me quedaron casi 16 mil.
 
-El resultado no es perfecto. Obtuve la camiseta de 9 de cada 10 equipos que figuran como participantes, y dos de cada tres torneos están completos. Además, para algunas temporadas, sobre todo de los primeros años en Sudamérica, Transfermarkt no tiene el listado y ahí, por descarte, me quedé con lo que había en Football Kit Archive.
+<SeasonCheck />
 
-Con las imágenes reunidas, un programa ubicó los logos y leyó sus textos mediante OCR para identificar los sponsors. Después revisé y corregí varios a mano, y muchos otros con la ayuda de IA generativa. Por último, codo a codo con Claude Code, clasificamos cerca de 4.000 marcas en casi 30 rubros. Seguramente se haya colado algún error en esa clasificación, pero con semejante volumen de datos es un margen que me parece razonable aceptar.
+El resultado no es perfecto. Obtuve la camiseta de 9 de cada 10 equipos que figuran como participantes, y tres de cada cuatro torneos están completos. Además, para algunas temporadas, sobre todo de los primeros años en Sudamérica, Transfermarkt no tiene el listado y ahí, por descarte, me quedé con lo que había en Football Kit Archive.
 
-Casi todas las fotos descargadas ({v.home}) muestran la camiseta local de frente, así que las marcas que figuran en la espalda, el pantalón u otras prendas no aparecen en nuestro análisis. Pasa, por ejemplo, con [Sportsbet en la espalda][sportsbet] de la camiseta 2025 de Gimnasia y Esgrima La Plata.
+Con las imágenes reunidas, un programa ubicó los logos con OWLv2 (un modelo de visión que detecta objetos a partir de una descripción en texto) y leyó sus textos mediante OCR para identificar los sponsors. Después revisé y corregí varios a mano, y muchos otros con la ayuda de IA generativa.
+
+<KitAnatomy />
+
+<BoxSizes />
+
+Como se aprecia en el gráfico anterior, la gran mayoría de los logos identificados como sponsors (es decir, no eran marcas de fabricantes ni escudos de clubes) tienen un ancho mucho mayor a su alto: son logos horizontales. Los sponsors ubicados en diagonal o en vertical están subrepresentados.
+
+Para mejorar esa situación decidí rotar las imágenes de todas las camisetas a 90º y 270º y volver a procesarlas, con el objetivo de mejorar la identificación de aquellas marcas con disposición vertical.
+
+<BoxSizes variant="second" />
+
+El cambio se ve a simple vista. De los sponsors que identificó la primera pasada, 19 de cada 20 eran logos horizontales. Por su parte, de los nuevos identificados en la segunda ejecución, casi la mitad (49 %) están en vertical. Eran marcas que el programa tenía delante y originalmente “no sabía leer”. Si bien 186 cajas no es una cantidad enorme, es una ventaja considerable: son casi 200 logos más, y 17 de las 45 marcas que aparecieron en esta pasada son completamente nuevas.
+
+Por último, codo a codo con Claude Code, clasificamos cerca de 4.000 marcas en casi 30 rubros. Seguramente se haya colado algún error en esa clasificación, pero con semejante volumen de datos es un margen que me parece razonable aceptar.
+
+Casi todas las fotos descargadas ({v.home}) muestran la camiseta local de frente, así que las marcas que figuran en la espalda, el pantalón u otras prendas no aparecen en el análisis. Pasa, por ejemplo, con [Sportsbet en la espalda][sportsbet] de la camiseta 2025 de Gimnasia y Esgrima La Plata.
+
+<FigurePair
+items={[
+{
+src: 'news/gimnasia-frente.webp',
+href: 'https://www.footballkitarchive.com/gimnasia-y-esgrima-la-plata-2025-home-kit-344163/',
+alt: 'Frente de la camiseta 2025 de Gimnasia y Esgrima La Plata, con RapiCuotas en el pecho',
+caption: 'El frente de la camiseta 2025 de Gimnasia y Esgrima La Plata, obtenida de Football Kit Archive: no figura Sportsbet.'
+},
+{
+src: 'news/gimnasia-sportsbet.webp',
+href: 'https://www.instagram.com/p/DMBVCpvvcTk/',
+alt: 'Espalda de la camiseta de Gimnasia y Esgrima La Plata con Sportsbet debajo del número',
+caption: 'Sportsbet aparece en la espalda de esa misma camiseta. Extraído de la cuenta de Instagram oficial de Gimnasia y Esgrima La Plata.'
+}
+]}
+/>
 
 Hechas las aclaraciones, estas son algunas de las primeras cosas que encontré al analizar los datos.
 
 ### No es un fenómeno local
 
-Las casas de apuestas avanzaron sobre casi todas las ligas y divisiones que miramos: aparecieron al menos una vez en {v.betCountries} de los {v.countries} países. En Brasil, durante {v.brazilSeason} y antes de que el gobierno [prohibiera las apuestas y su publicidad](https://www.lanacion.com.ar/el-mundo/lula-prohibio-las-apuestas-online-a-dias-de-las-elecciones-y-genero-el-rechazo-de-los-clubes-nid26092026/), las llevaban {v.brazilBet} de los {v.brazilKits} clubes de Primera. El pico que encontramos en nuestro análisis fue de {v.brazilPeak} camisetas en {v.brazilPeakYear} en la Primera división, y de {v.brazilSecondPeak} en la segunda división durante {v.brazilSecondPeakYear}.
+Las casas de apuestas avanzaron sobre casi todas las ligas y divisiones analizadas: aparecieron al menos una vez en {v.betCountries} de los {v.countries} países. En Brasil, durante {v.brazilSeason} y antes de que el gobierno [prohibiera las apuestas y su publicidad](https://www.lanacion.com.ar/el-mundo/lula-prohibio-las-apuestas-online-a-dias-de-las-elecciones-y-genero-el-rechazo-de-los-clubes-nid26092026/), las llevaban {v.brazilBet} de los {v.brazilKits} clubes de Primera. El pico que encontramos en nuestro análisis fue de {v.brazilPeak} camisetas en {v.brazilPeakYear} en la Primera división, y de {v.brazilSecondPeak} en la segunda división durante {v.brazilSecondPeakYear}.
 
 <BrazilShirts />
 
@@ -209,7 +302,7 @@ El estadio del Stoke City [pasó a ser el bet365 Stadium][stoke]. En Bahía, la 
 </Card>
 <Card title="Clubes">
 
-En España no pueden estar en la camiseta, pero aun así la casa de apuestas OlyBet firmó como socio fuera del país con el [Betis][betis] y con [Osasuna][osasuna]. Por eso no aparece en nuestra base de camisetas analizadas.
+En España no pueden estar en la camiseta, pero aun así la casa de apuestas OlyBet firmó como socio fuera del país con el [Betis][betis] y con [Osasuna][osasuna]. Por eso no aparece en la base de camisetas analizadas.
 
 </Card>
 </Cards>

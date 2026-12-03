@@ -5,6 +5,7 @@
 	import { setConfiguration } from '@fundar/data-chart-telling';
 	import { isMobile } from '$lib/stores/device';
 	import { chartConfiguration } from '$lib/utils/chartTheme';
+	import { keepTouchTooltips } from '$lib/utils/touchTooltips';
 	import favicon from '$lib/assets/favicon.svg';
 	import CookieBanner from '$lib/components/CookieBanner.svelte';
 	import Footer from '$lib/components/Footer.svelte';
@@ -21,6 +22,9 @@
 
 	// El idioma se decide ya hidratada la pagina (en el servidor no hay navegador del que leerlo)
 	onMount(initLocale);
+
+	// en el celular los tooltips de los graficos no se cierran al levantar el dedo
+	onMount(keepTouchTooltips);
 
 	$effect(() => {
 		document.documentElement.lang = $locale;

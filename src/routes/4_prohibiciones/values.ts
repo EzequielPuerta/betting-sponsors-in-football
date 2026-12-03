@@ -1,3 +1,4 @@
+import { MIN_KITS_PER_YEAR } from '$lib/constants/kits';
 import type { Bans } from '$lib/types/global';
 
 /** Los numeros que citan los textos: `bet` es el total con apuestas (cuerpo o manga) */
@@ -10,6 +11,7 @@ export function banValues(bans: Bans) {
 		return { year, kits, front, sleeve, bet: front + sleeve };
 	};
 	return {
+		minKits: MIN_KITS_PER_YEAR,
 		brazil: at('Brasil', 2026),
 		brazil2: at('Brasil', 2026, 2),
 		netherlandsBefore: at('Holanda', 2023),

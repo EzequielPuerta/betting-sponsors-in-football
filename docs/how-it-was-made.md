@@ -21,6 +21,8 @@ flowchart LR
   B[Transfermarkt<br/>who played each season] --> C
   C --> D[Detection<br/>logos + OCR]
   D --> C
+  C --> R[Second pass<br/>rotated OCR]
+  R --> C
   C <--> E[Dashboard<br/>review and fix]
   C --> F[Output scripts]
   G[Opta fixture feed<br/>Argentine matches] --> F
@@ -47,6 +49,17 @@ For every photo:
 4. A matcher names what was read, using what is known about that shirt (sponsor, maker and club) and, for logos without text, their position.
 
 Each detection keeps its box and its zone: chest, upper chest, collar, sleeve or lower part.
+
+### A second pass: turning the shirts
+
+After the first round of review, two blind spots showed up. Some logos had been swallowed by a larger box (a sponsor next to its neighbours) or ignored, and the logos that run **vertically**, mostly on sleeves and collars, were barely read at all: OCR expects horizontal text. A search for betting brands that had been missed in a single club (Patronato) found about a hundred more, so the same hunt was repeated across all 20 countries.
+
+1. **RapidOCR** replaced EasyOCR for this pass. It reads stylised and tilted lettering much better and runs on the GPU.
+2. Every one of the 15,995 shirts was read **three times**: upright, rotated 90° and rotated 270°. A vertical logo becomes horizontal in one of the two rotations, and the box found is mapped back onto the original photo.
+3. Each text was compared with the known betting brands (and with generic patterns such as "bet" or "casino"), which left 949 candidates for 126 brands. Lookalikes (a sports drink, a sportswear maker, a league patch of the competition's own sponsor) were set aside.
+4. The candidates were checked by eye on contact sheets of crops, and 152 shirt-and-brand pairs (186 boxes) were loaded into the dashboard as hand-drawn boxes with their brand. That is what moved the totals: 209 betting brands, 1,329 shirts and Uruguay out of the countries with none.
+
+The pass only finds names that are already known or follow a recognisable pattern, so an unfamiliar brand inside a big merged box can still slip through.
 
 ### Notebooks
 
@@ -111,7 +124,7 @@ Filters by country, division, league and zone, industries by season, the most us
 
 ## Working with AI
 
-The tools and the article were built with Claude Code as a coding assistant. It also helped with the data: reading unresolved logos and classifying brands into industries, using the images, the OCR text and web searches, with the instruction to leave blank what it was not sure about. The article's questions, choices, conclusions and design are the author's.
+The tools and the article were built with Claude Code as a coding assistant. It also helped with the data: reading unresolved logos and classifying brands into industries, using the images, the OCR text and web searches, with the instruction to leave blank what it was not sure about. It also wrote and ran the rotated second pass and prepared the contact sheets of candidates; what was doubtful was shown to the author, who decided what to load and what to discard. The article's questions, choices, conclusions and design are the author's.
 
 ## Figures and limits
 
@@ -120,7 +133,7 @@ At the time of writing:
 - 20 countries and 40 leagues, 2000 to 2026
 - 15,995 shirts used in the analysis
 - about 134,000 raw detections
-- about 5,500 matching decisions taken during review (by hand or with AI help) and 74 hand-drawn boxes
+- about 6,000 matching decisions taken during review (by hand or with AI help) and some 400 hand-drawn boxes
 - about 4,400 brands, of which some 3,900 are classified into 29 industries
 
 Not everything was reviewed: thousands of texts, mostly small or secondary, remain unmatched. About two out of three competitions are complete. Only the front of the shirt is analyzed, so sponsors on the back or on other garments are missed and sleeves are undercounted.

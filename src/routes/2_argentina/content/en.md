@@ -117,6 +117,15 @@ wheel:
   noSponsor: 'No sponsor'
   industry: 'Industry'
   bet: 'Betting company'
+heatmap:
+  aria: "Industries of each club's sponsors, with betting companies highlighted"
+  industry: 'Industry'
+  sponsor: 'Brand'
+  bet: 'Betting company'
+  kind:
+    bet: 'Betting company'
+    other: 'Another industry'
+    empty: 'No brand'
 # How names coming from the data are shown (the key is the value as it is in the json)
 industry:
   'Consumo masivo': 'Consumer goods'
@@ -165,7 +174,7 @@ evolution:
   team:
     label: 'Team'
     all: 'All'
-    unit: '{team} shirts, year by year, with the brands we detected. Tap one to see it.'
+    unit: '{team} shirts, year by year, with the brands detected. Tap one to see it.'
     noBrands: 'no brands'
     noKit: 'no shirt'
   filter:
@@ -188,7 +197,7 @@ evolution:
   next: 'Next shirt'
   close: 'Close'
   position: '{n} of {total}'
-  noBrands: 'We detected no brands on this shirt.'
+  noBrands: 'No brands were detected on this shirt.'
   maker: 'kit maker'
 ---
 
@@ -196,8 +205,8 @@ evolution:
 	import KitEvolution from '../charts/evolution/KitEvolution.svelte';
 	import Impact from '../components/impact/Impact.svelte';
 	import Maradona from '../components/maradona/Maradona.svelte';
+	import HeatmapMark from '../components/story/HeatmapMark.svelte';
 	import Mark from '../components/story/Mark.svelte';
-	import Note from '../components/story/Note.svelte';
 	import Pick from '../components/pick/Pick.svelte';
 	import PickFeedback from '../components/pick/PickFeedback.svelte';
 	import PickList from '../components/pick/PickList.svelte';
@@ -285,21 +294,7 @@ In more than half of the first-stage matches you would have seen a betting compa
 
 <Step view="clubs" height={1.2}>
 
-Behind those numbers are **{v.betTeams} of {v.teams} clubs** with a betting company on their shirt: {v.betTeamNames}.
-
-</Step>
-
-<Step view="clubs" height={1.2}>
-
-{#if v.allChest}
-
-All {v.betTeams} wear it on the **chest**, the most expensive and most exposed part of the kit. On the shirts we analyzed, no betting company appears on the upper chest, the collar, the sleeve or the lower part.
-
-{:else}
-
-{v.chestBrands} of the {v.betBrands} betting sponsorships are on the **chest**. The other {v.otherBrands} appear in another area of the shirt ({v.otherWhere}).
-
-{/if}
+**{v.chestTeams} of {v.teams} clubs** ({v.chestTeamsPct}) wear a betting company on the **chest**, the most expensive and most exposed part of the kit: {v.chestTeamNames}.
 
 </Step>
 
@@ -307,11 +302,29 @@ All {v.betTeams} wear it on the **chest**, the most expensive and most exposed p
 
 If we look only at each club's main sponsor, betting companies are the **{v.rank} industry**: {v.betClubs} of {v.teams} clubs ({v.betClubsPct}). {v.overtaken}
 
-<Note>
+</Step>
 
-Since no betting company appears outside the chest, this chart leaves none out.
+<Step view="clubsOther" height={1.2}>
 
-</Note>
+But betting companies are not only on the chest. Another {v.otherTeams} clubs place their smaller logos elsewhere: {v.otherWhere}.
+
+</Step>
+
+<Step view="heatmap" height={1.4}>
+
+In this grid, every brand on the front of each club's shirt is grouped by industry. In <HeatmapMark kind="bet">orange</HeatmapMark>, betting companies; in <HeatmapMark kind="finance">blue</HeatmapMark>, finance; in <HeatmapMark kind="other">gray</HeatmapMark>, the rest.
+
+</Step>
+
+<Step view="heatmapBet" height={1.2}>
+
+With the upper-chest brands of {v.otherNames}, betting companies rise to **{v.betTeams} clubs ({v.betTeamsPct})**.
+
+</Step>
+
+<Step view="heatmapFinance" height={1.2}>
+
+Finance, which used to beat them by a small margin, falls to **second place**, with {v.financeClubs} clubs ({v.financePct}). With every brand on the front, betting becomes the **{v.allRank} industry**.
 
 </Step>
 
@@ -321,7 +334,7 @@ Since no betting company appears outside the chest, this chart leaves none out.
 
 ### How they got onto the shirt
 
-What we see in {v.historyTo} did not appear overnight. Let’s look at the {v.historyKits} top-flight shirts, from {v.historyFrom} to {v.historyTo}.
+What we see in {v.historyTo} did not happen overnight. Let’s look at the {v.historyKits} top-flight shirts, from {v.historyFrom} to {v.historyTo}.
 
 Before online betting companies, some shirts already carried **traditional betting**: bingo halls, casinos and lotteries. They appeared between {v.traditionalFirst} and {v.traditionalLast}, never on more than {v.maxTraditional} shirts a year, and were not seen again after that.
 

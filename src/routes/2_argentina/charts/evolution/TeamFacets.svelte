@@ -106,7 +106,7 @@
 								class="block h-auto w-auto max-w-full"
 								style:max-height="{photo}px"
 							/>
-							{#each facet.brands as brand (brand.name + brand.region)}
+							{#each facet.brands as brand, i (i)}
 								<span
 									class="absolute block border {brand.color
 										? 'z-10 border-2'

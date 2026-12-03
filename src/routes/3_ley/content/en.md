@@ -142,7 +142,7 @@ Days before the Pope's visit, the head of the bishops, Marcelo Colombo, [tells t
 
 <Event date="8 to 11 November 2026" title="Leo XIV visits Argentina" highlight>
 
-The Pope travels to [Buenos Aires, Córdoba and Luján][visita]. We found no sign that he spoke about betting, but a line from his first message in the country would return two weeks later.
+The Pope travels to [Buenos Aires, Córdoba and Luján][visita]. A line from his first message in the country would return to the headlines two weeks later.
 
 </Event>
 

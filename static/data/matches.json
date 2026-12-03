@@ -171,8 +171,8 @@
    "goals": 2
   },
   "goals": 4,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614376",
@@ -246,8 +246,8 @@
    "goals": 0
   },
   "goals": 1,
-  "betImpact": 0.5,
-  "betBrands": 1
+  "betImpact": 1.0,
+  "betBrands": 2
  },
  {
   "id": "g2614371",
@@ -596,8 +596,8 @@
    "goals": 3
   },
   "goals": 4,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614386",
@@ -746,8 +746,8 @@
    "goals": 1
   },
   "goals": 3,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614399",
@@ -771,8 +771,8 @@
    "goals": 0
   },
   "goals": 2,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614405",
@@ -1071,8 +1071,8 @@
    "goals": 4
   },
   "goals": 4,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614400",
@@ -1471,8 +1471,8 @@
    "goals": 2
   },
   "goals": 3,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614411",
@@ -1496,8 +1496,8 @@
    "goals": 3
   },
   "goals": 3,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614434",
@@ -1546,8 +1546,8 @@
    "goals": 0
   },
   "goals": 1,
-  "betImpact": 0.5,
-  "betBrands": 1
+  "betImpact": 1.0,
+  "betBrands": 2
  },
  {
   "id": "g2614432",
@@ -1871,8 +1871,8 @@
    "goals": 1
   },
   "goals": 4,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614446",
@@ -1896,8 +1896,8 @@
    "goals": 3
   },
   "goals": 4,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614448",
@@ -2221,8 +2221,8 @@
    "goals": 2
   },
   "goals": 4,
-  "betImpact": 0.5,
-  "betBrands": 1
+  "betImpact": 1.0,
+  "betBrands": 2
  },
  {
   "id": "g2614443",
@@ -2271,8 +2271,8 @@
    "goals": 1
   },
   "goals": 5,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614457",
@@ -2396,8 +2396,8 @@
    "goals": 0
   },
   "goals": 0,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614462",
@@ -2796,8 +2796,8 @@
    "goals": 0
   },
   "goals": 1,
-  "betImpact": 0.5,
-  "betBrands": 1
+  "betImpact": 1.0,
+  "betBrands": 2
  },
  {
   "id": "g2614469",
@@ -2996,8 +2996,8 @@
    "goals": 2
   },
   "goals": 5,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614490",
@@ -3171,8 +3171,8 @@
    "goals": 1
   },
   "goals": 3,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 1.0,
+  "betBrands": 2
  },
  {
   "id": "g2614491",
@@ -3496,8 +3496,8 @@
    "goals": 2
   },
   "goals": 3,
-  "betImpact": 0.5,
-  "betBrands": 1
+  "betImpact": 1.0,
+  "betBrands": 2
  },
  {
   "id": "g2614510",
@@ -3546,8 +3546,8 @@
    "goals": 1
   },
   "goals": 4,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614503",
@@ -3796,8 +3796,8 @@
    "goals": 0
   },
   "goals": 3,
-  "betImpact": 0.5,
-  "betBrands": 1
+  "betImpact": 1.0,
+  "betBrands": 2
  },
  {
   "id": "g2614525",
@@ -3946,8 +3946,8 @@
    "goals": 1
   },
   "goals": 1,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614527",
@@ -4221,8 +4221,8 @@
    "goals": 2
   },
   "goals": 2,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614539",
@@ -4446,8 +4446,8 @@
    "goals": 0
   },
   "goals": 0,
-  "betImpact": 0.5,
-  "betBrands": 1
+  "betImpact": 1.0,
+  "betBrands": 2
  },
  {
   "id": "g2614529",
@@ -4571,8 +4571,8 @@
    "goals": 1
   },
   "goals": 3,
-  "betImpact": 0.5,
-  "betBrands": 1
+  "betImpact": 1.0,
+  "betBrands": 2
  },
  {
   "id": "g2614557",
@@ -4871,8 +4871,8 @@
    "goals": 1
   },
   "goals": 2,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614569",
@@ -4996,8 +4996,8 @@
    "goals": 2
   },
   "goals": 3,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614561",
@@ -5196,8 +5196,8 @@
    "goals": 1
   },
   "goals": 4,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614563",
@@ -5371,8 +5371,8 @@
    "goals": 3
   },
   "goals": 3,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614578",
@@ -5471,8 +5471,8 @@
    "goals": 1
   },
   "goals": 2,
-  "betImpact": 0.5,
-  "betBrands": 1
+  "betImpact": 1.0,
+  "betBrands": 2
  },
  {
   "id": "g2614582",
@@ -5746,8 +5746,8 @@
    "goals": 0
   },
   "goals": 2,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614594",
@@ -5871,8 +5871,8 @@
    "goals": 1
   },
   "goals": 2,
-  "betImpact": 0.0,
-  "betBrands": 0
+  "betImpact": 0.5,
+  "betBrands": 1
  },
  {
   "id": "g2614595",

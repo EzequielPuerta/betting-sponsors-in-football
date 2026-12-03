@@ -83,6 +83,14 @@
 				color="industry"
 				{segments}
 				tooltip={{ strategy: 'x', content }}
+				markers={[
+					{
+						type: 'hover',
+						// una linea vertical en el año señalado y un punto sobre cada rubro
+						back: [{ type: 'rule', axis: 'x', points: 'active' }],
+						front: [{ type: 'dot' }]
+					}
+				]}
 				legend={$isMobile ? false : { series: { columns: 6 } }}
 				scales={{
 					x: {
@@ -91,8 +99,9 @@
 						label: ''
 					},
 					y: {
-						domain: [0, 22],
-						ticks: [0, 5, 10, 15, 20],
+						// con aire arriba: la curva de apuestas online llega al 22 % y no debe quedar cortada
+						domain: [0, 25],
+						ticks: [0, 5, 10, 15, 20, 25],
 						tickFormat: (d: unknown) => $fmt.percent(Number(d) / 100),
 						label: '',
 						grid: true

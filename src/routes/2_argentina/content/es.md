@@ -117,6 +117,15 @@ wheel:
   noSponsor: 'Sin sponsor'
   industry: 'Rubro'
   bet: 'Casa de apuestas'
+heatmap:
+  aria: 'Rubros de los sponsors de cada club, con las casas de apuestas resaltadas'
+  industry: 'Rubro'
+  sponsor: 'Marca'
+  bet: 'Casa de apuestas'
+  kind:
+    bet: 'Casa de apuestas'
+    other: 'Otro rubro'
+    empty: 'Sin marca'
 # Como se muestran los nombres que vienen de los datos (la clave es el valor tal como esta en el json)
 industry:
   'Consumo masivo': 'Consumo masivo'
@@ -165,7 +174,7 @@ evolution:
   team:
     label: 'Equipo'
     all: 'Todos'
-    unit: 'Las camisetas de {team}, año por año, con las marcas que detectamos. Tocá una para verla.'
+    unit: 'Las camisetas de {team}, año por año, con las marcas detectadas. Tocá una para verla.'
     noBrands: 'sin marcas'
     noKit: 'sin camiseta'
   filter:
@@ -188,7 +197,7 @@ evolution:
   next: 'Camiseta siguiente'
   close: 'Cerrar'
   position: '{n} de {total}'
-  noBrands: 'No detectamos marcas en esta camiseta.'
+  noBrands: 'No se detectaron marcas en esta camiseta.'
   maker: 'fabricante'
 ---
 
@@ -196,8 +205,8 @@ evolution:
 	import KitEvolution from '../charts/evolution/KitEvolution.svelte';
 	import Impact from '../components/impact/Impact.svelte';
 	import Maradona from '../components/maradona/Maradona.svelte';
+	import HeatmapMark from '../components/story/HeatmapMark.svelte';
 	import Mark from '../components/story/Mark.svelte';
-	import Note from '../components/story/Note.svelte';
 	import Pick from '../components/pick/Pick.svelte';
 	import PickFeedback from '../components/pick/PickFeedback.svelte';
 	import PickList from '../components/pick/PickList.svelte';
@@ -285,21 +294,7 @@ En más de la mitad de los partidos de la primera fase hubieras visto una casa d
 
 <Step view="clubs" height={1.2}>
 
-Detrás de esos números hay **{v.betTeams} clubes de {v.teams}** con una casa de apuestas en la camiseta: {v.betTeamNames}.
-
-</Step>
-
-<Step view="clubs" height={1.2}>
-
-{#if v.allChest}
-
-Los {v.betTeams} la llevan en el **pecho**, la parte más cara y con más exposición de la vestimenta. En las camisetas que analizamos, ninguna casa de apuestas aparece en el pecho superior, el cuello, la manga ni la parte baja.
-
-{:else}
-
-{v.chestBrands} de los {v.betBrands} auspicios de apuestas están en el **pecho**. Los otros {v.otherBrands} aparecen en otra zona de la camiseta ({v.otherWhere}).
-
-{/if}
+**{v.chestTeams} clubes de {v.teams}** ({v.chestTeamsPct}) llevan una casa de apuestas en el **pecho**, la parte más cara y con más exposición de la camiseta: {v.chestTeamNames}.
 
 </Step>
 
@@ -307,11 +302,29 @@ Los {v.betTeams} la llevan en el **pecho**, la parte más cara y con más exposi
 
 Si miramos solo el sponsor principal de cada club, las casas de apuestas son el **{v.rank} rubro**: {v.betClubs} de {v.teams} clubes ({v.betClubsPct}). {v.overtaken}
 
-<Note>
+</Step>
 
-Como ninguna casa de apuestas aparece fuera del pecho, este gráfico no deja ninguna afuera.
+<Step view="clubsOther" height={1.2}>
 
-</Note>
+Pero las casas de apuestas no solo están en el pecho. Otros {v.otherTeams} clubes ubican sus logos más pequeños y en otros lugares: {v.otherWhere}.
+
+</Step>
+
+<Step view="heatmap" height={1.4}>
+
+En esta grilla agrupamos por rubro todas las marcas que aparecen en el frente de la camiseta de cada club. En <HeatmapMark kind="bet">naranja</HeatmapMark>, las casas de apuestas; en <HeatmapMark kind="finance">azul</HeatmapMark>, las finanzas; en <HeatmapMark kind="other">gris</HeatmapMark>, el resto.
+
+</Step>
+
+<Step view="heatmapBet" height={1.2}>
+
+Con las marcas del pecho superior de {v.otherNames}, las casas de apuestas suben a **{v.betTeams} clubes ({v.betTeamsPct})**.
+
+</Step>
+
+<Step view="heatmapFinance" height={1.2}>
+
+Finanzas, que antes las superaba por poco, queda en el **segundo lugar**, con {v.financeClubs} clubes ({v.financePct}). Con todas las marcas del frente, las apuestas pasan a ser el **{v.allRank} rubro**.
 
 </Step>
 
@@ -321,7 +334,7 @@ Como ninguna casa de apuestas aparece fuera del pecho, este gráfico no deja nin
 
 ### Cómo llegaron a la camiseta
 
-Lo de {v.historyTo} no apareció de un día para otro. Miremos las {v.historyKits} camisetas de la Primera División, de {v.historyFrom} a {v.historyTo}.
+Lo de {v.historyTo} no ocurrió de un día para otro. Miremos las {v.historyKits} camisetas de la Primera División, de {v.historyFrom} a {v.historyTo}.
 
 Antes de las casas online, algunas ya llevaban **apuestas tradicionales**: bingos, casinos y loterías. Aparecieron entre {v.traditionalFirst} y {v.traditionalLast}, nunca en más de {v.maxTraditional} camisetas por año, y después no volvieron a verse.
 

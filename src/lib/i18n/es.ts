@@ -14,7 +14,7 @@ export const es = {
 	'progress.label': 'Avance de la lectura',
 	'meta.title': 'La camiseta no se mancha',
 	'meta.description':
-		'Un tercio de los clubes de Primera lleva una casa de apuestas en la camiseta y uno de cada cuatro adolescentes ya apostó.',
+		'El 40 % de los clubes de Primera (12 de 30) lleva una casa de apuestas en la camiseta, y los adolescentes ya apuestan en esas plataformas.',
 	'meta.imageAlt': 'Camisetas de clubes argentinos con casas de apuestas',
 	loading: 'Revisando el VAR',
 	'error.notFound.title': 'Pelota afuera',
@@ -33,7 +33,7 @@ export const es = {
 	'hero.kicker': 'El fútbol y las apuestas online',
 	'hero.title': 'La camiseta no se mancha',
 	'hero.deck':
-		'Mientras un tercio de los clubes de Primera lleva alguna casa de apuestas como sponsor en sus camisetas, uno de cada cuatro adolescentes ya apostó en dichas plataformas. Cuándo llegaron a las camisetas, qué daño están haciendo y cuál fue el recorrido de la ley que intentará solucionarlo.',
+		'Mientras el 40 % de los clubes de Primera (12 de 30) lleva alguna casa de apuestas como sponsor en sus camisetas, los adolescentes ya apuestan en dichas plataformas. Cuándo llegaron a las camisetas, qué daño están haciendo y cuál fue el recorrido de la ley que intentará solucionarlo.',
 	'hero.byline': (p) => {
 		const thousands = Math.round(p.kits / 1000);
 		const about = p.kits < thousands * 1000 ? 'casi' : 'más de';

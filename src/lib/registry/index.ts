@@ -1,4 +1,4 @@
-import type { GlobalStats } from '$lib/types/global';
+import type { BoxSizes, GlobalStats } from '$lib/types/global';
 import type { KitHistory } from '$lib/types/kits';
 import type { Industries } from '$lib/types/industry';
 import type { Match, SponsorRow, Team } from '$lib/types/match';
@@ -18,6 +18,7 @@ type DataMap = {
 	industries: Industries;
 	argentinaKits: KitHistory;
 	global: GlobalStats;
+	boxSizes: BoxSizes;
 };
 
 export type DataResult<K extends DataKey> = DataMap[K];

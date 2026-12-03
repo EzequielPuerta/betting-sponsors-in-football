@@ -1,5 +1,12 @@
 <script lang="ts" module>
-	export type ImpactView = 'scatter-plain' | 'scatter-impact' | 'bars' | 'clubs' | 'industries';
+	export type ImpactView =
+		| 'scatter-plain'
+		| 'scatter-impact'
+		| 'bars'
+		| 'clubs'
+		| 'clubs-other'
+		| 'industries'
+		| 'heatmap';
 </script>
 
 <script lang="ts">
@@ -11,6 +18,7 @@
 	import type { MatchPoint, RoundImpactRow, SponsorRow, Team } from '$lib/types/match';
 	import BetClubs from './BetClubs.svelte';
 	import ImpactBars from './ImpactBars.svelte';
+	import IndustryHeatmap from './IndustryHeatmap.svelte';
 	import IndustryWheel from './IndustryWheel.svelte';
 
 	let {
@@ -21,7 +29,9 @@
 		barRows,
 		teams,
 		sponsors,
-		groups
+		groups,
+		highlight = null,
+		interactive = true
 	}: {
 		width: number;
 		height: number;
@@ -31,6 +41,8 @@
 		teams: Team[];
 		sponsors: SponsorRow[];
 		groups: IndustryGroup[];
+		highlight?: string | null;
+		interactive?: boolean;
 	} = $props();
 
 	const scatter = $derived(view === 'scatter-plain' || view === 'scatter-impact');
@@ -61,9 +73,17 @@
 		<div class="absolute inset-0" transition:fade={{ duration: 450 }}>
 			<BetClubs {width} {height} {teams} {sponsors} />
 		</div>
+	{:else if view === 'clubs-other'}
+		<div class="absolute inset-0" transition:fade={{ duration: 450 }}>
+			<BetClubs {width} {height} {teams} {sponsors} scope="other" />
+		</div>
 	{:else if view === 'industries'}
 		<div class="absolute inset-0" transition:fade={{ duration: 450 }}>
 			<IndustryWheel {width} {height} {groups} />
+		</div>
+	{:else if view === 'heatmap'}
+		<div class="absolute inset-0" transition:fade={{ duration: 450 }}>
+			<IndustryHeatmap {width} {height} {teams} {sponsors} {highlight} {interactive} />
 		</div>
 	{/if}
 </div>

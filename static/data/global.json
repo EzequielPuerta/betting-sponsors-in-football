@@ -2,7 +2,7 @@
  "totals": {
   "kits": 15995,
   "teams": 1389,
-  "brands": 3820,
+  "brands": 3851,
   "countries": 20,
   "leagues": 40,
   "from": "2000",
@@ -10,40 +10,67 @@
   "homeShare": 0.9895592372616443
  },
  "betting": {
-  "brands": 189,
-  "kits": 1063,
-  "teams": 317,
-  "countries": 16,
+  "brands": 209,
+  "kits": 1329,
+  "teams": 387,
+  "countries": 18,
   "leaguesFirst": 1,
-  "leaguesLast": 24
+  "leaguesLast": 25
  },
  "topBrands": [
   {
+   "name": "BetPlay",
+   "kits": 89,
+   "teams": 27,
+   "countries": [
+    "Colombia"
+   ]
+  },
+  {
    "name": "Caliente",
-   "kits": 64,
-   "teams": 15,
+   "kits": 71,
+   "teams": 16,
    "countries": [
     "Mexico"
    ]
   },
   {
-   "name": "BetPlay",
-   "kits": 55,
-   "teams": 19,
+   "name": "Solverde",
+   "kits": 48,
+   "teams": 21,
+   "countries": [
+    "Portugal"
+   ]
+  },
+  {
+   "name": "Wplay",
+   "kits": 48,
+   "teams": 16,
    "countries": [
     "Colombia"
    ]
   },
   {
    "name": "Betano",
-   "kits": 41,
-   "teams": 14,
+   "kits": 47,
+   "teams": 16,
    "countries": [
     "Argentina",
     "Brasil",
     "Chile",
     "Inglaterra",
     "Peru",
+    "Portugal"
+   ]
+  },
+  {
+   "name": "Betclic",
+   "kits": 39,
+   "teams": 27,
+   "countries": [
+    "Belgica",
+    "Francia",
+    "Italia",
     "Portugal"
    ]
   },
@@ -60,9 +87,17 @@
    ]
   },
   {
+   "name": "Starcasino",
+   "kits": 29,
+   "teams": 11,
+   "countries": [
+    "Belgica"
+   ]
+  },
+  {
    "name": "betway",
-   "kits": 28,
-   "teams": 9,
+   "kits": 29,
+   "teams": 10,
    "countries": [
     "Chile",
     "España",
@@ -71,46 +106,11 @@
    ]
   },
   {
-   "name": "Starcasino",
-   "kits": 26,
-   "teams": 10,
-   "countries": [
-    "Belgica"
-   ]
-  },
-  {
-   "name": "Solverde",
-   "kits": 24,
-   "teams": 7,
+   "name": "Placard",
+   "kits": 28,
+   "teams": 8,
    "countries": [
     "Portugal"
-   ]
-  },
-  {
-   "name": "32Red",
-   "kits": 22,
-   "teams": 6,
-   "countries": [
-    "Inglaterra"
-   ]
-  },
-  {
-   "name": "Wplay",
-   "kits": 21,
-   "teams": 5,
-   "countries": [
-    "Colombia"
-   ]
-  },
-  {
-   "name": "Dafabet",
-   "kits": 18,
-   "teams": 11,
-   "countries": [
-    "Brasil",
-    "España",
-    "Inglaterra",
-    "Peru"
    ]
   }
  ],
@@ -158,9 +158,9 @@
      0.0913,
      0.1056,
      0.0985,
-     0.1229,
-     0.1119,
-     0.1103,
+     0.1248,
+     0.1138,
+     0.1121,
      0.1222,
      0.122,
      0.137,
@@ -173,8 +173,8 @@
      0.109,
      0.1091,
      0.1082,
-     0.1157,
-     0.1146
+     0.1171,
+     0.1173
     ]
    },
    {
@@ -214,31 +214,31 @@
     "values": [
      0.0021,
      0.004,
-     0.0041,
+     0.0062,
      0.0041,
      0.0061,
      0.006,
      0.022,
      0.0194,
-     0.0154,
-     0.0297,
-     0.0404,
-     0.0429,
-     0.0231,
-     0.0119,
-     0.0189,
-     0.0196,
-     0.0401,
-     0.0523,
-     0.0618,
-     0.0787,
-     0.0861,
-     0.077,
-     0.1485,
-     0.1944,
-     0.2014,
-     0.1846,
-     0.1746
+     0.0192,
+     0.0483,
+     0.0752,
+     0.056,
+     0.0267,
+     0.0136,
+     0.0223,
+     0.0228,
+     0.0417,
+     0.0539,
+     0.0729,
+     0.0864,
+     0.1098,
+     0.1127,
+     0.1948,
+     0.2378,
+     0.2452,
+     0.2328,
+     0.2196
     ]
    },
    {
@@ -254,13 +254,13 @@
      0.0408,
      0.048,
      0.0502,
-     0.044,
-     0.0392,
+     0.0459,
+     0.041,
      0.0409,
-     0.0424,
-     0.0395,
-     0.0343,
-     0.0321,
+     0.0441,
+     0.0412,
+     0.0359,
+     0.0337,
      0.0507,
      0.0507,
      0.0556,
@@ -300,7 +300,7 @@
      0.0571,
      0.0422,
      0.0406,
-     0.0425,
+     0.0438,
      0.0427,
      0.045
     ]
@@ -333,7 +333,7 @@
      0.0381,
      0.0308,
      0.0288,
-     0.0303,
+     0.0317,
      0.0327
     ]
    }
@@ -346,22 +346,50 @@
   "top": [
    {
     "country": "Brasil",
-    "division": 2,
-    "season": "2024",
-    "bet": 18,
+    "division": 1,
+    "season": "2025",
+    "bet": 19,
     "kits": 20
    },
    {
     "country": "Brasil",
-    "division": 1,
-    "season": "2025",
-    "bet": 17,
+    "division": 2,
+    "season": "2024",
+    "bet": 19,
     "kits": 20
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "season": "2026-27",
+    "bet": 17,
+    "kits": 18
    },
    {
     "country": "Chile",
     "division": 1,
     "season": "2026",
+    "bet": 14,
+    "kits": 16
+   },
+   {
+    "country": "Brasil",
+    "division": 2,
+    "season": "2023",
+    "bet": 17,
+    "kits": 20
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "season": "2021-22",
+    "bet": 15,
+    "kits": 18
+   },
+   {
+    "country": "Colombia",
+    "division": 2,
+    "season": "2024",
     "bet": 13,
     "kits": 16
    },
@@ -373,46 +401,18 @@
     "kits": 20
    },
    {
+    "country": "Colombia",
+    "division": 1,
+    "season": "2025",
+    "bet": 16,
+    "kits": 20
+   },
+   {
     "country": "Portugal",
     "division": 1,
-    "season": "2026-27",
+    "season": "2022-23",
     "bet": 14,
     "kits": 18
-   },
-   {
-    "country": "Brasil",
-    "division": 1,
-    "season": "2026",
-    "bet": 15,
-    "kits": 20
-   },
-   {
-    "country": "Brasil",
-    "division": 2,
-    "season": "2025",
-    "bet": 15,
-    "kits": 20
-   },
-   {
-    "country": "Brasil",
-    "division": 1,
-    "season": "2023",
-    "bet": 14,
-    "kits": 20
-   },
-   {
-    "country": "Brasil",
-    "division": 2,
-    "season": "2023",
-    "bet": 14,
-    "kits": 20
-   },
-   {
-    "country": "Colombia",
-    "division": 2,
-    "season": "2024",
-    "bet": 11,
-    "kits": 16
    }
   ]
  },
@@ -420,9 +420,9 @@
   "country": "Argentina",
   "division": 1,
   "season": "2026",
-  "bet": 10,
+  "bet": 12,
   "kits": 30,
-  "rank": 54,
+  "rank": 60,
   "isRecord": true
  },
  "regulations": [
@@ -483,7 +483,7 @@
     "country": "Inglaterra",
     "division": 1,
     "season": "2025-26",
-    "bet": 8,
+    "bet": 9,
     "kits": 20
    },
    "after": {
@@ -508,20 +508,6 @@
    "country": "Estados Unidos",
    "kits": 875,
    "teams": 96,
-   "from": "2000",
-   "to": "2026"
-  },
-  {
-   "country": "Paraguay",
-   "kits": 266,
-   "teams": 41,
-   "from": "2000",
-   "to": "2026"
-  },
-  {
-   "country": "Uruguay",
-   "kits": 369,
-   "teams": 41,
    "from": "2000",
    "to": "2026"
   }
@@ -618,6 +604,178 @@
    ]
   }
  ],
+ "seasonCheck": {
+  "country": "Belgica",
+  "league": "Challenger Pro League",
+  "division": 2,
+  "season": "2018-19",
+  "downloaded": [
+   {
+    "team": "KFCO Beerschot Wilrijk",
+    "image": "examples/season/0.webp",
+    "status": "ok"
+   },
+   {
+    "team": "KV Mechelen",
+    "image": "examples/season/1.webp",
+    "status": "ok"
+   },
+   {
+    "team": "KVC Westerlo",
+    "image": "examples/season/2.webp",
+    "status": "ok"
+   },
+   {
+    "team": "Lommel SK",
+    "image": "examples/season/3.webp",
+    "status": "ok"
+   },
+   {
+    "team": "OH Leuven",
+    "image": "examples/season/4.webp",
+    "status": "ok"
+   },
+   {
+    "team": "RFC Seraing",
+    "image": "examples/season/5.webp",
+    "status": "no_participa"
+   },
+   {
+    "team": "Royale Union Saint-Gilloise",
+    "image": "examples/season/6.webp",
+    "status": "ok"
+   },
+   {
+    "team": "SC Eendracht Aalst",
+    "image": "examples/season/7.webp",
+    "status": "no_participa"
+   }
+  ],
+  "missing": [
+   {
+    "team": "AFC Tubize",
+    "status": "sin_camiseta"
+   },
+   {
+    "team": "KSV Roeselare",
+    "status": "sin_camiseta"
+   }
+  ]
+ },
+ "anatomy": {
+  "team": "River Plate",
+  "season": "2026",
+  "image": "examples/anatomy/kit.webp",
+  "url": "https://www.footballkitarchive.com/river-plate-2026-home-kit-367756/",
+  "archive": true,
+  "boxes": [
+   {
+    "n": 1,
+    "crop": "examples/anatomy/1.webp",
+    "box": [
+     0.2981,
+     0.3769,
+     0.7192,
+     0.4621
+    ],
+    "text": "Petano",
+    "status": "auto",
+    "match": "Betano",
+    "type": "sponsor",
+    "how": "texto",
+    "score": 0.833,
+    "region": "pecho",
+    "area": 0.0777,
+    "relevance": 0.2787,
+    "ocr": 0.982,
+    "logo": 0.149
+   },
+   {
+    "n": 2,
+    "crop": "examples/anatomy/2.webp",
+    "box": [
+     0.6229,
+     0.2183,
+     0.7233,
+     0.322
+    ],
+    "text": null,
+    "status": "auto",
+    "match": "River Plate",
+    "type": "club",
+    "how": "posicion",
+    "score": null,
+    "region": "pecho_superior",
+    "area": 0.0225,
+    "relevance": 0.0901,
+    "ocr": null,
+    "logo": 0.62
+   },
+   {
+    "n": 3,
+    "crop": "examples/anatomy/3.webp",
+    "box": [
+     0.3038,
+     0.2349,
+     0.4115,
+     0.2935
+    ],
+    "text": null,
+    "status": "auto",
+    "match": "adidas",
+    "type": "fabricante",
+    "how": "posicion",
+    "score": null,
+    "region": "pecho_superior",
+    "area": 0.0137,
+    "relevance": 0.0701,
+    "ocr": null,
+    "logo": 0.452
+   },
+   {
+    "n": 4,
+    "crop": "examples/anatomy/4.webp",
+    "box": [
+     0.6487,
+     0.2427,
+     0.6993,
+     0.2849
+    ],
+    "text": "@RN",
+    "status": "ignored",
+    "match": null,
+    "type": null,
+    "how": null,
+    "score": null,
+    "region": "pecho_superior",
+    "area": 0.0046,
+    "relevance": 0.0408,
+    "ocr": 0.355,
+    "logo": 0.242
+   },
+   {
+    "n": 5,
+    "crop": "examples/anatomy/5.webp",
+    "box": [
+     0.2444,
+     0.8194,
+     0.2729,
+     0.8496
+    ],
+    "text": null,
+    "status": "none",
+    "match": null,
+    "type": null,
+    "how": null,
+    "score": null,
+    "region": "parte_baja",
+    "area": 0.0019,
+    "relevance": 0.013,
+    "ocr": null,
+    "logo": 0.381
+   }
+  ]
+ },
  "bans": {
   "series": [
    {
@@ -1095,7 +1253,7 @@
      {
       "year": 2022,
       "kits": 28,
-      "front": 3,
+      "front": 4,
       "sleeve": 1
      },
      {
@@ -1119,7 +1277,7 @@
      {
       "year": 2026,
       "kits": 30,
-      "front": 10,
+      "front": 12,
       "sleeve": 0
      }
     ]
@@ -1311,7 +1469,7 @@
      {
       "year": 2002,
       "kits": 15,
-      "front": 0,
+      "front": 1,
       "sleeve": 0
      },
      {
@@ -1383,19 +1541,19 @@
      {
       "year": 2014,
       "kits": 16,
-      "front": 0,
+      "front": 1,
       "sleeve": 0
      },
      {
       "year": 2015,
       "kits": 15,
-      "front": 2,
+      "front": 3,
       "sleeve": 0
      },
      {
       "year": 2016,
       "kits": 16,
-      "front": 2,
+      "front": 3,
       "sleeve": 0
      },
      {
@@ -1407,43 +1565,43 @@
      {
       "year": 2018,
       "kits": 16,
-      "front": 3,
+      "front": 4,
       "sleeve": 0
      },
      {
       "year": 2019,
       "kits": 16,
-      "front": 4,
+      "front": 6,
       "sleeve": 0
      },
      {
       "year": 2020,
       "kits": 18,
-      "front": 6,
+      "front": 8,
       "sleeve": 0
      },
      {
       "year": 2021,
       "kits": 18,
-      "front": 5,
+      "front": 7,
       "sleeve": 0
      },
      {
       "year": 2022,
       "kits": 18,
-      "front": 8,
+      "front": 9,
       "sleeve": 0
      },
      {
       "year": 2023,
       "kits": 16,
-      "front": 5,
+      "front": 6,
       "sleeve": 0
      },
      {
       "year": 2024,
       "kits": 16,
-      "front": 9,
+      "front": 10,
       "sleeve": 0
      },
      {
@@ -1587,7 +1745,7 @@
      {
       "year": 2020,
       "kits": 8,
-      "front": 2,
+      "front": 3,
       "sleeve": 0
      },
      {
@@ -1599,8 +1757,8 @@
      {
       "year": 2022,
       "kits": 12,
-      "front": 1,
-      "sleeve": 0
+      "front": 2,
+      "sleeve": 1
      },
      {
       "year": 2023,
@@ -1611,7 +1769,7 @@
      {
       "year": 2024,
       "kits": 15,
-      "front": 6,
+      "front": 7,
       "sleeve": 0
      },
      {
@@ -1623,7 +1781,7 @@
      {
       "year": 2026,
       "kits": 10,
-      "front": 6,
+      "front": 7,
       "sleeve": 0
      }
     ]
@@ -2007,7 +2165,7 @@
      {
       "year": 2025,
       "kits": 20,
-      "front": 17,
+      "front": 19,
       "sleeve": 0
      },
      {
@@ -2139,31 +2297,31 @@
      {
       "year": 2020,
       "kits": 20,
-      "front": 3,
+      "front": 4,
       "sleeve": 0
      },
      {
       "year": 2021,
       "kits": 20,
-      "front": 1,
+      "front": 2,
       "sleeve": 0
      },
      {
       "year": 2022,
       "kits": 20,
-      "front": 5,
-      "sleeve": 0
+      "front": 6,
+      "sleeve": 1
      },
      {
       "year": 2023,
       "kits": 20,
-      "front": 13,
+      "front": 16,
       "sleeve": 1
      },
      {
       "year": 2024,
       "kits": 20,
-      "front": 18,
+      "front": 19,
       "sleeve": 0
      },
      {
@@ -2313,37 +2471,37 @@
      {
       "year": 2021,
       "kits": 17,
-      "front": 0,
+      "front": 1,
       "sleeve": 0
      },
      {
       "year": 2022,
       "kits": 16,
       "front": 6,
-      "sleeve": 0
+      "sleeve": 1
      },
      {
       "year": 2023,
-      "kits": 16,
-      "front": 7,
-      "sleeve": 0
-     },
-     {
-      "year": 2024,
-      "kits": 16,
-      "front": 5,
-      "sleeve": 0
-     },
-     {
-      "year": 2025,
       "kits": 16,
       "front": 8,
       "sleeve": 0
      },
      {
+      "year": 2024,
+      "kits": 16,
+      "front": 7,
+      "sleeve": 0
+     },
+     {
+      "year": 2025,
+      "kits": 16,
+      "front": 9,
+      "sleeve": 0
+     },
+     {
       "year": 2026,
       "kits": 16,
-      "front": 13,
+      "front": 14,
       "sleeve": 0
      }
     ]
@@ -2487,25 +2645,25 @@
      {
       "year": 2022,
       "kits": 17,
-      "front": 1,
+      "front": 3,
       "sleeve": 0
      },
      {
       "year": 2023,
       "kits": 16,
-      "front": 3,
+      "front": 4,
       "sleeve": 0
      },
      {
       "year": 2024,
       "kits": 16,
-      "front": 4,
+      "front": 5,
       "sleeve": 0
      },
      {
       "year": 2025,
       "kits": 16,
-      "front": 5,
+      "front": 6,
       "sleeve": 0
      },
      {
@@ -2631,55 +2789,55 @@
      {
       "year": 2018,
       "kits": 20,
-      "front": 2,
-      "sleeve": 0
+      "front": 4,
+      "sleeve": 1
      },
      {
       "year": 2019,
       "kits": 20,
-      "front": 2,
+      "front": 4,
       "sleeve": 0
      },
      {
       "year": 2020,
       "kits": 20,
-      "front": 3,
+      "front": 4,
       "sleeve": 0
      },
      {
       "year": 2021,
       "kits": 21,
-      "front": 2,
+      "front": 9,
       "sleeve": 0
      },
      {
       "year": 2022,
       "kits": 20,
-      "front": 7,
+      "front": 13,
       "sleeve": 0
      },
      {
       "year": 2023,
       "kits": 20,
-      "front": 6,
-      "sleeve": 0
+      "front": 13,
+      "sleeve": 1
      },
      {
       "year": 2024,
       "kits": 20,
-      "front": 9,
+      "front": 14,
       "sleeve": 0
      },
      {
       "year": 2025,
       "kits": 20,
-      "front": 9,
+      "front": 16,
       "sleeve": 0
      },
      {
       "year": 2026,
       "kits": 20,
-      "front": 8,
+      "front": 12,
       "sleeve": 0
      }
     ]
@@ -2818,36 +2976,36 @@
       "year": 2021,
       "kits": 14,
       "front": 2,
-      "sleeve": 0
+      "sleeve": 1
      },
      {
       "year": 2022,
       "kits": 15,
-      "front": 6,
-      "sleeve": 0
+      "front": 10,
+      "sleeve": 1
      },
      {
       "year": 2023,
       "kits": 16,
-      "front": 9,
+      "front": 12,
       "sleeve": 0
      },
      {
       "year": 2024,
       "kits": 16,
-      "front": 11,
+      "front": 13,
       "sleeve": 0
      },
      {
       "year": 2025,
       "kits": 16,
-      "front": 7,
-      "sleeve": 0
+      "front": 10,
+      "sleeve": 1
      },
      {
       "year": 2026,
       "kits": 15,
-      "front": 1,
+      "front": 3,
       "sleeve": 0
      }
     ]
@@ -2991,31 +3149,31 @@
      {
       "year": 2022,
       "kits": 16,
-      "front": 2,
+      "front": 8,
       "sleeve": 0
      },
      {
       "year": 2023,
       "kits": 16,
-      "front": 4,
+      "front": 6,
       "sleeve": 0
      },
      {
       "year": 2024,
       "kits": 16,
-      "front": 2,
+      "front": 9,
       "sleeve": 0
      },
      {
       "year": 2025,
       "kits": 16,
-      "front": 1,
+      "front": 5,
       "sleeve": 0
      },
      {
       "year": 2026,
       "kits": 16,
-      "front": 1,
+      "front": 7,
       "sleeve": 0
      }
     ]
@@ -3099,7 +3257,7 @@
      {
       "year": 2014,
       "kits": 5,
-      "front": 0,
+      "front": 1,
       "sleeve": 0
      },
      {
@@ -3147,7 +3305,7 @@
      {
       "year": 2022,
       "kits": 10,
-      "front": 1,
+      "front": 2,
       "sleeve": 0
      },
      {
@@ -3165,13 +3323,13 @@
      {
       "year": 2025,
       "kits": 12,
-      "front": 2,
+      "front": 3,
       "sleeve": 0
      },
      {
       "year": 2026,
       "kits": 12,
-      "front": 1,
+      "front": 2,
       "sleeve": 0
      }
     ]
@@ -3237,13 +3395,13 @@
      {
       "year": 2009,
       "kits": 20,
-      "front": 3,
+      "front": 4,
       "sleeve": 0
      },
      {
       "year": 2010,
       "kits": 20,
-      "front": 3,
+      "front": 4,
       "sleeve": 0
      },
      {
@@ -3399,19 +3557,19 @@
      {
       "year": 2008,
       "kits": 22,
-      "front": 0,
+      "front": 1,
       "sleeve": 0
      },
      {
       "year": 2009,
       "kits": 22,
-      "front": 0,
+      "front": 1,
       "sleeve": 0
      },
      {
       "year": 2010,
       "kits": 22,
-      "front": 1,
+      "front": 2,
       "sleeve": 0
      },
      {
@@ -3453,8 +3611,8 @@
      {
       "year": 2017,
       "kits": 22,
-      "front": 0,
-      "sleeve": 1
+      "front": 1,
+      "sleeve": 0
      },
      {
       "year": 2018,
@@ -3933,7 +4091,7 @@
      {
       "year": 2013,
       "kits": 20,
-      "front": 1,
+      "front": 2,
       "sleeve": 0
      },
      {
@@ -3945,7 +4103,7 @@
      {
       "year": 2015,
       "kits": 20,
-      "front": 0,
+      "front": 1,
       "sleeve": 0
      },
      {
@@ -4005,7 +4163,7 @@
      {
       "year": 2025,
       "kits": 18,
-      "front": 0,
+      "front": 1,
       "sleeve": 0
      },
      {
@@ -4635,7 +4793,7 @@
      {
       "year": 2018,
       "kits": 20,
-      "front": 8,
+      "front": 9,
       "sleeve": 0
      },
      {
@@ -4647,13 +4805,13 @@
      {
       "year": 2020,
       "kits": 20,
-      "front": 6,
+      "front": 7,
       "sleeve": 0
      },
      {
       "year": 2021,
       "kits": 20,
-      "front": 8,
+      "front": 9,
       "sleeve": 0
      },
      {
@@ -4671,13 +4829,13 @@
      {
       "year": 2024,
       "kits": 20,
-      "front": 9,
+      "front": 10,
       "sleeve": 0
      },
      {
       "year": 2025,
       "kits": 20,
-      "front": 8,
+      "front": 9,
       "sleeve": 0
      },
      {
@@ -4767,7 +4925,7 @@
      {
       "year": 2012,
       "kits": 24,
-      "front": 1,
+      "front": 2,
       "sleeve": 0
      },
      {
@@ -4797,7 +4955,7 @@
      {
       "year": 2017,
       "kits": 24,
-      "front": 11,
+      "front": 12,
       "sleeve": 0
      },
      {
@@ -4827,7 +4985,7 @@
      {
       "year": 2022,
       "kits": 24,
-      "front": 5,
+      "front": 6,
       "sleeve": 0
      },
      {
@@ -4845,13 +5003,13 @@
      {
       "year": 2025,
       "kits": 24,
-      "front": 5,
+      "front": 6,
       "sleeve": 0
      },
      {
       "year": 2026,
       "kits": 24,
-      "front": 5,
+      "front": 6,
       "sleeve": 0
      }
     ]
@@ -4923,13 +5081,13 @@
      {
       "year": 2010,
       "kits": 20,
-      "front": 1,
+      "front": 2,
       "sleeve": 0
      },
      {
       "year": 2011,
       "kits": 20,
-      "front": 2,
+      "front": 3,
       "sleeve": 0
      },
      {
@@ -4995,31 +5153,31 @@
      {
       "year": 2022,
       "kits": 20,
-      "front": 0,
+      "front": 1,
       "sleeve": 0
      },
      {
       "year": 2023,
       "kits": 20,
-      "front": 1,
+      "front": 2,
       "sleeve": 0
      },
      {
       "year": 2024,
       "kits": 20,
-      "front": 1,
+      "front": 2,
       "sleeve": 0
      },
      {
       "year": 2025,
       "kits": 20,
-      "front": 1,
+      "front": 2,
       "sleeve": 0
      },
      {
       "year": 2026,
       "kits": 20,
-      "front": 3,
+      "front": 5,
       "sleeve": 0
      }
     ]
@@ -5181,7 +5339,7 @@
      {
       "year": 2025,
       "kits": 20,
-      "front": 1,
+      "front": 2,
       "sleeve": 0
      },
      {
@@ -5307,8 +5465,8 @@
      {
       "year": 2018,
       "kits": 18,
-      "front": 2,
-      "sleeve": 0
+      "front": 3,
+      "sleeve": 1
      },
      {
       "year": 2019,
@@ -5325,25 +5483,25 @@
      {
       "year": 2021,
       "kits": 18,
-      "front": 4,
+      "front": 6,
       "sleeve": 0
      },
      {
       "year": 2022,
       "kits": 18,
-      "front": 6,
+      "front": 7,
       "sleeve": 0
      },
      {
       "year": 2023,
       "kits": 18,
-      "front": 8,
+      "front": 10,
       "sleeve": 0
      },
      {
       "year": 2024,
       "kits": 18,
-      "front": 7,
+      "front": 9,
       "sleeve": 1
      },
      {
@@ -5355,7 +5513,7 @@
      {
       "year": 2026,
       "kits": 18,
-      "front": 9,
+      "front": 11,
       "sleeve": 0
      }
     ]
@@ -5397,8 +5555,8 @@
      {
       "year": 2024,
       "kits": 14,
-      "front": 1,
-      "sleeve": 0
+      "front": 2,
+      "sleeve": 2
      },
      {
       "year": 2025,
@@ -5409,7 +5567,7 @@
      {
       "year": 2026,
       "kits": 15,
-      "front": 2,
+      "front": 3,
       "sleeve": 0
      }
     ]
@@ -5535,7 +5693,7 @@
      {
       "year": 2019,
       "kits": 8,
-      "front": 0,
+      "front": 1,
       "sleeve": 0
      },
      {
@@ -5571,14 +5729,14 @@
      {
       "year": 2025,
       "kits": 12,
-      "front": 0,
+      "front": 3,
       "sleeve": 0
      },
      {
       "year": 2026,
       "kits": 12,
-      "front": 0,
-      "sleeve": 0
+      "front": 3,
+      "sleeve": 1
      }
     ]
    },
@@ -5787,31 +5945,31 @@
      {
       "year": 2022,
       "kits": 19,
-      "front": 6,
+      "front": 7,
       "sleeve": 0
      },
      {
       "year": 2023,
       "kits": 19,
-      "front": 11,
+      "front": 14,
       "sleeve": 0
      },
      {
       "year": 2024,
       "kits": 18,
-      "front": 8,
+      "front": 9,
       "sleeve": 0
      },
      {
       "year": 2025,
       "kits": 19,
-      "front": 7,
+      "front": 8,
       "sleeve": 0
      },
      {
       "year": 2026,
       "kits": 18,
-      "front": 4,
+      "front": 5,
       "sleeve": 0
      }
     ]
@@ -6045,20 +6203,20 @@
      {
       "year": 2009,
       "kits": 16,
-      "front": 0,
-      "sleeve": 0
+      "front": 1,
+      "sleeve": 6
      },
      {
       "year": 2010,
       "kits": 16,
-      "front": 0,
-      "sleeve": 0
+      "front": 3,
+      "sleeve": 3
      },
      {
       "year": 2011,
       "kits": 16,
-      "front": 0,
-      "sleeve": 0
+      "front": 2,
+      "sleeve": 2
      },
      {
       "year": 2012,
@@ -6111,44 +6269,44 @@
      {
       "year": 2020,
       "kits": 18,
-      "front": 3,
+      "front": 9,
       "sleeve": 0
      },
      {
       "year": 2021,
       "kits": 18,
-      "front": 10,
+      "front": 15,
       "sleeve": 0
      },
      {
       "year": 2022,
       "kits": 18,
-      "front": 11,
+      "front": 13,
       "sleeve": 1
      },
      {
       "year": 2023,
       "kits": 18,
-      "front": 9,
+      "front": 13,
       "sleeve": 0
      },
      {
       "year": 2024,
       "kits": 18,
-      "front": 9,
-      "sleeve": 0
+      "front": 11,
+      "sleeve": 1
      },
      {
       "year": 2025,
       "kits": 18,
-      "front": 8,
-      "sleeve": 0
+      "front": 11,
+      "sleeve": 1
      },
      {
       "year": 2026,
       "kits": 18,
-      "front": 12,
-      "sleeve": 2
+      "front": 14,
+      "sleeve": 3
      }
     ]
    },
@@ -6214,13 +6372,13 @@
       "year": 2009,
       "kits": 10,
       "front": 0,
-      "sleeve": 0
+      "sleeve": 1
      },
      {
       "year": 2010,
       "kits": 16,
-      "front": 0,
-      "sleeve": 0
+      "front": 2,
+      "sleeve": 8
      },
      {
       "year": 2011,
@@ -6279,44 +6437,44 @@
      {
       "year": 2020,
       "kits": 18,
-      "front": 0,
+      "front": 4,
       "sleeve": 0
      },
      {
       "year": 2021,
       "kits": 18,
-      "front": 1,
+      "front": 6,
       "sleeve": 0
      },
      {
       "year": 2022,
       "kits": 18,
-      "front": 6,
+      "front": 7,
       "sleeve": 0
      },
      {
       "year": 2023,
       "kits": 18,
-      "front": 6,
-      "sleeve": 0
+      "front": 7,
+      "sleeve": 1
      },
      {
       "year": 2024,
       "kits": 18,
-      "front": 4,
+      "front": 5,
       "sleeve": 0
      },
      {
       "year": 2025,
       "kits": 18,
       "front": 5,
-      "sleeve": 0
+      "sleeve": 1
      },
      {
       "year": 2026,
       "kits": 18,
       "front": 3,
-      "sleeve": 0
+      "sleeve": 1
      }
     ]
    },
@@ -6375,7 +6533,7 @@
      {
       "year": 2008,
       "kits": 6,
-      "front": 0,
+      "front": 1,
       "sleeve": 0
      },
      {
@@ -6711,13 +6869,13 @@
      {
       "year": 2011,
       "kits": 15,
-      "front": 0,
+      "front": 2,
       "sleeve": 0
      },
      {
       "year": 2012,
       "kits": 15,
-      "front": 0,
+      "front": 1,
       "sleeve": 0
      },
      {
@@ -6795,13 +6953,13 @@
      {
       "year": 2025,
       "kits": 14,
-      "front": 3,
+      "front": 4,
       "sleeve": 0
      },
      {
       "year": 2026,
       "kits": 14,
-      "front": 5,
+      "front": 6,
       "sleeve": 0
      }
     ]
@@ -7027,6 +7185,20 @@
    {
     "country": "Argentina",
     "division": 1,
+    "team": "Talleres de Córdoba",
+    "brand": "bplay",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 1,
+    "team": "Unión de Santa Fe",
+    "brand": "bplay",
+    "sleeve": false
+   },
+   {
+    "country": "Argentina",
+    "division": 1,
     "team": "CA San Lorenzo",
     "brand": "Casino Buenos Aires",
     "sleeve": false
@@ -7183,6 +7355,13 @@
     "division": 2,
     "team": "KSC Lokeren",
     "brand": "Starcasino",
+    "sleeve": false
+   },
+   {
+    "country": "Belgica",
+    "division": 2,
+    "team": "Sporting Hasselt",
+    "brand": "Unibet",
     "sleeve": false
    },
    {
@@ -7384,6 +7563,13 @@
    {
     "country": "Chile",
     "division": 1,
+    "team": "Universidad Católica del Chile",
+    "brand": "1xBet",
+    "sleeve": false
+   },
+   {
+    "country": "Chile",
+    "division": 1,
     "team": "Audax Italiano",
     "brand": "Apuestas Royal",
     "sleeve": false
@@ -7482,6 +7668,13 @@
    {
     "country": "Colombia",
     "division": 1,
+    "team": "América de Cali",
+    "brand": "BetPlay",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 1,
     "team": "CD Once Caldas",
     "brand": "BetPlay",
     "sleeve": false
@@ -7497,6 +7690,13 @@
     "country": "Colombia",
     "division": 1,
     "team": "Cúcuta Deportivo",
+    "brand": "BetPlay",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 1,
+    "team": "Deportes Tolima",
     "brand": "BetPlay",
     "sleeve": false
    },
@@ -7531,7 +7731,21 @@
    {
     "country": "Colombia",
     "division": 1,
+    "team": "Alianza Fútbol Club",
+    "brand": "Wplay",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 1,
     "team": "Independiente Medellín",
+    "brand": "Wplay",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 1,
+    "team": "Millonarios FC",
     "brand": "Wplay",
     "sleeve": false
    },
@@ -7543,10 +7757,73 @@
     "sleeve": false
    },
    {
+    "country": "Colombia",
+    "division": 2,
+    "team": "Envigado FC",
+    "brand": "BetPlay",
+    "sleeve": false
+   },
+   {
+    "country": "Colombia",
+    "division": 2,
+    "team": "Orsomarso SC",
+    "brand": "BetPlay",
+    "sleeve": false
+   },
+   {
+    "country": "Ecuador",
+    "division": 1,
+    "team": "Barcelona SC",
+    "brand": "1xBet",
+    "sleeve": false
+   },
+   {
+    "country": "Ecuador",
+    "division": 1,
+    "team": "CSD Macará",
+    "brand": "BetGaliano",
+    "sleeve": false
+   },
+   {
+    "country": "Ecuador",
+    "division": 1,
+    "team": "Leones del Norte",
+    "brand": "BetGaliano",
+    "sleeve": false
+   },
+   {
     "country": "Ecuador",
     "division": 1,
     "team": "Guayaquil City",
     "brand": "Ecuabet",
+    "sleeve": false
+   },
+   {
+    "country": "Ecuador",
+    "division": 1,
+    "team": "LDU Quito",
+    "brand": "Ecuabet",
+    "sleeve": false
+   },
+   {
+    "country": "Ecuador",
+    "division": 1,
+    "team": "Mushuc Runa",
+    "brand": "Ecuabet",
+    "sleeve": false
+   },
+   {
+    "country": "Ecuador",
+    "division": 1,
+    "team": "Manta FC",
+    "brand": "Forbet",
+    "sleeve": false
+   },
+   {
+    "country": "Ecuador",
+    "division": 2,
+    "team": "Independiente Juniors",
+    "brand": "1xBet",
     "sleeve": false
    },
    {
@@ -7601,6 +7878,13 @@
    {
     "country": "Inglaterra",
     "division": 2,
+    "team": "Sheffield United",
+    "brand": "Midnite",
+    "sleeve": false
+   },
+   {
+    "country": "Inglaterra",
+    "division": 2,
     "team": "Wolverhampton Wanderers",
     "brand": "Midnite",
     "sleeve": false
@@ -7610,6 +7894,13 @@
     "division": 2,
     "team": "Queens Park Rangers",
     "brand": "MrQ",
+    "sleeve": false
+   },
+   {
+    "country": "Italia",
+    "division": 1,
+    "team": "US Lecce",
+    "brand": "Betitaly",
     "sleeve": false
    },
    {
@@ -7631,6 +7922,13 @@
     "division": 1,
     "team": "AS Roma",
     "brand": "Eurobet",
+    "sleeve": false
+   },
+   {
+    "country": "Italia",
+    "division": 1,
+    "team": "Atalanta BC",
+    "brand": "Snai",
     "sleeve": false
    },
    {
@@ -7698,6 +7996,20 @@
    },
    {
     "country": "Mexico",
+    "division": 1,
+    "team": "Club Necaxa",
+    "brand": "Play do it",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
+    "division": 1,
+    "team": "Tigres UANL",
+    "brand": "Sportium",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
     "division": 2,
     "team": "CD Tapatio",
     "brand": "Caliente",
@@ -7708,6 +8020,48 @@
     "division": 2,
     "team": "Piratas FC",
     "brand": "Caliente",
+    "sleeve": false
+   },
+   {
+    "country": "Mexico",
+    "division": 2,
+    "team": "Cruz Azul Hidalgo",
+    "brand": "Novibet",
+    "sleeve": false
+   },
+   {
+    "country": "Paraguay",
+    "division": 1,
+    "team": "Cerro Porteño",
+    "brand": "aposta.LA",
+    "sleeve": false
+   },
+   {
+    "country": "Paraguay",
+    "division": 1,
+    "team": "Club Guaraní",
+    "brand": "aposta.LA",
+    "sleeve": false
+   },
+   {
+    "country": "Paraguay",
+    "division": 1,
+    "team": "Club Olimpia",
+    "brand": "aposta.LA",
+    "sleeve": true
+   },
+   {
+    "country": "Paraguay",
+    "division": 1,
+    "team": "Sportivo Luqueño",
+    "brand": "Betsson",
+    "sleeve": false
+   },
+   {
+    "country": "Peru",
+    "division": 1,
+    "team": "Sporting Cristal",
+    "brand": "1xBet",
     "sleeve": false
    },
    {
@@ -7748,6 +8102,13 @@
    {
     "country": "Portugal",
     "division": 1,
+    "team": "SL Benfica",
+    "brand": "Betano",
+    "sleeve": true
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
     "team": "Sporting CP",
     "brand": "Betano",
     "sleeve": false
@@ -7763,6 +8124,20 @@
     "country": "Portugal",
     "division": 1,
     "team": "Casa Pia AC",
+    "brand": "Betclic",
+    "sleeve": true
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "GD Estoril Praia",
+    "brand": "Betclic",
+    "sleeve": true
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "Gil Vicente FC",
     "brand": "Betclic",
     "sleeve": true
    },
@@ -7825,7 +8200,21 @@
    {
     "country": "Portugal",
     "division": 1,
+    "team": "FC Alverca",
+    "brand": "Placard",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
     "team": "Moreirense FC",
+    "brand": "Placard",
+    "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 1,
+    "team": "Vitória SC",
     "brand": "Placard",
     "sleeve": false
    },
@@ -7849,6 +8238,13 @@
     "team": "FC Porto B",
     "brand": "Betano",
     "sleeve": false
+   },
+   {
+    "country": "Portugal",
+    "division": 2,
+    "team": "SL Benfica B",
+    "brand": "Betano",
+    "sleeve": true
    },
    {
     "country": "Portugal",
@@ -7882,6 +8278,13 @@
     "country": "Venezuela",
     "division": 1,
     "team": "Carabobo FC",
+    "brand": "Apuestas Royal",
+    "sleeve": false
+   },
+   {
+    "country": "Venezuela",
+    "division": 1,
+    "team": "Deportivo La Guaira",
     "brand": "Apuestas Royal",
     "sleeve": false
    },

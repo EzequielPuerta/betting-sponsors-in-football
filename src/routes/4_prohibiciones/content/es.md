@@ -45,7 +45,7 @@ explorer:
   search: 'Elegí un país'
   clear: 'Quitar la selección'
   empty: 'Sin resultados'
-  note: 'No se dibujan los años con menos de 10 camisetas.'
+  note: 'Con pocas camisetas el porcentaje salta mucho: no se dibujan los años con menos de {min}.'
 ---
 
 <script>
@@ -65,7 +65,7 @@ explorer:
 
 Argentina acaba de prohibir la publicidad de apuestas. Es un camino que otros países ya han transitado, con reglas muy distintas entre sí. Los recorremos **de la más amplia a la más flexible**, para ver qué pasó en las camisetas y si las marcas encontraron alguna forma de seguir presentes en la vestimenta dentro de la cancha.
 
-Contamos camisetas con una casa de apuestas online, separando las que la llevan en el cuerpo de las que la dejan solo en la manga. Como las fotos son de frente, **las mangas están subcontadas** (muchos logos se ven cortados, no resultan evidentes y no es fácil detectarlos de manera automática).
+Contemos camisetas con al menos una casa de apuestas online, separando las que la llevan en el cuerpo de las que la dejan solo en la manga. Como las fotos son de frente, **las mangas están subcontadas** (muchos logos se ven cortados, no resultan evidentes y no es fácil detectarlos de manera automática).
 
 </TextBlock>
 
@@ -77,7 +77,7 @@ Contamos camisetas con una casa de apuestas online, separando las que la llevan 
 
 La regla más amplia: desde septiembre de 2026, una [medida provisoria prohíbe operar y publicitar apuestas][mp]. Todavía la tiene que aprobar el Congreso, y [varios clubes pidieron frenarla en la Corte][justicia].
 
-Nuestras fotos son anteriores: **{v.brazil.bet} de {v.brazil.kits}** en Primera y **{v.brazil2.bet} de {v.brazil2.kits}** en Segunda.
+Las fotos analizadas son anteriores: **{v.brazil.bet} de {v.brazil.kits}** en Primera y **{v.brazil2.bet} de {v.brazil2.kits}** en Segunda.
 
 <Survivors country="Brasil" />
 
@@ -141,7 +141,7 @@ Son **{v.belgium.bet} de {v.belgium.kits}** camisetas en Primera.
 
 <LogoCrops country="Belgica" />
 
-<div class="font-sans text-sm leading-snug text-base-content/60">De Segunda tenemos pocas camisetas ({v.belgium2.kits} en {v.belgium2.year}) y no dibujamos los años con menos de 10: ese salto hay que leerlo con cuidado.</div>
+<div class="font-sans text-sm leading-snug text-base-content/60">De Segunda obtuve pocas camisetas ({v.belgium2.kits} en {v.belgium2.year}), por lo que no dibujamos los años con menos de {v.minKits}: ese salto hay que leerlo con cuidado.</div>
 
 <Survivors country="Belgica" />
 
@@ -177,7 +177,7 @@ La ley [prohíbe el patrocinio, incluida la ropa deportiva][ley]. Partimos desde
 
 ### Compará vos
 
-Los 20 países que miramos, en sus dos primeras divisiones.
+Los 20 países analizados, en sus dos primeras divisiones.
 
 </TextBlock>
 

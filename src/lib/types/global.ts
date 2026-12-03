@@ -114,4 +114,60 @@ export type GlobalStats = {
 	countriesWithout: { country: string; kits: number; teams: number; from: string; to: string }[];
 	/** Camisetas de muestra de la Premier que todavia llevan apuestas */
 	examples: KitExample[];
+	/** Una temporada de ejemplo para explicar como se cruzan las camisetas con Transfermarkt */
+	seasonCheck: SeasonCheck;
+	/** Una camiseta con cada logo que encontro el programa y lo que decidio con cada uno */
+	anatomy: KitAnatomy;
+};
+
+/**
+ * Tamaño (ancho y alto en pixeles de la foto) de cada caja donde la primera pasada encontro un logo, segun lo que se
+ * identifico en ella, y de las que sumo la segunda. Listas planas: [ancho, alto, ancho, alto, ...]
+ */
+export type BoxSizes = Record<'unmatched' | 'club' | 'maker' | 'sponsor' | 'second', number[]>;
+
+export type KitAnatomy = {
+	team: string;
+	season: string;
+	/** Foto de la camiseta (relativa a static/) */
+	image: string;
+	/** Pagina de la camiseta en Football Kit Archive */
+	url: string | null;
+	archive: boolean;
+	boxes: {
+		n: number;
+		/** Recorte del logo (relativo a static/) */
+		crop: string;
+		/** [x0, y0, x1, y1] como fraccion de la foto */
+		box: [number, number, number, number];
+		/** Lo que leyo el OCR, si leyo algo */
+		text: string | null;
+		/** auto: se le asigno una marca; ignored: descartada a mano; none: sin identificar */
+		status: 'auto' | 'ignored' | 'none';
+		match: string | null;
+		type: 'sponsor' | 'fabricante' | 'club' | null;
+		/** Como se la asigno: por el texto leido o por su posicion en la camiseta */
+		how: 'texto' | 'posicion' | null;
+		/** Que tanto se parece lo leido a la marca asignada (0 a 1) */
+		score: number | null;
+		region: string;
+		/** Fracciones de la camiseta (0 a 1), sin dato si no aplica */
+		area: number | null;
+		relevance: number | null;
+		ocr: number | null;
+		logo: number | null;
+	}[];
+};
+
+/** Resultado del cruce de una temporada: camisetas descargadas (validadas o de equipos que no jugaron) y las que faltan */
+export type SeasonCheck = {
+	country: string;
+	league: string;
+	division: number;
+	/** Temporada como figura en las camisetas ("2018-19") */
+	season: string;
+	/** Camisetas descargadas (validadas o de equipos que no jugaron esa temporada), con el icono recortado (relativo a static/) */
+	downloaded: { team: string; image: string; status: 'ok' | 'no_participa' }[];
+	/** Equipos que jugaron esa temporada y de los que no hay camiseta */
+	missing: { team: string; status: 'sin_camiseta' }[];
 };

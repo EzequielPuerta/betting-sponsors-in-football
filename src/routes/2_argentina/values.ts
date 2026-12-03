@@ -28,12 +28,27 @@ export function argentinaValues(
 	// zona de la camiseta de las casas de apuestas: ¿alguna aparece fuera del pecho?
 	const betRows = (data.sponsors ?? []).filter((s) => s.isBet);
 	const outside = betRows.filter((s) => s.region !== 'pecho');
+	const chestTeamNames = [
+		...new Set(betRows.filter((s) => s.region.split(',').includes('pecho')).map((s) => s.team))
+	];
+	const chestTeams = chestTeamNames.length;
 
 	// industria del sponsor principal de cada club
 	const counts = data.industries?.counts ?? [];
 	const betClubs = counts.find((c) => c.industry === BET_INDUSTRY)?.clubs ?? 0;
 	const rank = counts.findIndex((c) => c.industry === BET_INDUSTRY) + 1;
 	const top = counts[0];
+
+	// con todas las marcas de la camiseta (no solo la principal): puesto de las apuestas por cantidad de clubes
+	const clubsByIndustry = new Map<string, Set<string>>();
+	for (const s of data.sponsors ?? []) {
+		clubsByIndustry.set(s.industry, (clubsByIndustry.get(s.industry) ?? new Set()).add(s.teamId));
+	}
+	const allRank =
+		1 +
+		[...clubsByIndustry].filter(
+			([name, clubs]) => name !== BET_INDUSTRY && clubs.size > betTeams.length
+		).length;
 
 	// la historia de las camisetas de Primera, año por año
 	const history = data.argentinaKits?.kits ?? [];
@@ -86,15 +101,28 @@ export function argentinaValues(
 		teams: teams.length,
 		betTeams: betTeams.length,
 		betTeamNames: format.list(betTeams.map((team) => team.name)),
+		betTeamsPct: format.percent(betTeams.length / teams.length),
+		/** Clubes con una casa de apuestas en el pecho (la cifra de la portada) */
+		chestTeams,
+		chestTeamNames: format.list(chestTeamNames),
+		chestTeamsPct: format.percent(chestTeams / teams.length),
+		/** Clubes que la llevan solo en otras zonas de la camiseta */
+		otherTeams: betTeams.length - chestTeams,
+		/** Los clubes que la llevan solo fuera del pecho */
+		otherNames: format.list([...new Set(outside.map((s) => s.team))]),
+		/** Clubes con alguna marca de finanzas, el rubro que le sigue a las apuestas */
+		financeClubs: clubsByIndustry.get('Finanzas')?.size ?? 0,
+		financePct: format.percent((clubsByIndustry.get('Finanzas')?.size ?? 0) / teams.length),
 		betBrands: betRows.length,
-		allChest: outside.length === 0,
-		chestBrands: betRows.length - outside.length,
-		otherBrands: outside.length,
-		otherWhere: format.list([
-			...new Set(outside.map((s) => `${s.sponsor} (${td('region', s.region)})`))
-		]),
+		otherWhere: format.list(
+			outside.map((s) => {
+				const regions = format.list(s.region.split(',').map((r) => td('region', r)));
+				return `${s.team} (${s.sponsor}, ${regions})`;
+			})
+		),
 		rank:
 			rank >= 1 && rank <= 5 ? t(`impact.ranks.r${rank}`) : t('impact.ranks.other', { n: rank }),
+		allRank: allRank <= 5 ? t(`impact.ranks.r${allRank}`) : t('impact.ranks.other', { n: allRank }),
 		betClubs,
 		betClubsPct: format.percent(betClubs / teams.length),
 		/** Frase sobre el rubro que esta primero ('' si es el de apuestas) */
